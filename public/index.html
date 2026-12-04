@@ -61,10 +61,11 @@ small,.mute{color:var(--g);font-size:13px}
 .dash{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 10px}
 .db{border:1px solid var(--line);border-radius:12px;padding:14px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;background:#fff}
 .db .r{display:flex;align-items:center;gap:8px;width:100%}
-.db .bx{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none}
+.db .bx{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;flex:none}
 .db .bx .ic{width:19px;height:19px}
 .db b{font-size:clamp(20px,5.5vw,26px);line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
-.db small{font-size:12px}
+.db small{font-size:12px;display:block;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.db .tx{display:flex;flex-direction:column;gap:3px;min-width:0}
 .db[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 @media(max-width:400px){.dash{gap:6px}.db{padding:12px 10px}.db .bx{width:30px;height:30px}}
 .brf{background:#f7f7f8;border:1px solid var(--line);border-radius:12px;padding:16px;margin:4px 0 8px}
@@ -208,7 +209,7 @@ const ddTxt=d=>d.left<0?'마감':d.left>=99?'일정 확인':d.left===0?'오늘 �
 const drawChips=()=>{const o=open();
  chipsEl.innerHTML=[['','전체','layout-grid']].concat(CATS.map(([c,i])=>[c,c,i])).map(([v,l,i])=>`<button class="tab" role="tab" data-c="${v}" aria-selected="${S.cat===v}">${l} <small>${v?o.filter(d=>d.cats.includes(v)).length:o.length}</small></button>`).join('')};
 const drawDash=()=>{const o=open().filter(d=>!S.cat||d.cats.includes(S.cat));
- const box=(k,ic,bg,fg,v,l)=>`<button class="db" data-k="${k}" aria-pressed="${k==='saved'?S.view==='saved':k==='all'?S.view==='all'&&!S.quick:S.quick===k}"><span class="r"><span class="bx" style="background:${bg};color:${fg}"><i data-lucide="${ic}" class="ic"></i></span><b>${v}</b></span><small>${l}</small></button>`;
+ const box=(k,ic,bg,fg,v,l)=>`<button class="db" data-k="${k}" aria-pressed="${k==='saved'?S.view==='saved':k==='all'?S.view==='all'&&!S.quick:S.quick===k}"><span class="r"><span class="bx" style="background:${bg};color:${fg}"><i data-lucide="${ic}" class="ic"></i></span><span class="tx"><small>${l}</small><b>${v}</b></span></span></button>`;
  document.getElementById('dash').innerHTML=[box('all','layers','#f2f3f6','#212124',o.length,'접수 중'),box('new','bell-plus','#fff2e8','#ff6f0f',o.filter(d=>d.new).length,'오늘 새 공고'),box('soon','alarm-clock','#ffecee','#e5303f',o.filter(d=>d.left<=3).length,'마감 임박'),
  box('week','calendar-clock','#eaf3ff','#2e7cf6',o.filter(d=>d.left<=7).length,'이번 주 마감'),box('saved','heart','#ffeef8','#c2389a',saved.size,'관심목록'),box('multi','copy','#e8f7f1','#1aa174',o.filter(d=>d.sources.length>1).length,'여러 곳 공고')].join('')};
 const drawBrief=()=>{
@@ -220,7 +221,7 @@ const drawBrief=()=>{
  const line=(d,lab,k)=>`<button class="hl" data-id="${esc(d.id)}"><span class="d ${k?'k':''}">${lab}</span><span>${esc(d.title)}<em>${esc(d.host||'주최 미상')}</em></span><i data-lucide="chevron-right" class="ic"></i></button>`;
  const dl=d=>d.left>=99?'미정':`D-${d.left}`;
  briefEl.innerHTML=`<div class="brf"><div class="t"><i data-lucide="sun" class="ic"></i>${m}월 ${dd}일 브리핑<small>${S.cat?esc(S.cat):'전체 분야'}</small></div>
- <div class="nums"><div><b>${nw.length}</b><small>새 공고</small></div><div><b>${td.length}</b><small>오늘 마감</small></div><div><b>${wk.length}</b><small>이번 주 마감</small></div></div>
+ <div class="nums"><div><small>새 공고</small><b>${nw.length}</b></div><div><small>오늘 마감</small><b>${td.length}</b></div><div><small>이번 주 마감</small><b>${wk.length}</b></div></div>
  ${byCat.length&&!S.cat?`<div class="cs">${byCat.map(([c,n])=>`<span>${c} <b>${n}</b></span>`).join('')}</div>`:''}
  ${td.length?`<h4><i data-lucide="alarm-clock" class="ic"></i>오늘 마감</h4>${td.slice(0,3).map(d=>line(d,'오늘',1)).join('')}`:''}
  ${nw.filter(d=>d.left>0).length?`<h4><i data-lucide="bell-plus" class="ic"></i>새로 올라온 공고</h4>${nw.filter(d=>d.left>0).slice(0,3).map(d=>line(d,dl(d))).join('')}`:''}</div>`};
