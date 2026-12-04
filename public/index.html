@@ -99,6 +99,7 @@ small,.mute{color:var(--g);font-size:13px}
 .bd .m{font-size:13px;color:var(--g);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bd .p{font-size:15px;font-weight:700;margin-top:3px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .bd .p .hot{color:var(--or)}
+.bd .p .pz{font-size:14px;font-weight:700;color:#3a3d44;background:#f2f3f6;border-radius:4px;padding:0 6px}
 .bdg{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;background:var(--sf);color:#4d5159}
 .bdg.n{background:var(--or2);color:var(--or)}
 .bd .f{margin-top:auto;display:flex;justify-content:flex-end;align-items:center;gap:3px;color:var(--g);font-size:13px}
@@ -218,7 +219,7 @@ const drawBrief=()=>{
  const nw=o.filter(d=>d.new).sort((a,b)=>a.left-b.left),td=o.filter(d=>d.left===0),wk=o.filter(d=>d.left<=7);
  const [,m,dd]=DATE.split('-').map(Number);
  const byCat=CATS.map(([c])=>[c,nw.filter(d=>d.cats.includes(c)).length]).filter(x=>x[1]);
- const line=(d,lab,k)=>`<button class="hl" data-id="${esc(d.id)}"><span class="d ${k?'k':''}">${lab}</span><span>${esc(d.title)}<em>${esc(d.host||'주최 미상')}</em></span><i data-lucide="chevron-right" class="ic"></i></button>`;
+ const line=(d,lab,k)=>`<button class="hl" data-id="${esc(d.id)}"><span class="d ${k?'k':''}">${lab}</span><span>${esc(d.title)}<em>${esc(d.host||'주최 미상')}${d.prize?` · ${esc(d.prize)}`:''}</em></span><i data-lucide="chevron-right" class="ic"></i></button>`;
  const dl=d=>d.left>=99?'미정':`D-${d.left}`;
  briefEl.innerHTML=`<div class="brf"><div class="t"><i data-lucide="sun" class="ic"></i>${m}월 ${dd}일 브리핑<small>${S.cat?esc(S.cat):'전체 분야'}</small></div>
  <div class="nums"><div><small>새 공고</small><b>${nw.length}</b></div><div><small>오늘 마감</small><b>${td.length}</b></div><div><small>이번 주 마감</small><b>${wk.length}</b></div></div>
@@ -229,7 +230,7 @@ const thumb=(c,small)=>`<span class="th" style="background:${COL(c)}"><i data-lu
 const item=d=>{const c=d.cats[0]||'AI';return `<li><button class="it" data-id="${esc(d.id)}">${thumb(c)}
  <span class="bd"><h3>${esc(d.title)}</h3>
  <span class="m">${esc(d.host||'주최 미상')} · ${esc(d.sources.join('·'))}</span>
- <span class="p"><span class="${d.left<=3&&d.left>=0?'hot':''}">${ddTxt(d)}</span>${d.left>=0&&d.left<99?`<small>${fmt(d.dl)} 마감</small>`:''}${d.new?'<span class="bdg n">NEW</span>':''}${d.cats.slice(1).map(x=>`<span class="bdg">${esc(x)}</span>`).join('')}</span>
+ <span class="p"><span class="${d.left<=3&&d.left>=0?'hot':''}">${ddTxt(d)}</span>${d.prize?`<span class="pz">${esc(d.prize)}</span>`:`${d.left>=0&&d.left<99?`<small>${fmt(d.dl)} 마감</small>`:''}`}${d.new?'<span class="bdg n">NEW</span>':''}${d.cats.slice(1).map(x=>`<span class="bdg">${esc(x)}</span>`).join('')}</span>
  <span class="f ${saved.has(d.id)?'on':''}"><i data-lucide="heart" class="ic"></i>${saved.has(d.id)?'관심':''}</span></span></button></li>`};
 
 const draw=()=>{
@@ -260,7 +261,7 @@ const closeSheet=()=>{sheet.classList.remove('on');dim.classList.remove('on');cu
 const openItem=id=>{const d=DATA.find(x=>x.id===id);if(!d)return;cur=d;const c=d.cats[0]||'AI';
  showSheet(`<div class="hd">${thumb(c,1)}<div><b>${esc(d.host||'주최 미상')}</b><br><small>${esc(d.sources.join(' · '))}에서 수집</small></div></div>
  <h3>${esc(d.title)}</h3><small>${d.cats.map(esc).join(' · ')}</small>
- <dl class="kv"><dt>마감</dt><dd>${ddTxt(d)}${d.left>=0&&d.left<99?` (${fmt(d.dl)})`:''}</dd>${d.field?`<dt>분야</dt><dd>${esc(d.field)}</dd>`:''}${d.target?`<dt>참가 대상</dt><dd>${esc(d.target)}</dd>`:''}</dl>
+ <dl class="kv"><dt>마감</dt><dd>${ddTxt(d)}${d.left>=0&&d.left<99?` (${fmt(d.dl)})`:''}</dd><dt>상금</dt><dd>${d.prize?`<b>${esc(d.prize)}</b>`:'원문에서 확인'}</dd>${d.field?`<dt>분야</dt><dd>${esc(d.field)}</dd>`:''}${d.target?`<dt>참가 대상</dt><dd>${esc(d.target)}</dd>`:''}</dl>
  <p class="note">참가 자격·AI 허용 여부·제출 규격은 원문에서 꼭 확인하세요.</p>
  <div class="act"><button class="hv" id="shv" aria-label="관심목록에 담기" aria-pressed="${saved.has(d.id)}"><i data-lucide="heart" class="ic"></i></button>
  <span class="dd">${ddTxt(d)}</span><a href="${esc(d.url)}" target="_blank" rel="noopener">원문 보러가기</a></div>`)};

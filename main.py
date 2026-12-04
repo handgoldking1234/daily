@@ -175,6 +175,108 @@ def collect(cfg):
     return list(merged.values())
 
 
+# ---------- 상금 (상세 페이지, 한 번 읽은 건 data/details.json 에 저장) ----------
+DETAILS = ROOT / "data" / "details.json"
+
+
+def money_list(text):
+    """문자열 속 금액들을 만원 단위 숫자로."""
+    out = []
+    t = text.replace(" ", "")
+    for m in re.finditer(r"(\d[\d,]*(?:\.\d+)?)(억|천만|백만|만)?원", t):
+        n = float(m.group(1).replace(",", ""))
+        unit = m.group(2)
+        v = n * 10000 if unit == "억" else n * 1000 if unit == "천만" else n * 100 if unit == "백만" else n if unit == "만" else n / 10000
+        if v >= 1:
+            out.append(int(v))
+    for m in re.finditer(r"(\d+)억(\d+)?(천)?만?", t):  # "1억5천만" 같은 표기
+        v = int(m.group(1)) * 10000 + (int(m.group(2)) * (1000 if m.group(3) else 1) if m.group(2) else 0)
+        out.append(v)
+    return out
+
+
+def won(v):
+    if v >= 10000:
+        e, r = divmod(v, 10000)
+        return f"{e}억" + (f" {r:,}만원" if r else "원")
+    return f"{v:,}만원"
+
+
+def summarize(text, total_hint=None):
+    text = re.sub(r"\s+", " ", text or "")
+    if total_hint:
+        return f"총상금 {won(total_hint)}", total_hint
+    m = re.search(r"총\s*상금(.{0,24})", text)
+    if m:
+        seg = re.split(r"[/)\]|·]", m.group(1))[0]
+        vals = money_list(seg)
+        if vals:
+            v = max(vals)
+            return f"총상금 {won(v)}", v
+    vals = money_list(text)
+    if vals:
+        v = max(vals)
+        return f"최고 {won(v)}", v
+    if re.search(r"상품|상장|상패|기념품|상품권|이용권", text):
+        return "상품·상장", 0
+    return "", 0
+
+
+def fetch_detail(it):
+    iid, url = it["id"], it["url"]
+    t = get(url)
+    if not t:
+        return None
+    if iid.startswith("lk:"):
+        m = re.search(r'"tenThousandUnitOfReward":\s*(\d+)', t)
+        return summarize("", int(m.group(1)) if m and int(m.group(1)) > 0 else None) if m else ("", 0)
+    soup = BeautifulSoup(t, "html.parser")
+    if iid.startswith("wevity:"):
+        info = {}
+        for li in soup.select(".cd-info-list li"):
+            tit = li.select_one(".tit")
+            if tit:
+                info[tit.get_text(strip=True).replace(" ", "")] = li.get_text(" ", strip=True).replace(tit.get_text(strip=True), "", 1).strip()
+        first = money_list(info.get("1등상금", ""))
+        if first:
+            return f"1등 {won(first[0])}", first[0]
+        tot = info.get("총상금", "").strip()
+        if tot and money_list(tot):
+            return f"총상금 {tot.replace('이하', ' 이하').replace('이상', ' 이상')}", max(money_list(tot))
+        return ("", 0)
+    if iid.startswith("ck:"):
+        th = soup.find("th", string=re.compile("시상"))
+        td = th.find_next_sibling("td") if th else None
+        return summarize(td.get_text(" ", strip=True) if td else "")
+    if iid.startswith("ty:"):
+        dt = soup.find("dt", string=re.compile("시상"))
+        dd = dt.find_next_sibling("dd") if dt else None
+        return summarize(dd.get_text(" ", strip=True) if dd else "")
+    return ("", 0)
+
+
+def enrich(items, cfg, limit=450):
+    cache = json.loads(DETAILS.read_text(encoding="utf-8")) if DETAILS.exists() else {}
+    allcfg = json.loads(json.dumps(cfg))
+    for c in allcfg["categories"].values():
+        c["on"] = True
+    todo = [i for i in items if classify(i, allcfg) and i["id"] not in cache]
+    print(f"[상금] 새로 읽을 상세 페이지 {len(todo)}건 (한 번에 최대 {limit}건)")
+    for it in todo[:limit]:
+        try:
+            r = fetch_detail(it)
+        except Exception as e:
+            print(f"[경고] 상세 실패 {it['url']}: {e}")
+            r = None
+        if r is not None:
+            cache[it["id"]] = {"prize": r[0], "val": r[1]}
+    for it in items:
+        d = cache.get(it["id"], {})
+        it["prize"], it["prize_val"] = d.get("prize", ""), d.get("val", 0)
+    DETAILS.parent.mkdir(exist_ok=True)
+    DETAILS.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
 # ---------- 분류 ----------
 def classify(item, cfg):
     t = item["title"]
@@ -225,7 +327,7 @@ def send_email(picked, today):
         f'<tr><td style="padding:8px;color:{"#ff3b1f" if (p["dday"] or 0) <= 3 else "#2747ff"};font-weight:700;white-space:nowrap">{dlabel(p["dday"])}</td>'
         f'<td style="padding:8px"><a href="{html.escape(p["url"])}" style="color:#141414;font-weight:700">{html.escape(p["title"])}</a>'
         f'{NEW_BADGE if p["new"] else ""}'
-        f'<br><span style="color:#6b6a66;font-size:13px">{html.escape(" · ".join(p["cats"]))} | {html.escape(p["host"])} | {html.escape("/".join(p["sources"]))}</span></td></tr>'
+        f'<br><span style="color:#6b6a66;font-size:13px">{html.escape(" · ".join(p["cats"]))} | {html.escape(p["host"])}{" | " + html.escape(p.get("prize", "")) if p.get("prize") else ""} | {html.escape("/".join(p["sources"]))}</span></td></tr>'
         for p in picked)
     body = (f'<div style="font-family:sans-serif;max-width:640px"><h2>매일공모 {today}</h2>'
             f'<p>새 공고 {sum(p["new"] for p in picked)}건 · 마감 임박 포함 총 {len(picked)}건</p>'
@@ -261,7 +363,7 @@ def send_kakao(picked, today):
         print("[카카오] 설정 없음 → 건너뜀")
         return
     token = kakao_token()
-    lines = [f"{dlabel(p['dday'])} {'🆕' if p['new'] else ''}{p['title']}" for p in picked]
+    lines = [f"{dlabel(p['dday'])} {'🆕' if p['new'] else ''}{p['title']}{' (' + p['prize'] + ')' if p.get('prize') else ''}" for p in picked]
     # 텍스트 템플릿은 200자 제한 → 나눠서 최대 4통
     chunks, cur = [], f"📮 매일공모 {today} ({len(picked)}건)"
     for ln in lines:
@@ -299,7 +401,7 @@ def write_site(items, cfg, seen, today):
         p["new"] = fs[p["id"]] == day  # 오늘 처음 본 공고만 NEW
     fs_path.parent.mkdir(exist_ok=True)
     fs_path.write_text(json.dumps(fs, ensure_ascii=False, indent=0), encoding="utf-8")
-    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new")} for p in rows]
+    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "prize", "prize_val")} for p in rows]
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
         json.dumps({"date": day, "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out}, ensure_ascii=False, indent=0),
@@ -315,6 +417,7 @@ def main():
     first_run = not seen
     items = collect(cfg)
     print(f"수집 {len(items)}건")
+    enrich(items, cfg)
     if not items:
         print("[경고] 수집 0건 — 사이트 구조가 바뀌었을 수 있어요.")
         return
