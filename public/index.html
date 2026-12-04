@@ -167,7 +167,7 @@ const open=()=>DATA.filter(d=>d.left>=0);
 const drawBrief=()=>{const o=open();briefEl.innerHTML=[['new',o.filter(d=>d.new).length,'오늘 새 공고'],['soon',o.filter(d=>d.left<=1).length,'오늘·내일 마감'],['week',o.filter(d=>d.left<=7).length,'이번 주 마감']].map(([k,v,l])=>`<button class="st" data-k="${k}" aria-pressed="${S.quick===k}"><b>${v}</b><small>${l}</small></button>`).join('')};
 const drawCats=()=>{const o=open();catsEl.innerHTML=CATS.map(([c,i])=>`<button class="gn" style="background:${COL(c)}" data-c="${c}" aria-pressed="${S.cat===c}">${c}<small>${o.filter(d=>d.cats.includes(c)).length}건</small><i data-lucide="${i}" class="big"></i></button>`).join('')};
 
-const row=(d,i)=>{const c=d.cats[0]||'AI';const hot=d.left<=3;const dd=d.left<0?'마감':d.left===0?'D-day':`D-${d.left}`;
+const row=(d,i)=>{const c=d.cats[0]||'AI';const hot=d.left<=3;const dd=d.left<0?'마감':d.left>=99?'일정 확인':d.left===0?'D-day':`D-${d.left}`;
 return `<div class="row" data-id="${esc(d.id)}">
  <span class="n">${i+1}</span>
  <span class="cov" style="background:${COL(c)}"><i data-lucide="${ICON[c]}" class="ic"></i></span>
