@@ -178,6 +178,21 @@ def send_kakao(picked, today):
     print("[카카오] 나에게 보내기 완료")
 
 
+# ---------- 웹앱용 데이터 (Vercel이 public/ 을 배포) ----------
+def write_site(items, cfg, seen, today):
+    """관심 카테고리와 상관없이 6개 분야 전부를 웹앱에 싣는다."""
+    allcfg = json.loads(json.dumps(cfg))
+    for c in allcfg["categories"].values():
+        c["on"] = True
+    rows = select(items, {**allcfg, "only_new": False}, seen)
+    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "source", "cats", "new")} for p in rows]
+    (ROOT / "public").mkdir(exist_ok=True)
+    (ROOT / "public" / "contests.json").write_text(
+        json.dumps({"date": today.replace(".", "-"), "source": "위비티", "items": out}, ensure_ascii=False, indent=0),
+        encoding="utf-8")
+    print(f"[웹] public/contests.json {len(out)}건 저장")
+
+
 # ---------- 실행 ----------
 def main():
     dry = "--dry-run" in sys.argv
@@ -201,6 +216,7 @@ def main():
                 p["new"] = False
         send_email(picked, today)
         send_kakao(picked, today)
+    write_site(items, cfg, seen, today)
     if not dry:
         SEEN.parent.mkdir(exist_ok=True)
         SEEN.write_text(json.dumps(sorted(seen | {i["id"] for i in items}), ensure_ascii=False))

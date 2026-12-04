@@ -29,6 +29,6 @@ jobs:
         run: |
           git config user.name "daily-contest-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/seen.json
+          git add data/seen.json public/contests.json
           git diff --cached --quiet || git commit -m "seen 업데이트 $(date +%F)"
           git push
