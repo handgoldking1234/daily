@@ -23,19 +23,28 @@ WEVITY = "https://www.wevity.com/"
 
 
 # ---------- 수집 ----------
+def get(url):
+    try:
+        r = requests.get(url, headers=UA, timeout=25)
+        r.raise_for_status()
+        time.sleep(1.2)  # 사이트에 부담 주지 않게 천천히
+        return r.text
+    except Exception as e:
+        print(f"[경고] {url} 읽기 실패: {e}")
+        return ""
+
+
+def dday_of(text):
+    m = re.search(r"D-(\d+)|D-day|D-Day|오늘\s*마감", text or "")
+    if not m:
+        return None
+    return int(m.group(1)) if m.group(1) else 0
+
+
 def fetch_wevity(pages):
-    """위비티 공모전 목록(접수중) 페이지를 읽어 공고 목록을 돌려준다."""
     items = {}
     for p in range(1, pages + 1):
-        url = f"{WEVITY}?c=find&s=1&gub=1&gp={p}"
-        try:
-            r = requests.get(url, headers=UA, timeout=20)
-            r.raise_for_status()
-        except Exception as e:
-            print(f"[경고] {url} 읽기 실패: {e}")
-            continue
-        items.update(parse_wevity(r.text))
-        time.sleep(1.5)  # 사이트에 부담 주지 않게 천천히
+        items.update(parse_wevity(get(f"{WEVITY}?c=find&s=1&gub=1&gp={p}")))
     return list(items.values())
 
 
@@ -49,20 +58,121 @@ def parse_wevity(text):
             continue
         li = a.find_parent("li") or a.parent
         row = li.get_text(" ", strip=True)
-        field = re.search(r"분야\s*:\s*([^\s].*?)(?=\s{1}[^\s/]+\s+D[-+]|\s+D[-+]|$)", row)
-        dday = re.search(r"D-(\d+)|D-day|D-Day|오늘마감", row)
+        field = re.search(r"분야\s*:\s*([^\s].*?)(?=\s+D[-+]|$)", row)
         organ = li.select_one(".organ")
         ix = m.group(1)
-        out[ix] = {
-            "id": f"wevity:{ix}",
-            "title": title,
-            "field": field.group(1).strip() if field else "",
-            "host": organ.get_text(" ", strip=True) if organ else "",
-            "dday": (int(dday.group(1)) if dday and dday.group(1) else 0) if dday else None,
-            "url": f"{WEVITY}?c=find&s=1&gub=1&gbn=viewok&ix={ix}",
-            "source": "위비티",
-        }
+        out[ix] = {"id": f"wevity:{ix}", "title": title,
+                   "field": field.group(1).strip() if field else "",
+                   "host": organ.get_text(" ", strip=True) if organ else "",
+                   "dday": dday_of(row), "target": "",
+                   "url": f"{WEVITY}?c=find&s=1&gub=1&gbn=viewok&ix={ix}", "source": "위비티"}
     return out
+
+
+def fetch_contestkorea(pages):
+    out = {}
+    for p in range(1, pages + 1):
+        soup = BeautifulSoup(get(f"https://www.contestkorea.com/sub/list.php?int_gbn=1&displayrow=60&page={p}"), "html.parser")
+        for li in soup.select("li"):
+            a = li.select_one('.title a[href*="str_no="]')
+            if not a:
+                continue
+            no = re.search(r"str_no=(\d+)", a["href"]).group(1)
+            t = li.select_one(".txt")
+            host = li.select_one(".host .icon_1")
+            tgt = li.select_one(".host .icon_2")
+            cat = li.select_one(".category")
+            day = li.select_one(".d-day .day")
+            clean = lambda x: re.sub(r"^\s*(주최|대상)\s*\.\s*", "", x.get_text(" ", strip=True)) if x else ""
+            out[no] = {"id": f"ck:{no}", "title": (t or a).get_text(" ", strip=True),
+                       "field": cat.get_text(strip=True) if cat else "", "host": clean(host),
+                       "dday": dday_of(day.get_text() if day else ""), "target": clean(tgt).replace(" ▶", ""),
+                       "url": "https://www.contestkorea.com/sub/view.php?" + a["href"].split("?", 1)[1],
+                       "source": "콘테스트코리아"}
+    return list(out.values())
+
+
+def fetch_thinkyou(pages):
+    out = {}
+    for p in range(1, pages + 1):
+        soup = BeautifulSoup(get(f"https://thinkyou.co.kr/contest/?page={p}&pagesize=45"), "html.parser")
+        for tr in soup.select("div.tr"):
+            a = tr.select_one('.title a[href^="/contest/"]')
+            if not a:
+                continue
+            no = re.search(r"/contest/(\d+)/", a["href"])
+            if not no:
+                continue
+            h = tr.select_one("h3")
+            dd = tr.select_one("dd")
+            st = tr.select_one(".statNew")
+            out[no.group(1)] = {"id": f"ty:{no.group(1)}", "title": (h or a).get_text(" ", strip=True),
+                                "field": "", "host": re.sub(r"^주최\s*:\s*", "", dd.get_text(" ", strip=True)) if dd else "",
+                                "dday": dday_of(st.get_text(" ") if st else ""), "target": "",
+                                "url": f"https://thinkyou.co.kr/contest/{no.group(1)}/", "source": "씽유"}
+    return list(out.values())
+
+
+def fetch_linkareer(pages):
+    out = {}
+    now_ms = time.time() * 1000
+    for p in range(1, pages + 1):
+        t = get(f"https://linkareer.com/list/contest?page={p}")
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', t, re.S)
+        if not m:
+            continue
+        try:
+            ap = json.loads(m.group(1))["props"]["pageProps"].get("__APOLLO_STATE__", {})
+        except Exception:
+            continue
+        for k, v in ap.items():
+            if not k.startswith("Activity:") or v.get("activityTypeID") not in (3, None):
+                continue
+            close = v.get("recruitCloseAt")
+            dd = None if not close else int((close - now_ms) // 86400000)
+            if dd is not None and dd < 0:
+                continue
+            out[v["id"]] = {"id": f"lk:{v['id']}", "title": v.get("title", ""), "field": "",
+                            "host": v.get("organizationName") or "", "dday": dd, "target": "",
+                            "url": f"https://linkareer.com/activity/{v['id']}", "source": "링커리어"}
+    return list(out.values())
+
+
+def norm(t):
+    t = re.sub(r"\[[^\]]*\]|\([^)]*\)|20\d\d년?|제\s*\d+\s*회", "", t)
+    return re.sub(r"[^0-9A-Za-z가-힣]", "", t).lower()
+
+
+def collect(cfg):
+    pg = cfg.get("pages", {})
+    sources = [("위비티", fetch_wevity, pg.get("wevity", 20)),
+               ("콘테스트코리아", fetch_contestkorea, pg.get("contestkorea", 4)),
+               ("씽유", fetch_thinkyou, pg.get("thinkyou", 3)),
+               ("링커리어", fetch_linkareer, pg.get("linkareer", 4))]
+    merged = {}
+    for name, fn, n in sources:
+        try:
+            got = fn(n)
+        except Exception as e:
+            print(f"[경고] {name} 수집 실패: {e}")
+            got = []
+        print(f"  {name}: {len(got)}건")
+        for it in got:
+            if not it["title"]:
+                continue
+            k = norm(it["title"])
+            if k in merged:  # 같은 공고 → 출처만 합치고 빈 정보 채우기
+                m = merged[k]
+                m["sources"].append(it["source"])
+                for f in ("field", "host", "target"):
+                    m[f] = m[f] or it[f]
+                if m["dday"] is None:
+                    m["dday"] = it["dday"]
+                m.setdefault("alt_ids", []).append(it["id"])
+            else:
+                it["sources"] = [it["source"]]
+                merged[k] = it
+    return list(merged.values())
 
 
 # ---------- 분류 ----------
@@ -83,17 +193,13 @@ def classify(item, cfg):
 
 
 def select(items, cfg, seen):
-    picked, titles = [], set()
+    picked = []
     for it in items:
-        key = re.sub(r"\s+", "", it["title"])
-        if key in titles:
-            continue
-        titles.add(key)
         cats = classify(it, cfg)
         if not cats:
             continue
         it["cats"] = cats
-        is_new = it["id"] not in seen
+        is_new = it["id"] not in seen and not any(x in seen for x in it.get("alt_ids", []))
         closing = it["dday"] is not None and it["dday"] <= cfg["also_closing_within_days"]
         if (not cfg["only_new"]) or is_new or closing:
             it["new"] = is_new
@@ -119,12 +225,12 @@ def send_email(picked, today):
         f'<tr><td style="padding:8px;color:{"#ff3b1f" if (p["dday"] or 0) <= 3 else "#2747ff"};font-weight:700;white-space:nowrap">{dlabel(p["dday"])}</td>'
         f'<td style="padding:8px"><a href="{html.escape(p["url"])}" style="color:#141414;font-weight:700">{html.escape(p["title"])}</a>'
         f'{NEW_BADGE if p["new"] else ""}'
-        f'<br><span style="color:#6b6a66;font-size:13px">{html.escape(" · ".join(p["cats"]))} | {html.escape(p["host"])}</span></td></tr>'
+        f'<br><span style="color:#6b6a66;font-size:13px">{html.escape(" · ".join(p["cats"]))} | {html.escape(p["host"])} | {html.escape("/".join(p["sources"]))}</span></td></tr>'
         for p in picked)
     body = (f'<div style="font-family:sans-serif;max-width:640px"><h2>매일공모 {today}</h2>'
             f'<p>새 공고 {sum(p["new"] for p in picked)}건 · 마감 임박 포함 총 {len(picked)}건</p>'
             f'<table style="border-collapse:collapse;width:100%">{rows}</table>'
-            f'<p style="color:#999;font-size:12px">출처: 위비티 목록 · 참가 자격·AI 허용 여부는 원문에서 꼭 확인하세요.</p></div>')
+            f'<p style="color:#999;font-size:12px">출처: 위비티·콘테스트코리아·씽유·링커리어 · 참가 자격·AI 허용 여부는 원문에서 꼭 확인하세요.</p></div>')
     msg = MIMEMultipart("alternative")
     msg["Subject"] = f"[매일공모] {today} 새 공모전 {sum(p['new'] for p in picked)}건"
     msg["From"], msg["To"] = user, to
@@ -185,10 +291,10 @@ def write_site(items, cfg, seen, today):
     for c in allcfg["categories"].values():
         c["on"] = True
     rows = select(items, {**allcfg, "only_new": False}, seen)
-    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "source", "cats", "new")} for p in rows]
+    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new")} for p in rows]
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
-        json.dumps({"date": today.replace(".", "-"), "source": "위비티", "items": out}, ensure_ascii=False, indent=0),
+        json.dumps({"date": today.replace(".", "-"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out}, ensure_ascii=False, indent=0),
         encoding="utf-8")
     print(f"[웹] public/contests.json {len(out)}건 저장")
 
@@ -199,7 +305,7 @@ def main():
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     seen = set(json.loads(SEEN.read_text())) if SEEN.exists() else set()
     first_run = not seen
-    items = fetch_wevity(cfg["pages_to_scan"])
+    items = collect(cfg)
     print(f"수집 {len(items)}건")
     if not items:
         print("[경고] 수집 0건 — 사이트 구조가 바뀌었을 수 있어요.")
@@ -219,7 +325,7 @@ def main():
     write_site(items, cfg, seen, today)
     if not dry:
         SEEN.parent.mkdir(exist_ok=True)
-        SEEN.write_text(json.dumps(sorted(seen | {i["id"] for i in items}), ensure_ascii=False))
+        SEEN.write_text(json.dumps(sorted(seen | {x for i in items for x in [i["id"], *i.get("alt_ids", [])]}), ensure_ascii=False))
 
 
 if __name__ == "__main__":
