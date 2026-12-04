@@ -291,10 +291,18 @@ def write_site(items, cfg, seen, today):
     for c in allcfg["categories"].values():
         c["on"] = True
     rows = select(items, {**allcfg, "only_new": False}, seen)
+    fs_path = ROOT / "data" / "first_seen.json"
+    fs = json.loads(fs_path.read_text()) if fs_path.exists() else {}
+    day = today.replace(".", "-")
+    for p in rows:
+        fs.setdefault(p["id"], day)
+        p["new"] = fs[p["id"]] == day  # 오늘 처음 본 공고만 NEW
+    fs_path.parent.mkdir(exist_ok=True)
+    fs_path.write_text(json.dumps(fs, ensure_ascii=False, indent=0), encoding="utf-8")
     out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new")} for p in rows]
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
-        json.dumps({"date": today.replace(".", "-"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out}, ensure_ascii=False, indent=0),
+        json.dumps({"date": day, "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out}, ensure_ascii=False, indent=0),
         encoding="utf-8")
     print(f"[웹] public/contests.json {len(out)}건 저장")
 
