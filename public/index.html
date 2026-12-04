@@ -196,7 +196,7 @@ const open=()=>DATA.filter(d=>d.left>=0);
 const ddTxt=d=>d.left<0?'마감':d.left>=99?'일정 확인':d.left===0?'오늘 마감':`D-${d.left}`;
 
 const drawChips=()=>{const o=open();
- chipsEl.innerHTML=[['','전체','layout-grid']].concat(CATS.map(([c,i])=>[c,c,i])).map(([v,l,i])=>`<button class="tab" role="tab" data-c="${v}" aria-selected="${S.cat===v}"><i data-lucide="${i}" class="ic" style="color:${v?COL(v):'currentColor'}"></i>${l} <small>${v?o.filter(d=>d.cats.includes(v)).length:o.length}</small></button>`).join('')};
+ chipsEl.innerHTML=[['','전체','layout-grid']].concat(CATS.map(([c,i])=>[c,c,i])).map(([v,l,i])=>`<button class="tab" role="tab" data-c="${v}" aria-selected="${S.cat===v}">${l} <small>${v?o.filter(d=>d.cats.includes(v)).length:o.length}</small></button>`).join('')};
 const drawDash=()=>{const o=open().filter(d=>!S.cat||d.cats.includes(S.cat));
  const box=(k,ic,bg,fg,v,l)=>`<button class="db" data-k="${k}" aria-pressed="${k==='saved'?S.view==='saved':k==='all'?S.view==='all'&&!S.quick:S.quick===k}"><span class="bx" style="background:${bg};color:${fg}"><i data-lucide="${ic}" class="ic"></i></span><b>${v}</b><small>${l}</small></button>`;
  document.getElementById('dash').innerHTML=[box('all','layers','#f2f3f6','#212124',o.length,'접수 중'),box('new','bell-plus','#fff2e8','#ff6f0f',o.filter(d=>d.new).length,'오늘 새 공고'),box('soon','alarm-clock','#ffecee','#e5303f',o.filter(d=>d.left<=3).length,'마감 임박'),
