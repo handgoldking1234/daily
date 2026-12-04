@@ -1,0 +1,15 @@
+{
+  "_설명": "관심 카테고리만 true로 두세요. keywords는 제목에 들어가면 그 카테고리로 분류됩니다.",
+  "categories": {
+    "AI":          {"on": true, "fields": [], "keywords": ["AI", "인공지능", "생성형", "챗GPT", "GPT"]},
+    "로고·디자인": {"on": true, "fields": ["디자인/캐릭터/웹툰", "네이밍/슬로건"], "keywords": ["로고", "BI", "CI", "디자인", "캐릭터", "엠블럼", "포스터"]},
+    "제안서·기획": {"on": true, "fields": ["기획/아이디어", "광고/마케팅"], "keywords": ["제안", "아이디어", "정책", "기획", "마케팅"]},
+    "소설·문학":   {"on": true, "fields": ["문학/글/시나리오"], "keywords": ["소설", "문학", "문예", "신춘", "시나리오", "수필", "동화", "웹소설"]},
+    "영상":        {"on": true, "fields": ["영상/UCC/사진"], "keywords": ["영상", "UCC", "숏폼", "유튜브", "쇼츠"]},
+    "영화제":      {"on": true, "fields": [], "keywords": ["영화제", "단편영화", "영화 공모", "필름"]}
+  },
+  "exclude_keywords": ["서포터즈", "기자단", "체험단", "봉사"],
+  "only_new": true,
+  "also_closing_within_days": 3,
+  "pages_to_scan": 5
+}
