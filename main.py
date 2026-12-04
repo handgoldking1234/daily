@@ -83,8 +83,12 @@ def classify(item, cfg):
 
 
 def select(items, cfg, seen):
-    picked = []
+    picked, titles = [], set()
     for it in items:
+        key = re.sub(r"\s+", "", it["title"])
+        if key in titles:
+            continue
+        titles.add(key)
         cats = classify(it, cfg)
         if not cats:
             continue
