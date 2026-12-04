@@ -1,32 +1,38 @@
-import requests,re,collections,sys
+import requests,re,json
 from bs4 import BeautifulSoup
 UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36","Accept-Language":"ko-KR,ko;q=0.9"}
-URLS=sys.argv[1:] or [
-"https://www.contestkorea.com/sub/list.php?int_gbn=1",
-"https://www.thinkcontest.com/thinkgood/user/contest/index.do",
-"https://www.all-con.co.kr/list/contest/1/1",
-"https://thinkyou.co.kr/contest/",
-"https://linkareer.com/list/contest",
-"https://www.campuspick.com/contest",
-"https://www.detizen.com/contest/",
-"https://www.wevity.com/?c=find&s=1&gub=1&gp=12",
-]
-for u in URLS:
+def show(u,pat,up=("li","tr")):
     print("\n=====",u)
-    try:
-        r=requests.get(u,headers=UA,timeout=25)
-    except Exception as e:
-        print("ERR",e);continue
-    t=r.text;print("status",r.status_code,"len",len(t),"final",r.url)
-    s=BeautifulSoup(t,"html.parser")
-    print("title",s.title.get_text(strip=True) if s.title else "")
-    c=collections.Counter();ex={}
-    for a in s.find_all("a",href=True):
-        h=a["href"];k=re.sub(r"\d+","N",h.split("#")[0])[:70]
-        c[k]+=1
-        if k not in ex: ex[k]=(h,a.get_text(" ",strip=True)[:50])
-    for k,n in c.most_common(12): print(f"{n:3} {ex[k][0][:90]} | {ex[k][1]}")
-    for m in re.findall(r'(?:fetch|ajax|url)\s*[:(]\s*["\']([^"\']{5,120})',t)[:8]: print("api?",m)
-    if "__NEXT_DATA__" in t: print("NEXT_DATA present")
-    # first listing-like snippet
-    i=t.find("D-");print("snippet",re.sub(r"\s+"," ",t[max(0,i-400):i+200]) if i>0 else "")
+    t=requests.get(u,headers=UA,timeout=25).text;s=BeautifulSoup(t,"html.parser")
+    links=[a for a in s.find_all("a",href=True) if re.search(pat,a["href"])]
+    print("links",len(links))
+    for a in links[3:5]:
+        el=a
+        for _ in range(6):
+            if el.parent is None: break
+            el=el.parent
+            if el.name in up: break
+        print(re.sub(r"\s+"," ",str(el))[:1800]);print("--")
+    pg=[a["href"] for a in s.find_all("a",href=True) if re.search(r"page=|pg=|[?&]p=",a["href"])][:6];print("paging",pg)
+    return t
+show("https://www.contestkorea.com/sub/list.php?int_gbn=1",r"view\.php\?int_gbn=1")
+show("https://thinkyou.co.kr/contest/",r"^/contest/\d+/")
+show("https://www.campuspick.com/contest",r"/contest/view\?id=",("a",))
+t=requests.get("https://linkareer.com/list/contest",headers=UA,timeout=25).text
+m=re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',t,re.S)
+d=json.loads(m.group(1));
+def walk(o,path,depth=0):
+    if depth>7: return
+    if isinstance(o,dict):
+        for k,v in o.items():
+            if isinstance(v,list) and v and isinstance(v[0],dict) and ("title" in v[0] or "node" in v[0]):
+                print("LIST",path+"/"+k,len(v),json.dumps(v[0],ensure_ascii=False)[:900])
+            walk(v,path+"/"+k,depth+1)
+    elif isinstance(o,list):
+        for i,v in enumerate(o[:3]): walk(v,path+f"[{i}]",depth+1)
+walk(d,"")
+ks=[k for k in d.get("props",{}).get("pageProps",{}).keys()];print("pageProps keys",ks)
+ap=d["props"]["pageProps"].get("__APOLLO_STATE__") or d["props"].get("apolloState") or {}
+acts=[v for k,v in ap.items() if k.startswith("Activity:")]
+print("apollo activities",len(acts)); 
+if acts: print(json.dumps(acts[0],ensure_ascii=False)[:1500])
