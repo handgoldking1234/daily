@@ -67,17 +67,26 @@ small,.mute{color:var(--g);font-size:13px}
 .db small{font-size:12px}
 .db[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 @media(max-width:400px){.dash{gap:6px}.db{padding:12px 10px}.db .bx{width:30px;height:30px}}
-.brf{background:var(--or2);border-radius:12px;padding:16px;margin:4px 0 8px}
+.brf{background:#f7f7f8;border:1px solid var(--line);border-radius:12px;padding:16px;margin:4px 0 8px}
 .brf .t{display:flex;align-items:center;gap:6px;font-weight:800;font-size:17px}
-.brf .t .ic{color:var(--or);width:20px;height:20px}
-.brf .s{font-size:14px;color:#4d5159;margin:4px 0 10px}
-.brf .s b{color:var(--or)}
-.brf .cs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-.brf .cs span{font-size:12px;font-weight:700;color:#fff;border-radius:4px;padding:2px 7px}
-.brf h4{font-size:13px;color:var(--g);margin:10px 0 2px;font-weight:700}
-.brf .hl{display:flex;gap:8px;align-items:baseline;width:100%;text-align:left;padding:7px 0;border-top:1px solid rgba(255,111,15,.15);min-height:40px}
-.brf .hl b{color:var(--or);font-size:13px;flex:none;min-width:3.6em}
-.brf .hl span{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brf .t .ic{width:19px;height:19px;color:#4d5159}
+.brf .t small{margin-left:auto;font-weight:400}
+.brf .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border-radius:10px;margin:12px 0 10px;padding:10px 0}
+.brf .nums div{text-align:center;border-left:1px solid var(--line)}
+.brf .nums div:first-child{border-left:0}
+.brf .nums b{display:block;font-size:20px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+.brf .nums small{font-size:12px}
+.brf .cs{display:flex;flex-wrap:wrap;gap:6px}
+.brf .cs span{font-size:12px;color:#4d5159;background:#ebecef;border-radius:500px;padding:3px 10px;white-space:nowrap}
+.brf .cs b{color:var(--ink);font-weight:700}
+.brf h4{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);margin:16px 0 4px;font-weight:700}
+.brf h4 .ic{width:15px;height:15px;color:var(--g)}
+.brf .hl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;padding:10px 12px;background:#fff;border-radius:8px;margin-top:6px;min-height:52px}
+.brf .hl .d{font-size:12px;font-weight:700;color:#4d5159;background:#ebecef;border-radius:4px;padding:2px 0;width:3.6em;text-align:center}
+.brf .hl .d.k{background:#212124;color:#fff}
+.brf .hl span{display:block;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brf .hl em{display:block;font-style:normal;font-size:12px;color:var(--g);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brf .hl .ic{width:16px;height:16px;color:var(--g2)}
 .feed{list-style:none;margin:0;padding:0}
 .it{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer;text-align:left;width:100%;align-items:flex-start}
 .th{width:108px;height:108px;border-radius:6px;flex:none;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:10px;color:#fff}
@@ -208,13 +217,13 @@ const drawBrief=()=>{
  const nw=o.filter(d=>d.new).sort((a,b)=>a.left-b.left),td=o.filter(d=>d.left===0),wk=o.filter(d=>d.left<=7);
  const [,m,dd]=DATE.split('-').map(Number);
  const byCat=CATS.map(([c])=>[c,nw.filter(d=>d.cats.includes(c)).length]).filter(x=>x[1]);
- const line=(d,lab)=>`<button class="hl" data-id="${esc(d.id)}"><b>${lab}</b><span>${esc(d.title)}</span></button>`;
- briefEl.innerHTML=`<div class="brf"><div class="t"><i data-lucide="sun" class="ic"></i>${m}월 ${dd}일 브리핑${S.cat?` · ${esc(S.cat)}`:''}</div>
- <p class="s">새 공고 <b>${nw.length}건</b>이 올라왔고, 오늘 마감 ${td.length}건 · 이번 주 마감 ${wk.length}건이에요.</p>
- ${byCat.length?`<div class="cs">${byCat.map(([c,n])=>`<span style="background:${COL(c)}">${c} ${n}</span>`).join('')}</div>`:''}
- ${nw.length?`<h4>새로 올라온 공고</h4>${nw.filter(d=>d.left>0).slice(0,4).map(d=>line(d,ddTxt(d))).join('')}`:''}
- ${td.length?`<h4>오늘 마감</h4>${td.slice(0,3).map(d=>line(d,'오늘')).join('')}`:''}</div>`};
-
+ const line=(d,lab,k)=>`<button class="hl" data-id="${esc(d.id)}"><span class="d ${k?'k':''}">${lab}</span><span>${esc(d.title)}<em>${esc(d.host||'주최 미상')}</em></span><i data-lucide="chevron-right" class="ic"></i></button>`;
+ const dl=d=>d.left>=99?'미정':`D-${d.left}`;
+ briefEl.innerHTML=`<div class="brf"><div class="t"><i data-lucide="sun" class="ic"></i>${m}월 ${dd}일 브리핑<small>${S.cat?esc(S.cat):'전체 분야'}</small></div>
+ <div class="nums"><div><b>${nw.length}</b><small>새 공고</small></div><div><b>${td.length}</b><small>오늘 마감</small></div><div><b>${wk.length}</b><small>이번 주 마감</small></div></div>
+ ${byCat.length&&!S.cat?`<div class="cs">${byCat.map(([c,n])=>`<span>${c} <b>${n}</b></span>`).join('')}</div>`:''}
+ ${td.length?`<h4><i data-lucide="alarm-clock" class="ic"></i>오늘 마감</h4>${td.slice(0,3).map(d=>line(d,'오늘',1)).join('')}`:''}
+ ${nw.filter(d=>d.left>0).length?`<h4><i data-lucide="bell-plus" class="ic"></i>새로 올라온 공고</h4>${nw.filter(d=>d.left>0).slice(0,3).map(d=>line(d,dl(d))).join('')}`:''}</div>`};
 const thumb=(c,small)=>`<span class="th" style="background:${COL(c)}"><i data-lucide="${ICON[c]}" class="ic"></i>${small?'':`<span>${esc(c)}</span>`}</span>`;
 const item=d=>{const c=d.cats[0]||'AI';return `<li><button class="it" data-id="${esc(d.id)}">${thumb(c)}
  <span class="bd"><h3>${esc(d.title)}</h3>
