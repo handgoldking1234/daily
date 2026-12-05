@@ -407,6 +407,48 @@ def write_site(items, cfg, seen, today):
         json.dumps({"date": day, "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out}, ensure_ascii=False, indent=0),
         encoding="utf-8")
     print(f"[웹] public/contests.json {len(out)}건 저장")
+    write_seo(out, day, datetime.now(KST).strftime("%Y-%m-%d %H:%M"))
+
+
+# ---------- 검색엔진용 정적 페이지 (네이버·구글이 읽을 수 있는 HTML 목록 + 사이트맵) ----------
+SITE = "https://gongmo.iux.kr"
+
+
+def write_seo(out, day, updated):
+    esc = html.escape
+    cats = ["AI", "로고·디자인", "제안서·기획", "소설·문학", "영상", "영화제"]
+    open_items = [o for o in out if o["dday"] is None or o["dday"] >= 0]
+    sec = []
+    for c in cats:
+        rows = sorted([o for o in open_items if c in o["cats"]], key=lambda o: 999 if o["dday"] is None else o["dday"])
+        if not rows:
+            continue
+        li = "".join(
+            f'<li><a href="{esc(o["url"])}" rel="nofollow noopener" target="_blank">{esc(o["title"])}</a>'
+            f'<span>{esc(o["host"] or "주최 미상")} · {"D-day" if o["dday"] == 0 else ("일정 확인" if o["dday"] is None else "D-" + str(o["dday"]))}'
+            f'{" · " + esc(o["prize"]) if o.get("prize") else ""}</span></li>' for o in rows)
+        sec.append(f'<section><h2>{esc(c)} 공모전 <small>{len(rows)}건</small></h2><ul>{li}</ul></section>')
+    page = f"""<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{day} 공모전 전체 목록 - AI·로고·제안서·소설·영상·영화제 | 매일공모</title>
+<meta name="description" content="{day} 기준 접수 중인 공모전 {len(open_items)}건. AI, 로고·디자인, 제안서·기획, 소설·문학, 영상, 영화제 분야별 마감일과 상금 정리.">
+<link rel="canonical" href="{SITE}/all.html"><meta property="og:title" content="{day} 공모전 전체 목록 | 매일공모">
+<meta property="og:image" content="{SITE}/og.png"><meta property="og:url" content="{SITE}/all.html">
+<style>body{{margin:0;font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;color:#212124}}main{{max-width:760px;margin:0 auto;padding:20px 16px 60px}}
+h1{{font-size:26px;line-height:1.3}}h2{{font-size:19px;margin:28px 0 6px;border-bottom:2px solid #212124;padding-bottom:6px}}h2 small{{color:#868b94;font-weight:400;font-size:14px}}
+ul{{list-style:none;padding:0;margin:0}}li{{padding:10px 0;border-bottom:1px solid #eaebee}}li a{{color:#212124;text-decoration:none;font-weight:500}}
+li span{{display:block;color:#868b94;font-size:13px}}.top{{display:inline-block;margin:6px 0 10px;background:#212124;color:#fff;border-radius:6px;padding:8px 14px;text-decoration:none}}</style></head>
+<body><main><a class="top" href="/">매일공모 앱으로 보기</a>
+<h1>{day} 접수 중인 공모전 전체 목록</h1>
+<p>위비티·콘테스트코리아·씽유·링커리어에 올라온 공모전을 매일 아침 모아 분야별로 정리했어요. 업데이트 {esc(updated)}. 참가 자격과 제출 규격은 각 공고 원문에서 확인하세요.</p>
+{''.join(sec)}
+</main></body></html>"""
+    (ROOT / "public" / "all.html").write_text(page, encoding="utf-8")
+    (ROOT / "public" / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f'<url><loc>{SITE}/</loc><lastmod>{day}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n'
+        f'<url><loc>{SITE}/all.html</loc><lastmod>{day}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n</urlset>\n',
+        encoding="utf-8")
 
 
 # ---------- 실행 ----------
