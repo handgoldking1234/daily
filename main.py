@@ -387,6 +387,39 @@ def send_kakao(picked, today):
 
 
 # ---------- 웹앱용 데이터 (Vercel이 public/ 을 배포) ----------
+# ---------- 마감된 공고 보관 (목록에서 사라졌거나 마감일이 지난 공고를 따로 모아 둔다) ----------
+CLOSED_KEEP_DAYS = 45
+
+
+def split_closed(out, day):
+    """오늘 목록(out)을 접수 중과 마감으로 나누고, 어제까지 있다가 사라진 공고도 마감으로 옮긴다."""
+    from datetime import date, timedelta
+    today = date.fromisoformat(day)
+    path = ROOT / "public" / "contests.json"
+    prev = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    closed = {c["id"]: c for c in prev.get("closed", [])}
+    open_now = [o for o in out if o["dday"] is None or o["dday"] >= 0]
+    ids = {o["id"] for o in open_now}
+    titles = {norm(o["title"]) for o in open_now}
+    try:
+        pday = date.fromisoformat(str(prev.get("date")))
+    except ValueError:
+        pday = today
+    gone = [(o, pday) for o in prev.get("items", []) if o["id"] not in ids and norm(o["title"]) not in titles]
+    gone += [(o, today) for o in out if o["dday"] is not None and o["dday"] < 0]
+    for o, base in gone:
+        end = base + timedelta(days=o["dday"]) if o.get("dday") is not None else today - timedelta(days=1)
+        if end >= today:  # 마감일 전에 원문 사이트에서 내려간 공고
+            end = today - timedelta(days=1)
+        c = {k: o.get(k) for k in ("id", "title", "field", "host", "url", "sources", "target", "cats", "prize", "prize_val")}
+        c["end"] = end.isoformat()
+        closed.setdefault(o["id"], c)
+    limit = (today - timedelta(days=CLOSED_KEEP_DAYS)).isoformat()
+    rows = [c for c in closed.values() if c["id"] not in ids and norm(c["title"]) not in titles and c["end"] >= limit]
+    rows.sort(key=lambda c: c["end"], reverse=True)
+    return open_now, rows
+
+
 def write_site(items, cfg, seen, today):
     """관심 카테고리와 상관없이 6개 분야 전부를 웹앱에 싣는다."""
     allcfg = json.loads(json.dumps(cfg))
@@ -402,11 +435,12 @@ def write_site(items, cfg, seen, today):
     fs_path.parent.mkdir(exist_ok=True)
     fs_path.write_text(json.dumps(fs, ensure_ascii=False, indent=0), encoding="utf-8")
     out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "prize", "prize_val")} for p in rows]
+    out, closed = split_closed(out, day)
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
-        json.dumps({"date": day, "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out}, ensure_ascii=False, indent=0),
+        json.dumps({"date": day, "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "source": "위비티·콘테스트코리아·씽유·링커리어", "items": out, "closed": closed}, ensure_ascii=False, indent=0),
         encoding="utf-8")
-    print(f"[웹] public/contests.json {len(out)}건 저장")
+    print(f"[웹] public/contests.json 접수 중 {len(out)}건 · 마감 {len(closed)}건 저장")
     write_seo(out, day, datetime.now(KST).strftime("%Y-%m-%d %H:%M"))
 
 

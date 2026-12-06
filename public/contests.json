@@ -5993,5 +5993,268 @@
 "prize": "총상금 600만원",
 "prize_val": 600
 }
+],
+"closed": [
+{
+"id": "wevity:112433",
+"title": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
+"field": "기획/아이디어 한국어촌어항공단",
+"host": "한국어촌어항공단",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112433",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "1등 100만원",
+"prize_val": 100,
+"end": "2026-12-05"
+},
+{
+"id": "wevity:111852",
+"title": "건전한 사이버 세상 만들기 디지털 공감 숏폼 공모전 (내용수정)",
+"field": "영상/UCC/사진 (사단법인)한국인터넷기업협회",
+"host": "(사단법인)한국인터넷기업협회",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111852",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "1등 200만원",
+"prize_val": 200,
+"end": "2026-12-05"
+},
+{
+"id": "wevity:112437",
+"title": "신라불교초전지 가족사진 공모전",
+"field": "영상/UCC/사진 구미도시공사 신라불교초전지",
+"host": "구미도시공사 신라불교초전지",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112437",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-05"
+},
+{
+"id": "ck:202611160032",
+"title": "[국립아시아문화전당재단] 2027 국립아시아문화전당재단 미디어아트 협력 전시 기관 공모",
+"field": "미술•디자인•웹툰",
+"host": "국립아시아문화전당재단",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611160032",
+"sources": [
+"콘테스트코리아"
+],
+"target": "해당자",
+"cats": [
+"로고·디자인"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-05"
+},
+{
+"id": "wevity:112431",
+"title": "복지급여 신청주의 개선 대국민 정책브랜드 공모전",
+"field": "광고/마케팅 보건복지부",
+"host": "보건복지부",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112431",
+"sources": [
+"위비티",
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-04"
+},
+{
+"id": "wevity:112296",
+"title": "세종사이버대 전기전자공학과 우리 주변의 전기·에너지 이야기 사진 공모전",
+"field": "영상/UCC/사진 세종사이버대 전기전자공학과",
+"host": "세종사이버대 전기전자공학과",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112296",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "1등 30만원",
+"prize_val": 30,
+"end": "2026-12-04"
+},
+{
+"id": "wevity:112234",
+"title": "제2회 저상버스 인식개선 사진·AI 이미지 공모전",
+"field": "광고/마케팅 부산뇌병변복지관",
+"host": "부산뇌병변복지관",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112234",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"prize": "1등 30만원",
+"prize_val": 30,
+"end": "2026-12-04"
+},
+{
+"id": "wevity:112178",
+"title": "2027년 경향신문 신춘문예",
+"field": "문학/글/시나리오 경향신문",
+"host": "경향신문",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112178",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"prize": "1등 500만원",
+"prize_val": 500,
+"end": "2026-12-04"
+},
+{
+"id": "wevity:112170",
+"title": "2027 전북일보 신춘문예 공모",
+"field": "문학/글/시나리오 전북일보",
+"host": "전북일보",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112170",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"prize": "1등 300만원",
+"prize_val": 300,
+"end": "2026-12-04"
+},
+{
+"id": "wevity:112154",
+"title": "제74회 세계 한센병의 날 한센병 바로 알기 영상 공모전",
+"field": "영상/UCC/사진 한국한센복지협회",
+"host": "한국한센복지협회",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112154",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "1등 70만원",
+"prize_val": 70,
+"end": "2026-12-04"
+},
+{
+"id": "ty:68333",
+"title": "사운드 오브 어스 - 2026 장애인식개선 AI 음원 공모전",
+"field": "",
+"host": "제주관광대학교 앵커사업단",
+"url": "https://thinkyou.co.kr/contest/68333/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"prize": "최고 100만원",
+"prize_val": 100,
+"end": "2026-12-04"
+},
+{
+"id": "ty:68172",
+"title": "서울 로컬브랜드 AI 숏폼 공모전",
+"field": "",
+"host": "명지전문대학",
+"url": "https://thinkyou.co.kr/contest/68172/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"prize": "최고 100만원",
+"prize_val": 100,
+"end": "2026-12-04"
+},
+{
+"id": "ty:68088",
+"title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
+"field": "",
+"host": "명지전문대학",
+"url": "https://thinkyou.co.kr/contest/68088/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"prize": "총상금 200만원",
+"prize_val": 200,
+"end": "2026-12-04"
+},
+{
+"id": "ty:67983",
+"title": "제74회 세계 한센병의 날 한센병 바로 알기 영상 공모",
+"field": "",
+"host": "한국한센복지협회",
+"url": "https://thinkyou.co.kr/contest/67983/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "최고 70만원",
+"prize_val": 70,
+"end": "2026-12-04"
+},
+{
+"id": "ck:202611260043",
+"title": "화순군립최상준미술관 2027년 전시 작가 선정 공모",
+"field": "미술•디자인•웹툰",
+"host": "화순군립최상준미술관",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611260043",
+"sources": [
+"콘테스트코리아"
+],
+"target": "일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
+"cats": [
+"로고·디자인"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-04"
+}
 ]
 }

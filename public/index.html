@@ -165,7 +165,8 @@ small,.mute{color:var(--g);font-size:13px}
 
 <style>
 .tabbar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);z-index:10}
-.tabbar .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tabbar .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+li.cl .th{filter:grayscale(1);opacity:.55}li.cl h3{color:#868b94}
 .tabbar button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0 9px;min-height:58px;font-size:11px;color:var(--ink)}
 .tabbar button .ic{width:24px;height:24px;stroke-width:1.7}
 .tabbar button[aria-selected=true]{font-weight:700}
@@ -193,6 +194,7 @@ small,.mute{color:var(--g);font-size:13px}
   <button role="tab" data-v="today" aria-selected="true"><i data-lucide="house" class="ic"></i>홈</button>
   <button role="tab" data-v="all" aria-selected="false"><i data-lucide="layout-list" class="ic"></i>전체 공모</button>
   <button role="tab" data-v="saved" aria-selected="false"><i data-lucide="heart" class="ic"></i>관심목록</button>
+  <button role="tab" data-v="closed" aria-selected="false"><i data-lucide="archive" class="ic"></i>마감</button>
   <button role="tab" data-v="research" aria-selected="false"><i data-lucide="chart-no-axes-column" class="ic"></i>분석</button>
 </div></nav>
 <div class="dim" id="dim"></div>
@@ -227,7 +229,7 @@ const listEl=document.getElementById('list'),chipsEl=document.getElementById('ch
 const open=()=>DATA.filter(d=>d.left>=0);
 const ddTxt=d=>d.left<0?'마감':d.left>=99?'일정 확인':d.left===0?'오늘 마감':`D-${d.left}`;
 
-const drawChips=()=>{const o=open();
+const drawChips=()=>{const o=S.view==='closed'?DATA.filter(d=>d.left<0):open();
  chipsEl.innerHTML=[['','전체','layout-grid']].concat(CATS.map(([c,i])=>[c,c,i])).map(([v,l,i])=>`<button class="tab" role="tab" data-c="${v}" aria-selected="${S.cat===v}">${l} <small>${v?o.filter(d=>d.cats.includes(v)).length:o.length}</small></button>`).join('')};
 const drawDash=()=>{const o=open().filter(d=>!S.cat||d.cats.includes(S.cat));
  const box=(k,ic,bg,fg,v,l)=>`<button class="db" data-k="${k}" aria-pressed="${k==='saved'?S.view==='saved':k==='all'?S.view==='all'&&!S.quick:S.quick===k}"><span class="r"><span class="tx"><small>${l}</small><b>${v}</b></span><span class="bx" style="background:${bg};color:${fg}"><i data-lucide="${ic}" class="ic"></i></span></span></button>`;
@@ -247,10 +249,10 @@ const drawBrief=()=>{
  ${td.length?`<h4><i data-lucide="alarm-clock" class="ic"></i>오늘 마감</h4>${td.slice(0,3).map(d=>line(d,'오늘',1)).join('')}`:''}
  ${nw.filter(d=>d.left>0).length?`<h4><i data-lucide="bell-plus" class="ic"></i>새로 올라온 공고</h4>${nw.filter(d=>d.left>0).slice(0,3).map(d=>line(d,dl(d))).join('')}`:''}</div>`};
 const thumb=(c,small)=>`<span class="th" style="background:${COL(c)}"><i data-lucide="${ICON[c]}" class="ic"></i>${small?'':`<span>${esc(c)}</span>`}</span>`;
-const item=d=>{const c=d.cats[0]||'AI';return `<li><button class="it" data-id="${esc(d.id)}">${thumb(c)}
+const item=d=>{const c=d.cats[0]||'AI';return `<li${d.left<0?' class="cl"':''}><button class="it" data-id="${esc(d.id)}">${thumb(c)}
  <span class="bd"><h3>${esc(d.title)}</h3>
  <span class="m">${esc(d.host||'주최 미상')} · ${esc(d.sources.join('·'))}</span>
- <span class="p"><span class="${d.left<=3&&d.left>=0?'hot':''}">${ddTxt(d)}</span>${d.prize?`<span class="pz">${esc(d.prize)}</span>`:`${d.left>=0&&d.left<99?`<small>${fmt(d.dl)} 마감</small>`:''}`}${d.new?'<span class="bdg n">NEW</span>':''}${d.cats.slice(1).map(x=>`<span class="bdg">${esc(x)}</span>`).join('')}</span>
+ <span class="p"><span class="${d.left<=3&&d.left>=0?'hot':''}">${ddTxt(d)}</span>${d.left<0?`<small>${fmt(d.dl)} 마감</small>`:''}${d.prize?`<span class="pz">${esc(d.prize)}</span>`:`${d.left>=0&&d.left<99?`<small>${fmt(d.dl)} 마감</small>`:''}`}${d.new?'<span class="bdg n">NEW</span>':''}${d.cats.slice(1).map(x=>`<span class="bdg">${esc(x)}</span>`).join('')}</span>
 </span></button><button class="lk" data-id="${esc(d.id)}" aria-label="${saved.has(d.id)?'관심목록에서 빼기':'관심목록에 담기'}" aria-pressed="${saved.has(d.id)}"><i data-lucide="heart" class="ic"></i></button></li>`};
 
 const draw=()=>{
@@ -258,16 +260,17 @@ const draw=()=>{
  const res=S.view==='research';
  document.getElementById('v-list').hidden=res;document.getElementById('v-research').hidden=!res;
  chipsEl.hidden=res;
- document.getElementById('locTxt').textContent=res?'경쟁사 분석':S.view==='saved'?'관심목록':'매일공모';
+ document.getElementById('locTxt').textContent=res?'경쟁사 분석':S.view==='saved'?'관심목록':S.view==='closed'?'마감된 공모':'매일공모';
  if(!res){
+  const cv=S.view==='closed';document.getElementById('dash').style.display=cv?'none':'';
   drawChips();drawDash();drawBrief();
-  let r=DATA.filter(d=>S.view==='saved'?saved.has(d.id):d.left>=0);
+  let r=DATA.filter(d=>S.view==='saved'?saved.has(d.id):cv?d.left<0:d.left>=0);
   if(S.view==='today'&&!S.quick)r=r.filter(d=>d.new||d.left<=7);
   if(S.quick==='new')r=r.filter(d=>d.new);if(S.quick==='multi')r=r.filter(d=>d.sources.length>1);if(S.quick==='soon')r=r.filter(d=>d.left<=3);if(S.quick==='week')r=r.filter(d=>d.left<=7);
   if(S.cat)r=r.filter(d=>d.cats.includes(S.cat));
   const q=S.q.trim();if(q)r=r.filter(d=>(d.title+d.host).includes(q));
-  r.sort(S.view==='all'&&!S.quick?(a,b)=>b.new-a.new||a.left-b.left:(a,b)=>(a.left<0)-(b.left<0)||a.left-b.left);
-  listEl.innerHTML=r.length?r.slice(0,limit).map(item).join(''):`<li class="empty"><i data-lucide="${S.view==='saved'?'heart':'inbox'}" class="ic"></i>${S.view==='saved'?'하트를 눌러 관심 공모전을 모아 보세요.':DATA.length?'조건에 맞는 공모전이 없어요.':'아직 수집된 공고가 없어요.'}</li>`;
+  r.sort(cv?(a,b)=>b.left-a.left:S.view==='all'&&!S.quick?(a,b)=>b.new-a.new||a.left-b.left:(a,b)=>(a.left<0)-(b.left<0)||a.left-b.left);
+  listEl.innerHTML=r.length?r.slice(0,limit).map(item).join(''):`<li class="empty"><i data-lucide="${S.view==='saved'?'heart':cv?'archive':'inbox'}" class="ic"></i>${S.view==='saved'?'하트를 눌러 관심 공모전을 모아 보세요.':cv?'마감된 공모전이 아직 없어요.':DATA.length?'조건에 맞는 공모전이 없어요.':'아직 수집된 공고가 없어요.'}</li>`;
   document.getElementById('moreBtn').hidden=r.length<=limit;
  }
  icons();
@@ -293,7 +296,7 @@ document.getElementById('dash').addEventListener('click',e=>{const b=e.target.cl
  limit=30;draw()});
 document.getElementById('schBtn').addEventListener('click',()=>{const s=document.getElementById('sch');s.classList.toggle('on');if(s.classList.contains('on'))document.getElementById('q').focus()});
 document.getElementById('bellBtn').addEventListener('click',()=>showSheet(`<h3 style="margin-top:0">매일 아침 8시 브리핑</h3><p style="color:#4d5159;font-size:15px">공고는 매일 아침 8시에 새로 모아요. 관심 분야의 새 공고와 3일 안에 마감되는 공고는 이메일과 카카오톡(나에게 보내기)으로도 보내드려요. 관심 분야와 받는 곳은 저장소의 config.json과 Secrets에서 정해요.</p><div class="act"><button class="hv" style="border:0" aria-label="닫기" id="cls"><i data-lucide="x" class="ic"></i></button></div>`));
-const q=document.getElementById('q');q.addEventListener('input',()=>{S.q=q.value;if(S.view!=='all'&&S.view!=='today')S.view='all';limit=30;draw()});
+const q=document.getElementById('q');q.addEventListener('input',()=>{S.q=q.value;if(S.view!=='all'&&S.view!=='today'&&S.view!=='closed')S.view='all';limit=30;draw()});
 document.getElementById('moreBtn').addEventListener('click',()=>{limit+=30;draw()});
 listEl.addEventListener('click',e=>{
  const h=e.target.closest('.lk');
@@ -312,8 +315,10 @@ draw();
 fetch('contests.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
  DATE=String(j.date);const [y,m,d]=DATE.split('-').map(Number);const gap=Math.round((now-new Date(y,m-1,d))/864e5);
  DATA=(j.items||[]).map(it=>{const left=it.dday==null?99:it.dday-gap;const dl=new Date(now);dl.setDate(dl.getDate()+left);
-  return{...it,id:String(it.id),cats:it.cats||[],sources:it.sources||[it.source||''],left,dl,new:!!it.new&&gap===0}});
- document.getElementById('src').textContent=`${j.updated||j.date+' 08시'} 업데이트 · ${j.source} · ${DATA.length}건`;
+  return{...it,id:String(it.id),cats:it.cats||[],sources:it.sources||[it.source||''],left,dl,new:!!it.new&&gap===0}})
+ .concat((j.closed||[]).map(it=>{const [a,b,c]=String(it.end).split('-').map(Number);const dl=new Date(a,b-1,c);
+  return{...it,id:String(it.id),cats:it.cats||[],sources:it.sources||[],left:Math.min(-1,Math.round((dl-now)/864e5)),dl,new:false}}));
+ document.getElementById('src').textContent=`${j.updated||j.date+' 08시'} 업데이트 · ${j.source} · 접수 중 ${open().length}건 · 마감 ${DATA.length-open().length}건`;
  draw();
 }).catch(()=>{document.getElementById('src').textContent='공고를 불러오지 못했어요. 잠시 후 다시 열어 주세요.'});
 }
