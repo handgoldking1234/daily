@@ -315,7 +315,8 @@ draw();
 fetch('contests.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
  DATE=String(j.date);const [y,m,d]=DATE.split('-').map(Number);const gap=Math.round((now-new Date(y,m-1,d))/864e5);
  DATA=(j.items||[]).map(it=>{const left=it.dday==null?99:it.dday-gap;const dl=new Date(now);dl.setDate(dl.getDate()+left);
-  return{...it,id:String(it.id),cats:it.cats||[],sources:it.sources||[it.source||''],left,dl,new:!!it.new&&gap===0}})
+  let nw=!!it.new&&gap===0;if(it.first){const [fy,fm,fd]=String(it.first).split('-').map(Number);nw=Math.round((now-new Date(fy,fm-1,fd))/864e5)<=1}
+  return{...it,id:String(it.id),cats:it.cats||[],sources:it.sources||[it.source||''],left,dl,new:nw}})
  .concat((j.closed||[]).map(it=>{const [a,b,c]=String(it.end).split('-').map(Number);const dl=new Date(a,b-1,c);
   return{...it,id:String(it.id),cats:it.cats||[],sources:it.sources||[],left:Math.min(-1,Math.round((dl-now)/864e5)),dl,new:false}}));
  document.getElementById('src').textContent=`${j.updated||j.date+' 08시'} 업데이트 · ${j.source} · 접수 중 ${open().length}건 · 마감 ${DATA.length-open().length}건`;

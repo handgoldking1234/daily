@@ -19,7 +19,8 @@
 ],
 "new": true,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-13"
 },
 {
 "id": "wevity:112819",
@@ -37,7 +38,8 @@
 ],
 "new": true,
 "prize": "총상금 5억 원",
-"prize_val": 50000
+"prize_val": 50000,
+"first": "2026-12-13"
 },
 {
 "id": "wevity:112343",
@@ -57,7 +59,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112784",
@@ -76,7 +79,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112732",
@@ -99,7 +103,8 @@
 ],
 "new": false,
 "prize": "1등 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112705",
@@ -118,7 +123,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112703",
@@ -136,7 +142,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-05"
 },
 {
 "id": "wevity:112699",
@@ -154,7 +161,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112675",
@@ -174,7 +182,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112630",
@@ -194,7 +203,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112559",
@@ -213,7 +223,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112505",
@@ -232,7 +243,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112451",
@@ -251,7 +263,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112334",
@@ -269,7 +282,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111762",
@@ -287,7 +301,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030020",
@@ -305,7 +320,8 @@
 ],
 "new": false,
 "prize": "총상금 156만원",
-"prize_val": 156
+"prize_val": 156,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611260048",
@@ -323,7 +339,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030003",
@@ -341,7 +358,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611250017",
@@ -361,7 +379,8 @@
 ],
 "new": false,
 "prize": "총상금 260만원",
-"prize_val": 260
+"prize_val": 260,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68329",
@@ -380,7 +399,8 @@
 ],
 "new": false,
 "prize": "최고 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68014",
@@ -398,7 +418,8 @@
 ],
 "new": false,
 "prize": "최고 59만원",
-"prize_val": 59
+"prize_val": 59,
+"first": "2026-12-04"
 },
 {
 "id": "ty:67763",
@@ -417,7 +438,8 @@
 ],
 "new": false,
 "prize": "총상금 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-05"
 },
 {
 "id": "ty:67539",
@@ -435,7 +457,8 @@
 ],
 "new": false,
 "prize": "최고 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-05"
 },
 {
 "id": "lk:370299",
@@ -453,7 +476,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112718",
@@ -471,7 +495,8 @@
 ],
 "new": false,
 "prize": "1등 20만원",
-"prize_val": 20
+"prize_val": 20,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112665",
@@ -489,7 +514,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112627",
@@ -508,7 +534,8 @@
 ],
 "new": false,
 "prize": "1등 10만원",
-"prize_val": 10
+"prize_val": 10,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112609",
@@ -528,7 +555,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112541",
@@ -547,7 +575,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112299",
@@ -568,7 +597,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030023",
@@ -587,7 +617,8 @@
 ],
 "new": false,
 "prize": "총상금 340만원",
-"prize_val": 340
+"prize_val": 340,
+"first": "2026-12-11"
 },
 {
 "id": "ck:202612010009",
@@ -605,7 +636,8 @@
 ],
 "new": false,
 "prize": "총상금 20만원",
-"prize_val": 20
+"prize_val": 20,
+"first": "2026-12-09"
 },
 {
 "id": "ck:202612070008",
@@ -625,7 +657,8 @@
 ],
 "new": false,
 "prize": "총상금 80만원",
-"prize_val": 80
+"prize_val": 80,
+"first": "2026-12-08"
 },
 {
 "id": "ck:202612030032",
@@ -643,7 +676,8 @@
 ],
 "new": false,
 "prize": "총상금 350만원",
-"prize_val": 350
+"prize_val": 350,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68438",
@@ -662,7 +696,8 @@
 ],
 "new": false,
 "prize": "최고 10만원",
-"prize_val": 10
+"prize_val": 10,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112792",
@@ -681,7 +716,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112711",
@@ -701,7 +737,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112632",
@@ -721,7 +758,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112557",
@@ -740,7 +778,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112226",
@@ -759,7 +798,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112145",
@@ -777,7 +817,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611260017",
@@ -795,7 +836,8 @@
 ],
 "new": false,
 "prize": "총상금 110만원",
-"prize_val": 110
+"prize_val": 110,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611260042",
@@ -815,7 +857,8 @@
 ],
 "new": false,
 "prize": "총상금 170만원",
-"prize_val": 170
+"prize_val": 170,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112652",
@@ -833,7 +876,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112528",
@@ -852,7 +896,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611260045",
@@ -870,7 +915,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240003",
@@ -889,7 +935,8 @@
 ],
 "new": false,
 "prize": "총상금 110만원",
-"prize_val": 110
+"prize_val": 110,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68264",
@@ -907,7 +954,8 @@
 ],
 "new": false,
 "prize": "최고 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "lk:370768",
@@ -925,7 +973,8 @@
 ],
 "new": false,
 "prize": "총상금 120만원",
-"prize_val": 120
+"prize_val": 120,
+"first": "2026-12-11"
 },
 {
 "id": "wevity:112443",
@@ -945,7 +994,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111856",
@@ -963,7 +1013,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "lk:370296",
@@ -981,7 +1032,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112707",
@@ -1001,7 +1053,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112654",
@@ -1019,7 +1072,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112551",
@@ -1039,7 +1093,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112467",
@@ -1060,7 +1115,8 @@
 ],
 "new": false,
 "prize": "1등 250만원",
-"prize_val": 250
+"prize_val": 250,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112038",
@@ -1078,7 +1134,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110872",
@@ -1097,7 +1154,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110570",
@@ -1115,7 +1173,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030021",
@@ -1133,7 +1192,8 @@
 ],
 "new": false,
 "prize": "총상금 1,050만원",
-"prize_val": 1050
+"prize_val": 1050,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240029",
@@ -1151,7 +1211,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112815",
@@ -1170,7 +1231,8 @@
 ],
 "new": false,
 "prize": "1등 120만원",
-"prize_val": 120
+"prize_val": 120,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112810",
@@ -1189,7 +1251,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-12"
 },
 {
 "id": "wevity:112809",
@@ -1210,7 +1273,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-12"
 },
 {
 "id": "wevity:112798",
@@ -1231,7 +1295,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112685",
@@ -1252,7 +1317,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112660",
@@ -1272,7 +1338,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112629",
@@ -1292,7 +1359,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112414",
@@ -1312,7 +1380,8 @@
 ],
 "new": false,
 "prize": "1등 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112285",
@@ -1330,7 +1399,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112277",
@@ -1348,7 +1418,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612010037",
@@ -1367,7 +1438,8 @@
 ],
 "new": false,
 "prize": "총상금 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190044",
@@ -1386,7 +1458,8 @@
 ],
 "new": false,
 "prize": "총상금 960만원",
-"prize_val": 960
+"prize_val": 960,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68535",
@@ -1404,7 +1477,8 @@
 ],
 "new": false,
 "prize": "최고 120만원",
-"prize_val": 120
+"prize_val": 120,
+"first": "2026-12-10"
 },
 {
 "id": "ty:68335",
@@ -1423,7 +1497,8 @@
 ],
 "new": false,
 "prize": "총상금 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68036",
@@ -1441,7 +1516,8 @@
 ],
 "new": false,
 "prize": "최고 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-07"
 },
 {
 "id": "ck:202611240022",
@@ -1459,7 +1535,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112766",
@@ -1480,7 +1557,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-08"
 },
 {
 "id": "ck:202612070043",
@@ -1500,7 +1578,8 @@
 ],
 "new": false,
 "prize": "총상금 520만원",
-"prize_val": 520
+"prize_val": 520,
+"first": "2026-12-08"
 },
 {
 "id": "ck:202611270013",
@@ -1518,7 +1597,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-07"
 },
 {
 "id": "wevity:112698",
@@ -1536,7 +1616,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112490",
@@ -1554,7 +1635,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112295",
@@ -1573,7 +1655,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110817",
@@ -1593,7 +1676,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612040035",
@@ -1613,7 +1697,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240019",
@@ -1631,7 +1716,8 @@
 ],
 "new": false,
 "prize": "총상금 190만원",
-"prize_val": 190
+"prize_val": 190,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68537",
@@ -1649,7 +1735,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "lk:370450",
@@ -1667,7 +1754,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "lk:370298",
@@ -1686,7 +1774,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112742",
@@ -1707,7 +1796,8 @@
 ],
 "new": false,
 "prize": "1등 700만원",
-"prize_val": 700
+"prize_val": 700,
+"first": "2026-12-06"
 },
 {
 "id": "wevity:112445",
@@ -1727,7 +1817,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030015",
@@ -1746,7 +1837,8 @@
 ],
 "new": false,
 "prize": "총상금 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-11"
 },
 {
 "id": "lk:369478",
@@ -1765,7 +1857,8 @@
 ],
 "new": false,
 "prize": "총상금 425만원",
-"prize_val": 425
+"prize_val": 425,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112771",
@@ -1784,7 +1877,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-08"
 },
 {
 "id": "ck:202611250027",
@@ -1802,7 +1896,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611250016",
@@ -1820,7 +1915,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68521",
@@ -1838,7 +1934,8 @@
 ],
 "new": false,
 "prize": "최고 5만원",
-"prize_val": 5
+"prize_val": 5,
+"first": "2026-12-09"
 },
 {
 "id": "ty:67929",
@@ -1856,7 +1953,8 @@
 ],
 "new": false,
 "prize": "최고 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "lk:369548",
@@ -1874,7 +1972,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:109966",
@@ -1893,7 +1992,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111222",
@@ -1913,7 +2013,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612010035",
@@ -1931,7 +2032,8 @@
 ],
 "new": false,
 "prize": "총상금 385만원",
-"prize_val": 385
+"prize_val": 385,
+"first": "2026-12-04"
 },
 {
 "id": "ty:67901",
@@ -1949,7 +2051,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "lk:369897",
@@ -1967,7 +2070,8 @@
 ],
 "new": false,
 "prize": "총상금 170만원",
-"prize_val": 170
+"prize_val": 170,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112682",
@@ -1987,7 +2091,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112730",
@@ -2005,7 +2110,8 @@
 ],
 "new": false,
 "prize": "1등 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112729",
@@ -2026,7 +2132,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-10"
 },
 {
 "id": "ty:68542",
@@ -2045,7 +2152,8 @@
 ],
 "new": false,
 "prize": "최고 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-10"
 },
 {
 "id": "ty:68415",
@@ -2064,7 +2172,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112550",
@@ -2083,7 +2192,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112488",
@@ -2103,7 +2213,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110826",
@@ -2122,7 +2233,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111812",
@@ -2140,7 +2252,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112817",
@@ -2161,7 +2274,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112785",
@@ -2179,7 +2293,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112724",
@@ -2198,7 +2313,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112717",
@@ -2216,7 +2332,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112696",
@@ -2234,7 +2351,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112692",
@@ -2255,7 +2373,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112658",
@@ -2274,7 +2393,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112615",
@@ -2294,7 +2414,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112613",
@@ -2313,7 +2434,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112600",
@@ -2331,7 +2453,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112585",
@@ -2349,7 +2472,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112563",
@@ -2369,7 +2493,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112552",
@@ -2389,7 +2514,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112542",
@@ -2407,7 +2533,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112487",
@@ -2426,7 +2553,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112330",
@@ -2445,7 +2573,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112319",
@@ -2464,7 +2593,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111800",
@@ -2483,7 +2613,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111655",
@@ -2501,7 +2632,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111065",
@@ -2519,7 +2651,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111023",
@@ -2537,7 +2670,8 @@
 ],
 "new": false,
 "prize": "1등 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110926",
@@ -2555,7 +2689,8 @@
 ],
 "new": false,
 "prize": "1등 250만원",
-"prize_val": 250
+"prize_val": 250,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110884",
@@ -2574,7 +2709,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:109368",
@@ -2592,7 +2728,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:107059",
@@ -2611,7 +2748,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:105316",
@@ -2629,7 +2767,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612020014",
@@ -2648,7 +2787,8 @@
 ],
 "new": false,
 "prize": "총상금 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202612020007",
@@ -2667,7 +2807,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202611300040",
@@ -2686,7 +2827,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-09"
 },
 {
 "id": "ck:202612030031",
@@ -2705,7 +2847,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612010034",
@@ -2723,7 +2866,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612010033",
@@ -2741,7 +2885,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611270039",
@@ -2759,7 +2904,8 @@
 ],
 "new": false,
 "prize": "총상금 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611270016",
@@ -2777,7 +2923,8 @@
 ],
 "new": false,
 "prize": "최고 3억원",
-"prize_val": 30000
+"prize_val": 30000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611270004",
@@ -2796,7 +2943,8 @@
 ],
 "new": false,
 "prize": "총상금 5만원",
-"prize_val": 5
+"prize_val": 5,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611230011",
@@ -2816,7 +2964,8 @@
 ],
 "new": false,
 "prize": "총상금 1,200만원",
-"prize_val": 1200
+"prize_val": 1200,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611130017",
@@ -2834,7 +2983,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ty:60533",
@@ -2852,7 +3002,8 @@
 ],
 "new": false,
 "prize": "최고 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-07"
 },
 {
 "id": "lk:370697",
@@ -2870,7 +3021,8 @@
 ],
 "new": false,
 "prize": "총상금 140만원",
-"prize_val": 140
+"prize_val": 140,
+"first": "2026-12-11"
 },
 {
 "id": "wevity:112805",
@@ -2892,7 +3044,8 @@
 ],
 "new": false,
 "prize": "1등 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112736",
@@ -2911,7 +3064,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112851",
@@ -2929,7 +3083,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-12"
 },
 {
 "id": "lk:370522",
@@ -2947,7 +3102,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112702",
@@ -2967,7 +3123,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "ty:66931",
@@ -2985,7 +3142,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-05"
 },
 {
 "id": "wevity:112589",
@@ -3005,7 +3163,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112293",
@@ -3025,7 +3184,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68337",
@@ -3044,7 +3204,8 @@
 ],
 "new": false,
 "prize": "총상금 5,024만원",
-"prize_val": 5024
+"prize_val": 5024,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111713",
@@ -3063,7 +3224,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112508",
@@ -3083,7 +3245,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611230037",
@@ -3102,7 +3265,8 @@
 ],
 "new": false,
 "prize": "총상금 160만원",
-"prize_val": 160
+"prize_val": 160,
+"first": "2026-12-04"
 },
 {
 "id": "ty:66973",
@@ -3120,7 +3284,8 @@
 ],
 "new": false,
 "prize": "최고 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-05"
 },
 {
 "id": "wevity:112811",
@@ -3138,7 +3303,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-12"
 },
 {
 "id": "wevity:112755",
@@ -3159,7 +3325,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112723",
@@ -3180,7 +3347,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112240",
@@ -3198,7 +3366,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111608",
@@ -3216,7 +3385,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611270022",
@@ -3235,7 +3405,8 @@
 ],
 "new": false,
 "prize": "총상금 400만원",
-"prize_val": 400
+"prize_val": 400,
+"first": "2026-12-07"
 },
 {
 "id": "ck:202611140005",
@@ -3253,7 +3424,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611170034",
@@ -3272,7 +3444,8 @@
 ],
 "new": false,
 "prize": "총상금 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110179",
@@ -3292,7 +3465,8 @@
 ],
 "new": false,
 "prize": "총상금 3천만원~1천만원",
-"prize_val": 3000
+"prize_val": 3000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112853",
@@ -3312,7 +3486,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-12"
 },
 {
 "id": "wevity:112840",
@@ -3331,7 +3506,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-11"
 },
 {
 "id": "wevity:112599",
@@ -3350,7 +3526,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:110750",
@@ -3369,7 +3546,8 @@
 ],
 "new": false,
 "prize": "1등 3,000만원",
-"prize_val": 3000
+"prize_val": 3000,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68086",
@@ -3388,7 +3566,8 @@
 ],
 "new": false,
 "prize": "최고 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-10"
 },
 {
 "id": "wevity:112647",
@@ -3406,7 +3585,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112716",
@@ -3424,7 +3604,8 @@
 ],
 "new": false,
 "prize": "1등 1억원",
-"prize_val": 10000
+"prize_val": 10000,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:111477",
@@ -3442,7 +3623,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611270034",
@@ -3462,7 +3644,8 @@
 ],
 "new": false,
 "prize": "총상금 2억 5,500만원",
-"prize_val": 25500
+"prize_val": 25500,
+"first": "2026-12-08"
 },
 {
 "id": "ty:68496",
@@ -3480,7 +3663,8 @@
 ],
 "new": false,
 "prize": "최고 1,500만원",
-"prize_val": 1500
+"prize_val": 1500,
+"first": "2026-12-09"
 },
 {
 "id": "ck:202611190037",
@@ -3498,7 +3682,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112645",
@@ -3516,7 +3701,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111792",
@@ -3534,7 +3720,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111292",
@@ -3552,7 +3739,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112262",
@@ -3571,7 +3759,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112714",
@@ -3591,7 +3780,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-08"
 },
 {
 "id": "ck:202612030035",
@@ -3609,7 +3799,8 @@
 ],
 "new": false,
 "prize": "총상금 1,020만원",
-"prize_val": 1020
+"prize_val": 1020,
+"first": "2026-12-08"
 },
 {
 "id": "ck:202611300006",
@@ -3628,7 +3819,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112710",
@@ -3646,7 +3838,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612100032",
@@ -3665,7 +3858,8 @@
 ],
 "new": false,
 "prize": "총상금 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-11"
 },
 {
 "id": "wevity:112300",
@@ -3683,7 +3877,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112066",
@@ -3703,7 +3898,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:109996",
@@ -3721,7 +3917,8 @@
 ],
 "new": false,
 "prize": "1등 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112597",
@@ -3740,7 +3937,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112556",
@@ -3758,7 +3956,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111492",
@@ -3777,7 +3976,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111333",
@@ -3795,7 +3995,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030016",
@@ -3813,7 +4014,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ty:65732",
@@ -3831,7 +4033,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-07"
 },
 {
 "id": "wevity:112725",
@@ -3851,7 +4054,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112499",
@@ -3869,7 +4073,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611230006",
@@ -3887,7 +4092,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112709",
@@ -3908,7 +4114,8 @@
 ],
 "new": false,
 "prize": "1등 1,500만원",
-"prize_val": 1500
+"prize_val": 1500,
+"first": "2026-12-07"
 },
 {
 "id": "wevity:108740",
@@ -3927,7 +4134,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112681",
@@ -3946,7 +4154,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111594",
@@ -3965,7 +4174,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68430",
@@ -3983,7 +4193,8 @@
 ],
 "new": false,
 "prize": "최고 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112850",
@@ -4001,7 +4212,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-12"
 },
 {
 "id": "wevity:112823",
@@ -4019,7 +4231,8 @@
 ],
 "new": false,
 "prize": "1등 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202612110018",
@@ -4039,7 +4252,8 @@
 ],
 "new": false,
 "prize": "총상금 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-11"
 },
 {
 "id": "wevity:112687",
@@ -4058,7 +4272,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112816",
@@ -4077,7 +4292,8 @@
 ],
 "new": false,
 "prize": "1등 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-12"
 },
 {
 "id": "wevity:112693",
@@ -4095,7 +4311,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112646",
@@ -4114,7 +4331,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612020011",
@@ -4132,7 +4350,8 @@
 ],
 "new": false,
 "prize": "최고 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202612020041",
@@ -4150,7 +4369,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612020002",
@@ -4168,7 +4388,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112619",
@@ -4186,7 +4407,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612040052",
@@ -4204,7 +4426,8 @@
 ],
 "new": false,
 "prize": "총상금 1,100만원",
-"prize_val": 1100
+"prize_val": 1100,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112800",
@@ -4224,7 +4447,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-09"
 },
 {
 "id": "wevity:112620",
@@ -4243,7 +4467,8 @@
 ],
 "new": false,
 "prize": "1등 400만원",
-"prize_val": 400
+"prize_val": 400,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:109881",
@@ -4261,7 +4486,8 @@
 ],
 "new": false,
 "prize": "1등 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112749",
@@ -4279,7 +4505,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-07"
 },
 {
 "id": "wevity:112089",
@@ -4297,7 +4524,8 @@
 ],
 "new": false,
 "prize": "1등 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112237",
@@ -4315,7 +4543,8 @@
 ],
 "new": false,
 "prize": "총상금 5천만원~3천만원",
-"prize_val": 5000
+"prize_val": 5000,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68068",
@@ -4333,7 +4562,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:109195",
@@ -4351,7 +4581,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "ty:66808",
@@ -4369,7 +4600,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-06"
 },
 {
 "id": "wevity:112453",
@@ -4389,7 +4621,8 @@
 ],
 "new": false,
 "prize": "1등 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:111773",
@@ -4407,7 +4640,8 @@
 ],
 "new": false,
 "prize": "1등 2,000만원",
-"prize_val": 2000
+"prize_val": 2000,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68414",
@@ -4425,7 +4659,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68413",
@@ -4443,7 +4678,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ty:68412",
@@ -4461,7 +4697,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112327",
@@ -4480,7 +4717,8 @@
 ],
 "new": false,
 "prize": "총상금 5천만원 이상",
-"prize_val": 5000
+"prize_val": 5000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112769",
@@ -4498,7 +4736,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112740",
@@ -4516,7 +4755,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112712",
@@ -4534,7 +4774,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-08"
 },
 {
 "id": "wevity:112706",
@@ -4552,7 +4793,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-06"
 },
 {
 "id": "wevity:112657",
@@ -4571,7 +4813,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112653",
@@ -4589,7 +4832,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112648",
@@ -4608,7 +4852,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112633",
@@ -4626,7 +4871,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112617",
@@ -4645,7 +4891,8 @@
 ],
 "new": false,
 "prize": "1등 10만원",
-"prize_val": 10
+"prize_val": 10,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112601",
@@ -4663,7 +4910,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112592",
@@ -4681,7 +4929,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112572",
@@ -4700,7 +4949,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112570",
@@ -4718,7 +4968,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112568",
@@ -4737,7 +4988,8 @@
 ],
 "new": false,
 "prize": "1등 20만원",
-"prize_val": 20
+"prize_val": 20,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112567",
@@ -4755,7 +5007,8 @@
 ],
 "new": false,
 "prize": "1등 500만원",
-"prize_val": 500
+"prize_val": 500,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112565",
@@ -4773,7 +5026,8 @@
 ],
 "new": false,
 "prize": "1등 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112562",
@@ -4792,7 +5046,8 @@
 ],
 "new": false,
 "prize": "1등 70만원",
-"prize_val": 70
+"prize_val": 70,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112549",
@@ -4810,7 +5065,8 @@
 ],
 "new": false,
 "prize": "총상금 5천만원~3천만원",
-"prize_val": 5000
+"prize_val": 5000,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112538",
@@ -4829,7 +5085,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112525",
@@ -4847,7 +5104,8 @@
 ],
 "new": false,
 "prize": "1등 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112519",
@@ -4866,7 +5124,8 @@
 ],
 "new": false,
 "prize": "1등 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112517",
@@ -4884,7 +5143,8 @@
 ],
 "new": false,
 "prize": "1등 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112516",
@@ -4902,7 +5162,8 @@
 ],
 "new": false,
 "prize": "1등 50만원",
-"prize_val": 50
+"prize_val": 50,
+"first": "2026-12-04"
 },
 {
 "id": "wevity:112512",
@@ -4920,7 +5181,8 @@
 ],
 "new": false,
 "prize": "총상금 1천만원 이하",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202612030025",
@@ -4938,7 +5200,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240018",
@@ -4956,7 +5219,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611260022",
@@ -4974,7 +5238,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611230026",
@@ -4992,7 +5257,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611270007",
@@ -5011,7 +5277,8 @@
 ],
 "new": false,
 "prize": "최고 2,500만원",
-"prize_val": 2500
+"prize_val": 2500,
+"first": "2026-12-07"
 },
 {
 "id": "ck:202611200010",
@@ -5029,7 +5296,8 @@
 ],
 "new": false,
 "prize": "총상금 360만원",
-"prize_val": 360
+"prize_val": 360,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611200009",
@@ -5047,7 +5315,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611260001",
@@ -5065,7 +5334,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190004",
@@ -5084,7 +5354,8 @@
 ],
 "new": false,
 "prize": "총상금 990만원",
-"prize_val": 990
+"prize_val": 990,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190007",
@@ -5102,7 +5373,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611250015",
@@ -5120,7 +5392,8 @@
 ],
 "new": false,
 "prize": "총상금 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240040",
@@ -5139,7 +5412,8 @@
 ],
 "new": false,
 "prize": "최고 3,000만원",
-"prize_val": 3000
+"prize_val": 3000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190023",
@@ -5157,7 +5431,8 @@
 ],
 "new": false,
 "prize": "총상금 70만원",
-"prize_val": 70
+"prize_val": 70,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190022",
@@ -5175,7 +5450,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611200017",
@@ -5194,7 +5470,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190006",
@@ -5212,7 +5489,8 @@
 ],
 "new": false,
 "prize": "총상금 55만원",
-"prize_val": 55
+"prize_val": 55,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240009",
@@ -5230,7 +5508,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611240006",
@@ -5248,7 +5527,8 @@
 ],
 "new": false,
 "prize": "총상금 180만원",
-"prize_val": 180
+"prize_val": 180,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202611170019",
@@ -5266,7 +5546,8 @@
 ],
 "new": false,
 "prize": "총상금 150만원",
-"prize_val": 150
+"prize_val": 150,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611170016",
@@ -5284,7 +5565,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202611170015",
@@ -5302,7 +5584,8 @@
 ],
 "new": false,
 "prize": "총상금 200만원",
-"prize_val": 200
+"prize_val": 200,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611230022",
@@ -5320,7 +5603,8 @@
 ],
 "new": false,
 "prize": "총상금 2,500만원",
-"prize_val": 2500
+"prize_val": 2500,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611160042",
@@ -5339,7 +5623,8 @@
 ],
 "new": false,
 "prize": "총상금 330만원",
-"prize_val": 330
+"prize_val": 330,
+"first": "2026-12-10"
 },
 {
 "id": "ck:202611230003",
@@ -5357,7 +5642,8 @@
 ],
 "new": false,
 "prize": "총상금 1억 3,500만원",
-"prize_val": 13500
+"prize_val": 13500,
+"first": "2026-12-11"
 },
 {
 "id": "ck:202611230027",
@@ -5376,7 +5662,8 @@
 ],
 "new": false,
 "prize": "총상금 60만원",
-"prize_val": 60
+"prize_val": 60,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611220001",
@@ -5394,7 +5681,8 @@
 ],
 "new": false,
 "prize": "총상금 1,000만원",
-"prize_val": 1000
+"prize_val": 1000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611160040",
@@ -5413,7 +5701,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611160016",
@@ -5431,7 +5720,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611160014",
@@ -5449,7 +5739,8 @@
 ],
 "new": false,
 "prize": "총상금 360만원",
-"prize_val": 360
+"prize_val": 360,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611140016",
@@ -5467,7 +5758,8 @@
 ],
 "new": false,
 "prize": "최고 5만원",
-"prize_val": 5
+"prize_val": 5,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611140003",
@@ -5485,7 +5777,8 @@
 ],
 "new": false,
 "prize": "총상금 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611200028",
@@ -5503,7 +5796,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190041",
@@ -5521,7 +5815,8 @@
 ],
 "new": false,
 "prize": "총상금 170만원",
-"prize_val": 170
+"prize_val": 170,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190031",
@@ -5539,7 +5834,8 @@
 ],
 "new": false,
 "prize": "최고 100만원",
-"prize_val": 100
+"prize_val": 100,
+"first": "2026-12-05"
 },
 {
 "id": "ck:202611120052",
@@ -5557,7 +5853,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611180018",
@@ -5575,7 +5872,8 @@
 ],
 "new": false,
 "prize": "총상금 1,260만원",
-"prize_val": 1260
+"prize_val": 1260,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611120048",
@@ -5593,7 +5891,8 @@
 ],
 "new": false,
 "prize": "최고 30만원",
-"prize_val": 30
+"prize_val": 30,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611190019",
@@ -5612,7 +5911,8 @@
 ],
 "new": false,
 "prize": "최고 3만원",
-"prize_val": 3
+"prize_val": 3,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611120016",
@@ -5630,7 +5930,8 @@
 ],
 "new": false,
 "prize": "",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611130032",
@@ -5648,7 +5949,8 @@
 ],
 "new": false,
 "prize": "총상금 250만원",
-"prize_val": 250
+"prize_val": 250,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611170042",
@@ -5666,7 +5968,8 @@
 ],
 "new": false,
 "prize": "총상금 4,000만원",
-"prize_val": 4000
+"prize_val": 4000,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611110017",
@@ -5684,7 +5987,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611110014",
@@ -5702,7 +6006,8 @@
 ],
 "new": false,
 "prize": "상품·상장",
-"prize_val": 0
+"prize_val": 0,
+"first": "2026-12-04"
 },
 {
 "id": "ck:202611110009",
@@ -5720,7 +6025,8 @@
 ],
 "new": false,
 "prize": "총상금 300만원",
-"prize_val": 300
+"prize_val": 300,
+"first": "2026-12-04"
 }
 ],
 "closed": [

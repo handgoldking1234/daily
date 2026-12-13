@@ -2,8 +2,19 @@ name: 매일공모 알림
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 매일 08:00 KST (UTC 23:00)
+    # GitHub 예약 실행은 정각에 몰려 몇 시간씩 늦어지기 일쑤라, 정각을 피해 하루 4번 돌린다 (KST)
+    - cron: "17 20 * * *"  # 05:17
+    - cron: "37 22 * * *"  # 07:37
+    - cron: "47 2 * * *"   # 11:47
+    - cron: "27 8 * * *"   # 17:27
   workflow_dispatch:        # Actions 탭에서 수동 실행 버튼
+  push:                     # 수집 코드·설정을 고치면 바로 한 번 돌린다
+    branches: [main]
+    paths: ["main.py", "config.json", ".github/workflows/daily.yml"]
+
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
 
 permissions:
   contents: write           # data/seen.json 저장용
@@ -30,5 +41,7 @@ jobs:
           git config user.name "daily-contest-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/ public/contests.json public/all.html public/sitemap.xml
-          git diff --cached --quiet || git commit -m "seen 업데이트 $(date +%F)"
+          git diff --cached --quiet && exit 0
+          git commit -m "공고 업데이트 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          git pull --rebase -X theirs origin main || true
           git push

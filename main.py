@@ -432,9 +432,10 @@ def write_site(items, cfg, seen, today):
     for p in rows:
         fs.setdefault(p["id"], day)
         p["new"] = fs[p["id"]] == day  # 오늘 처음 본 공고만 NEW
+        p["first"] = fs[p["id"]]
     fs_path.parent.mkdir(exist_ok=True)
     fs_path.write_text(json.dumps(fs, ensure_ascii=False, indent=0), encoding="utf-8")
-    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "prize", "prize_val")} for p in rows]
+    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "first", "prize", "prize_val")} for p in rows]
     out, closed = split_closed(out, day)
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
@@ -507,8 +508,15 @@ def main():
             picked = [p for p in picked if p["dday"] is not None and p["dday"] <= cfg["also_closing_within_days"]] or picked[:10]
             for p in picked:
                 p["new"] = False
-        send_email(picked, today)
-        send_kakao(picked, today)
+        # 하루 여러 번 돌기 때문에, 그날 두 번째 실행부터는 새로 나온 공고만 보낸다
+        sent_path = ROOT / "data" / "last_sent.txt"
+        if sent_path.exists() and sent_path.read_text().strip() == today:
+            picked = [p for p in picked if p["new"]]
+        if picked:
+            send_email(picked, today)
+            send_kakao(picked, today)
+            sent_path.parent.mkdir(exist_ok=True)
+            sent_path.write_text(today)
     write_site(items, cfg, seen, today)
     if not dry:
         SEEN.parent.mkdir(exist_ok=True)
