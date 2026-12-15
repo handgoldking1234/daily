@@ -1,8 +1,27 @@
 {
 "date": "2026-12-16",
-"updated": "2026-12-16 01:14",
+"updated": "2026-12-16 07:15",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
+{
+"id": "wevity:112871",
+"title": "제21회 쿨투라 신인상 모집",
+"field": "문학/글/시나리오 쿨투라",
+"host": "쿨투라",
+"dday": 21,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112871",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "",
+"prize_val": 0
+},
 {
 "id": "ck:202611260045",
 "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
@@ -537,23 +556,24 @@
 "prize_val": 0
 },
 {
-"id": "lk:371155",
-"title": "한–스리랑카 수교 50주년 기념 로고 공모전",
-"field": "",
-"host": "외교부",
-"dday": 4,
-"url": "https://linkareer.com/activity/371155",
+"id": "wevity:112870",
+"title": "한-스리랑카 수교 50주년 기념 로고 공모전",
+"field": "디자인/캐릭터/웹툰 주스리랑카 대한민국 대사관, 주한스리랑카대사관",
+"host": "주스리랑카 대한민국 대사관, 주한스리랑카대사관",
+"dday": 5,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112870",
 "sources": [
+"위비티",
 "링커리어"
 ],
 "target": "",
 "cats": [
 "로고·디자인"
 ],
-"new": false,
-"first": "2026-12-15",
-"prize": "",
-"prize_val": 0
+"new": true,
+"first": "2026-12-16",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000
 },
 {
 "id": "wevity:112815",
@@ -1750,25 +1770,6 @@
 "prize_val": 50
 },
 {
-"id": "wevity:111812",
-"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-"field": "",
-"host": "",
-"dday": 16,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0
-},
-{
 "id": "wevity:110826",
 "title": "2026 제1회 KIBE 융합디자인 공모전",
 "field": "",
@@ -1787,6 +1788,25 @@
 "first": "2026-12-04",
 "prize": "1등 1,000만원",
 "prize_val": 1000
+},
+{
+"id": "wevity:111812",
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"field": "",
+"host": "",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0
 },
 {
 "id": "wevity:112867",
@@ -5024,26 +5044,6 @@
 "prize_val": 1000
 },
 {
-"id": "wevity:112511",
-"title": "농식품 R&D 성과 새롭게 보여줘 공모전",
-"field": "영상/UCC/사진 농림식품기술기획평가원",
-"host": "농림식품기술기획평가원",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112511",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 50만원",
-"prize_val": 50
-},
-{
 "id": "ck:202612030023",
 "title": "일상 속 나의 혁신 경험 쇼츠 공모전「#나의_혁신순간 제주」",
 "field": "사진•영상•영화제",
@@ -5580,6 +5580,25 @@
 "first": "2026-12-04",
 "prize": "",
 "prize_val": 0
+},
+{
+"id": "ck:202611240006",
+"title": "'농식품 R&D성과, 새롭게 보여줘!' 공모전",
+"field": "미술•디자인•웹툰",
+"host": "농식품 R&D",
+"dday": null,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611240006",
+"sources": [
+"콘테스트코리아"
+],
+"target": "중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-10",
+"prize": "총상금 180만원",
+"prize_val": 180
 },
 {
 "id": "ck:202611170019",
