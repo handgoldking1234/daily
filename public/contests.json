@@ -1,105 +1,8 @@
 {
 "date": "2026-12-16",
-"updated": "2026-12-16 00:02",
+"updated": "2026-12-16 01:14",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
-{
-"id": "wevity:112925",
-"title": "양동시장 브랜드슬로건 공모전 신규",
-"field": "네이밍/슬로건 (재)광주광역시경제진흥상생일자리재단",
-"host": "(재)광주광역시경제진흥상생일자리재단",
-"dday": 6,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112925",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "",
-"prize_val": 0
-},
-{
-"id": "ty:68594",
-"title": "YCU 숏폼 공모전",
-"field": "",
-"host": "영진사이버대학교",
-"dday": 9,
-"url": "https://thinkyou.co.kr/contest/68594/",
-"sources": [
-"씽유"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "최고 200만원",
-"prize_val": 200
-},
-{
-"id": "ty:68586",
-"title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
-"field": "",
-"host": "JST 공유대학 (전북대학교)",
-"dday": 11,
-"url": "https://thinkyou.co.kr/contest/68586/",
-"sources": [
-"씽유",
-"링커리어"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "",
-"prize_val": 0
-},
-{
-"id": "wevity:112927",
-"title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회 신규",
-"field": "취업/창업 JST공유대학(전북대학교)",
-"host": "JST공유대학(전북대학교)",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112927",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "",
-"prize_val": 0
-},
-{
-"id": "ty:68590",
-"title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
-"field": "",
-"host": "과학기술정보통신부",
-"dday": 22,
-"url": "https://thinkyou.co.kr/contest/68590/",
-"sources": [
-"씽유",
-"링커리어"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "총상금 1,200만원",
-"prize_val": 1200
-},
 {
 "id": "ck:202611260045",
 "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
@@ -236,26 +139,6 @@
 "prize_val": 0
 },
 {
-"id": "wevity:112792",
-"title": "[해외 사진 전시] 2027 태국 파야오 포토 비엔날레 참여 작가 모집 (후지필름 코리아 글로벌 사진 네트워크)",
-"field": "기타 후지필름 코리아",
-"host": "후지필름 코리아",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112792",
-"sources": [
-"위비티",
-"링커리어"
-],
-"target": "",
-"cats": [
-"영화제"
-],
-"new": false,
-"first": "2026-12-09",
-"prize": "",
-"prize_val": 0
-},
-{
 "id": "wevity:112443",
 "title": "[(재)영월문화관광재단] 제60회 단종문화제 슬로건 공모전",
 "field": "네이밍/슬로건 (재)영월문화관광재단",
@@ -294,6 +177,26 @@
 "first": "2026-12-04",
 "prize": "1등 200만원",
 "prize_val": 200
+},
+{
+"id": "wevity:112792",
+"title": "[해외 사진 전시] 2027 태국 파야오 포토 비엔날레 참여 작가 모집 (후지필름 코리아 글로벌 사진 네트워크)",
+"field": "기타 후지필름 코리아",
+"host": "후지필름 코리아",
+"dday": 2,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112792",
+"sources": [
+"위비티",
+"링커리어"
+],
+"target": "",
+"cats": [
+"영화제"
+],
+"new": false,
+"first": "2026-12-09",
+"prize": "",
+"prize_val": 0
 },
 {
 "id": "ck:202612030021",
@@ -898,6 +801,25 @@
 "prize_val": 0
 },
 {
+"id": "wevity:112925",
+"title": "양동시장 브랜드슬로건 공모전 신규",
+"field": "네이밍/슬로건 (재)광주광역시경제진흥상생일자리재단",
+"host": "(재)광주광역시경제진흥상생일자리재단",
+"dday": 6,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112925",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "",
+"prize_val": 0
+},
+{
 "id": "ck:202612070043",
 "title": "커뮤니버시티 AI 공모전 「우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다」",
 "field": "사진•영상•영화제",
@@ -1198,6 +1120,25 @@
 "prize_val": 100
 },
 {
+"id": "ty:68594",
+"title": "YCU 숏폼 공모전",
+"field": "",
+"host": "영진사이버대학교",
+"dday": 9,
+"url": "https://thinkyou.co.kr/contest/68594/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "최고 200만원",
+"prize_val": 200
+},
+{
 "id": "ck:202611250027",
 "title": "2026 지역밀착형 사회문제 해결지원 프로젝트",
 "field": "아이디어•건축•창업",
@@ -1232,6 +1173,26 @@
 ],
 "new": false,
 "first": "2026-12-04",
+"prize": "",
+"prize_val": 0
+},
+{
+"id": "ty:68586",
+"title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
+"field": "",
+"host": "JST 공유대학 (전북대학교)",
+"dday": 11,
+"url": "https://thinkyou.co.kr/contest/68586/",
+"sources": [
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-16",
 "prize": "",
 "prize_val": 0
 },
@@ -1272,6 +1233,25 @@
 "first": "2026-12-04",
 "prize": "최고 300만원",
 "prize_val": 300
+},
+{
+"id": "wevity:112927",
+"title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회 신규",
+"field": "취업/창업 JST공유대학(전북대학교)",
+"host": "JST공유대학(전북대학교)",
+"dday": 12,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112927",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "",
+"prize_val": 0
 },
 {
 "id": "wevity:112771",
@@ -1631,25 +1611,6 @@
 "new": false,
 "first": "2026-12-04",
 "prize": "",
-"prize_val": 0
-},
-{
-"id": "ck:202611250010",
-"title": "2026 KSDC DB 활용 사례 공모전",
-"field": "아이디어•건축•창업",
-"host": "세종대학교 학술정보원",
-"dday": 15,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611250010",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
-"cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "상품·상장",
 "prize_val": 0
 },
 {
@@ -2625,6 +2586,26 @@
 "first": "2026-12-04",
 "prize": "총상금 160만원",
 "prize_val": 160
+},
+{
+"id": "ty:68590",
+"title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+"field": "",
+"host": "과학기술정보통신부",
+"dday": 22,
+"url": "https://thinkyou.co.kr/contest/68590/",
+"sources": [
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "총상금 1,200만원",
+"prize_val": 1200
 },
 {
 "id": "lk:370965",
@@ -4264,25 +4245,6 @@
 "prize_val": 5000
 },
 {
-"id": "wevity:112711",
-"title": "해양안전 마일리지앱 서비스기획 공모전",
-"field": "기획/아이디어 해양수산부",
-"host": "해양수산부",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112711",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-08",
-"prize": "1등 200만원",
-"prize_val": 200
-},
-{
 "id": "wevity:112784",
 "title": "2026년 전남광주통합특별시 아름다운 특별시 숲 사진 공모전",
 "field": "영상/UCC/사진 (사)숲속의 전남광주",
@@ -4399,6 +4361,25 @@
 "first": "2026-12-08",
 "prize": "",
 "prize_val": 0
+},
+{
+"id": "wevity:112711",
+"title": "해양안전 마일리지앱 서비스기획 공모전",
+"field": "기획/아이디어 해양수산부",
+"host": "해양수산부",
+"dday": null,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112711",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-08",
+"prize": "1등 200만원",
+"prize_val": 200
 },
 {
 "id": "wevity:112706",
@@ -5061,45 +5042,6 @@
 "first": "2026-12-04",
 "prize": "1등 50만원",
 "prize_val": 50
-},
-{
-"id": "wevity:112506",
-"title": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전",
-"field": "기획/아이디어 은평구시설관리공단",
-"host": "은평구시설관리공단",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112506",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 30만원",
-"prize_val": 30
-},
-{
-"id": "wevity:112505",
-"title": "AI x Seoul 혁신 콘텐츠 공모전 작품 공모",
-"field": "영상/UCC/사진 성균관대학교 문화예술미디어융합원 외",
-"host": "성균관대학교 문화예술미디어융합원 외",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112505",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 100만원",
-"prize_val": 100
 },
 {
 "id": "ck:202612030023",
@@ -6111,6 +6053,58 @@
 ],
 "prize": "1등 200만원",
 "prize_val": 200,
+"end": "2026-12-15"
+},
+{
+"id": "ck:202611250010",
+"title": "2026 KSDC DB 활용 사례 공모전",
+"field": "아이디어•건축•창업",
+"host": "세종대학교 학술정보원",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611250010",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"제안서·기획"
+],
+"prize": "상품·상장",
+"prize_val": 0,
+"end": "2026-12-15"
+},
+{
+"id": "wevity:112506",
+"title": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전",
+"field": "기획/아이디어 은평구시설관리공단",
+"host": "은평구시설관리공단",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112506",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "1등 30만원",
+"prize_val": 30,
+"end": "2026-12-15"
+},
+{
+"id": "wevity:112505",
+"title": "AI x Seoul 혁신 콘텐츠 공모전 작품 공모",
+"field": "영상/UCC/사진 성균관대학교 문화예술미디어융합원 외",
+"host": "성균관대학교 문화예술미디어융합원 외",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112505",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"prize": "1등 100만원",
+"prize_val": 100,
 "end": "2026-12-15"
 },
 {
