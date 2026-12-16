@@ -1,8 +1,86 @@
 {
 "date": "2026-12-16",
-"updated": "2026-12-16 18:58",
+"updated": "2026-12-16 22:49",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
+{
+"id": "ty:68615",
+"title": "2026 청년 1인가구 건강레시피북 활용 조리 영상 공모전",
+"field": "",
+"host": "보건복지부",
+"dday": 7,
+"url": "https://thinkyou.co.kr/contest/68615/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "총상금 300만원",
+"prize_val": 300
+},
+{
+"id": "wevity:112912",
+"title": "파워그래핀동전패치 단상자 디자인 공모전",
+"field": "디자인/캐릭터/웹툰 금산패드",
+"host": "금산패드",
+"dday": 14,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112912",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "1등 100만원",
+"prize_val": 100
+},
+{
+"id": "lk:371712",
+"title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
+"field": "",
+"host": "Dobogo (Fana AI)",
+"dday": 14,
+"url": "https://linkareer.com/activity/371712",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "총상금 4,000만원",
+"prize_val": 4000
+},
+{
+"id": "wevity:112913",
+"title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+"field": "광고/마케팅 부산앵커센터",
+"host": "부산앵커센터",
+"dday": 30,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112913",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "1등 200만원",
+"prize_val": 200
+},
 {
 "id": "wevity:112652",
 "title": "2027년 경찰대학 치안정책연구소 연구주제 공모",
@@ -158,25 +236,6 @@
 "first": "2026-12-04",
 "prize": "1등 200만원",
 "prize_val": 200
-},
-{
-"id": "lk:370296",
-"title": "HAIRSTRO 숏폼 챌린지 공모전",
-"field": "",
-"host": "한국테라케어",
-"dday": 1,
-"url": "https://linkareer.com/activity/370296",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-10",
-"prize": "",
-"prize_val": 0
 },
 {
 "id": "wevity:112707",
@@ -631,7 +690,8 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612070016",
 "sources": [
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "대학생",
 "cats": [
@@ -997,45 +1057,6 @@
 "first": "2026-12-10",
 "prize": "",
 "prize_val": 0
-},
-{
-"id": "lk:370450",
-"title": "문화체육관광부 <내가 뽑은 정책소통 K>",
-"field": "",
-"host": "문화체육관광부",
-"dday": 7,
-"url": "https://linkareer.com/activity/370450",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-10",
-"prize": "",
-"prize_val": 0
-},
-{
-"id": "lk:370298",
-"title": "글링 캐릭터챗 시나리오 공모전",
-"field": "",
-"host": "글링",
-"dday": 7,
-"url": "https://linkareer.com/activity/370298",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"로고·디자인",
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-10",
-"prize": "총상금 300만원",
-"prize_val": 300
 },
 {
 "id": "wevity:112742",
@@ -1571,25 +1592,6 @@
 "prize_val": 0
 },
 {
-"id": "wevity:111812",
-"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-"field": "",
-"host": "",
-"dday": 15,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0
-},
-{
 "id": "wevity:110826",
 "title": "2026 제1회 KIBE 융합디자인 공모전",
 "field": "",
@@ -1608,6 +1610,25 @@
 "first": "2026-12-04",
 "prize": "1등 1,000만원",
 "prize_val": 1000
+},
+{
+"id": "wevity:111812",
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"field": "",
+"host": "",
+"dday": 15,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0
 },
 {
 "id": "wevity:112867",
@@ -2483,25 +2504,6 @@
 "prize_val": 0
 },
 {
-"id": "lk:370522",
-"title": "UC_Whales 캐릭터 이름 공모전 안내",
-"field": "",
-"host": "울산과학대학교",
-"dday": 18,
-"url": "https://linkareer.com/activity/370522",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-10",
-"prize": "",
-"prize_val": 0
-},
-{
 "id": "wevity:112702",
 "title": "한중일 사진 공모전",
 "field": "영상/UCC/사진 한중일3국협력사무국",
@@ -2809,7 +2811,8 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112881",
 "sources": [
 "위비티",
-"콘테스트코리아"
+"콘테스트코리아",
+"링커리어"
 ],
 "target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -2903,27 +2906,6 @@
 "first": "2026-12-04",
 "prize": "1등 500만원",
 "prize_val": 500
-},
-{
-"id": "ck:202612150040",
-"title": "모찌가드 제1회 전국 딴짓 변명대회",
-"field": "사진•영상•영화제",
-"host": "프랙탈 인터랙트",
-"dday": 25,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150040",
-"sources": [
-"콘테스트코리아",
-"링커리어",
-"링커리어"
-],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-16",
-"prize": "최고 5만원",
-"prize_val": 5
 },
 {
 "id": "ck:202611270022",
@@ -3137,7 +3119,8 @@
 "dday": 30,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612140031",
 "sources": [
-"콘테스트코리아"
+"콘테스트코리아",
+"링커리어"
 ],
 "target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -3470,7 +3453,8 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160003",
 "sources": [
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "해당자",
 "cats": [
@@ -3965,7 +3949,6 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018",
 "sources": [
 "콘테스트코리아",
-"링커리어",
 "링커리어"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
@@ -4468,7 +4451,8 @@
 "dday": 380,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612160004",
 "sources": [
-"콘테스트코리아"
+"콘테스트코리아",
+"링커리어"
 ],
 "target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -5143,45 +5127,6 @@
 "prize_val": 5000
 },
 {
-"id": "wevity:112541",
-"title": "2026 건전한 낚시문화 콘텐츠 공모전",
-"field": "광고/마케팅 해양수산부",
-"host": "해양수산부",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112541",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500
-},
-{
-"id": "wevity:112538",
-"title": "식품진흥원 영문 명칭 대국민 공모전",
-"field": "네이밍/슬로건 한국식품산업클러스터진흥원",
-"host": "한국식품산업클러스터진흥원",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112538",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0
-},
-{
 "id": "ck:202612030023",
 "title": "일상 속 나의 혁신 경험 쇼츠 공모전「#나의_혁신순간 제주」",
 "field": "사진•영상•영화제",
@@ -5524,6 +5469,25 @@
 "first": "2026-12-04",
 "prize": "총상금 300만원",
 "prize_val": 300
+},
+{
+"id": "ck:202611250036",
+"title": "식품진흥원 영문 명칭 대국민 공모전",
+"field": "네이밍•슬로건",
+"host": "한국식품산업클러스터진흥원",
+"dday": null,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611250036",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"로고·디자인"
+],
+"new": true,
+"first": "2026-12-16",
+"prize": "최고 5만원",
+"prize_val": 5
 },
 {
 "id": "ck:202611190004",
@@ -6367,6 +6331,111 @@
 ],
 "prize": "1등 200만원",
 "prize_val": 200,
+"end": "2026-12-15"
+},
+{
+"id": "lk:370296",
+"title": "HAIRSTRO 숏폼 챌린지 공모전",
+"field": "",
+"host": "한국테라케어",
+"url": "https://linkareer.com/activity/370296",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-15"
+},
+{
+"id": "lk:370450",
+"title": "문화체육관광부 <내가 뽑은 정책소통 K>",
+"field": "",
+"host": "문화체육관광부",
+"url": "https://linkareer.com/activity/370450",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-15"
+},
+{
+"id": "lk:370298",
+"title": "글링 캐릭터챗 시나리오 공모전",
+"field": "",
+"host": "글링",
+"url": "https://linkareer.com/activity/370298",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"로고·디자인",
+"소설·문학"
+],
+"prize": "총상금 300만원",
+"prize_val": 300,
+"end": "2026-12-15"
+},
+{
+"id": "lk:370522",
+"title": "UC_Whales 캐릭터 이름 공모전 안내",
+"field": "",
+"host": "울산과학대학교",
+"url": "https://linkareer.com/activity/370522",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-15"
+},
+{
+"id": "ck:202612150040",
+"title": "모찌가드 제1회 전국 딴짓 변명대회",
+"field": "사진•영상•영화제",
+"host": "프랙탈 인터랙트",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150040",
+"sources": [
+"콘테스트코리아",
+"링커리어",
+"링커리어"
+],
+"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"영상"
+],
+"prize": "최고 5만원",
+"prize_val": 5,
+"end": "2026-12-15"
+},
+{
+"id": "wevity:112541",
+"title": "2026 건전한 낚시문화 콘텐츠 공모전",
+"field": "광고/마케팅 해양수산부",
+"host": "해양수산부",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112541",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "1등 500만원",
+"prize_val": 500,
 "end": "2026-12-15"
 },
 {
