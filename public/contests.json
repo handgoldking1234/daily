@@ -1,36 +1,36 @@
 {
 "date": "2026-12-18",
-"updated": "2026-12-18 00:16",
+"updated": "2026-12-18 08:43",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "wevity:112972",
-"title": "제25회 시작신인상 공모전 신규",
-"field": "문학/글/시나리오 (주)천년의시작",
-"host": "(주)천년의시작",
-"dday": 24,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112972",
+"id": "lk:372071",
+"title": "[부산국제단편영화제] 오퍼레이션 키노 16기 참가자 모집",
+"field": "",
+"host": "부산국제단편영화제",
+"dday": 9,
+"url": "https://linkareer.com/activity/372071",
 "sources": [
-"위비티"
+"링커리어"
 ],
 "target": "",
 "cats": [
-"소설·문학"
+"영화제"
 ],
 "new": true,
 "first": "2026-12-18",
-"prize": "1등 100만원",
-"prize_val": 100
+"prize": "총상금 250만원",
+"prize_val": 250
 },
 {
-"id": "wevity:112974",
-"title": "GenRank.com 개발·영상 공모전 2027 신규",
-"field": "게임/소프트웨어 주식회사 어크로스",
+"id": "lk:372069",
+"title": "GenRank.com 개발·영상 공모전 2027",
+"field": "",
 "host": "주식회사 어크로스",
-"dday": 25,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112974",
+"dday": 24,
+"url": "https://linkareer.com/activity/372069",
 "sources": [
-"위비티"
+"링커리어"
 ],
 "target": "",
 "cats": [
@@ -38,27 +38,8 @@
 ],
 "new": true,
 "first": "2026-12-18",
-"prize": "1등 300만원",
-"prize_val": 300
-},
-{
-"id": "wevity:112933",
-"title": "숏~폼나는 빙판생활",
-"field": "영상/UCC/사진 서울특별시체육회",
-"host": "서울특별시체육회",
-"dday": 54,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112933",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-18",
-"prize": "",
-"prize_val": 0
+"prize": "총상금 1,000만원",
+"prize_val": 1000
 },
 {
 "id": "ck:202612030021",
@@ -1025,8 +1006,7 @@
 "dday": 7,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030015",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -1638,8 +1618,7 @@
 "dday": 13,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020007",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -1846,6 +1825,25 @@
 "prize_val": 20
 },
 {
+"id": "wevity:111812",
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"field": "",
+"host": "",
+"dday": 14,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0
+},
+{
 "id": "wevity:110826",
 "title": "2026 제1회 KIBE 융합디자인 공모전",
 "field": "",
@@ -1864,25 +1862,6 @@
 "first": "2026-12-04",
 "prize": "1등 1,000만원",
 "prize_val": 1000
-},
-{
-"id": "wevity:111812",
-"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-"field": "",
-"host": "",
-"dday": 14,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0
 },
 {
 "id": "wevity:112867",
@@ -1914,8 +1893,7 @@
 "dday": 14,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112818",
 "sources": [
-"위비티",
-"링커리어"
+"위비티"
 ],
 "target": "",
 "cats": [
@@ -2707,25 +2685,6 @@
 "prize_val": 160
 },
 {
-"id": "lk:370965",
-"title": "「AI Co-Scientist Challenge Korea 2027」 대회",
-"field": "",
-"host": "과학기술정보통신부",
-"dday": 20,
-"url": "https://linkareer.com/activity/370965",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-14",
-"prize": "총상금 1,400만원",
-"prize_val": 1400
-},
-{
 "id": "wevity:112508",
 "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
 "field": "광고/마케팅 (주)케이미디어진흥원",
@@ -2860,6 +2819,25 @@
 "first": "2026-12-04",
 "prize": "1등 50만원",
 "prize_val": 50
+},
+{
+"id": "wevity:112972",
+"title": "제25회 시작신인상 공모전 신규",
+"field": "문학/글/시나리오 (주)천년의시작",
+"host": "(주)천년의시작",
+"dday": 24,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112972",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-18",
+"prize": "1등 100만원",
+"prize_val": 100
 },
 {
 "id": "wevity:112881",
@@ -3005,6 +2983,25 @@
 "first": "2026-12-15",
 "prize": "총상금 200만원",
 "prize_val": 200
+},
+{
+"id": "wevity:112974",
+"title": "GenRank.com 개발·영상 공모전 2027 신규",
+"field": "게임/소프트웨어 주식회사 어크로스",
+"host": "주식회사 어크로스",
+"dday": 25,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112974",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-18",
+"prize": "1등 300만원",
+"prize_val": 300
 },
 {
 "id": "wevity:112944",
@@ -3315,7 +3312,8 @@
 "dday": 33,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160050",
 "sources": [
-"콘테스트코리아"
+"콘테스트코리아",
+"링커리어"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -3534,8 +3532,7 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612100032",
 "sources": [
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -3808,8 +3805,7 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112725",
 "sources": [
 "위비티",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "",
 "cats": [
@@ -3909,7 +3905,8 @@
 "dday": 53,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150008",
 "sources": [
-"콘테스트코리아"
+"콘테스트코리아",
+"링커리어"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -3918,6 +3915,25 @@
 "new": false,
 "first": "2026-12-17",
 "prize": "상품·상장",
+"prize_val": 0
+},
+{
+"id": "wevity:112933",
+"title": "숏~폼나는 빙판생활",
+"field": "영상/UCC/사진 서울특별시체육회",
+"host": "서울특별시체육회",
+"dday": 54,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112933",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-18",
+"prize": "",
 "prize_val": 0
 },
 {
@@ -4143,8 +4159,7 @@
 "dday": 73,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112816",
 "sources": [
-"위비티",
-"링커리어"
+"위비티"
 ],
 "target": "",
 "cats": [
@@ -6085,6 +6100,23 @@
 ],
 "prize": "총상금 5천만원~3천만원",
 "prize_val": 5000,
+"end": "2026-12-17"
+},
+{
+"id": "lk:370965",
+"title": "「AI Co-Scientist Challenge Korea 2027」 대회",
+"field": "",
+"host": "과학기술정보통신부",
+"url": "https://linkareer.com/activity/370965",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"prize": "총상금 1,400만원",
+"prize_val": 1400,
 "end": "2026-12-17"
 },
 {
