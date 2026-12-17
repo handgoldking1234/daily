@@ -1,83 +1,26 @@
 {
 "date": "2026-12-17",
-"updated": "2026-12-17 10:30",
+"updated": "2026-12-17 11:45",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "ck:202612090012",
-"title": "「RAS ON! 나의 하루를 담다!」- RAS 실천 숏폼 영상 공모전",
-"field": "사진•영상•영화제",
-"host": "경기도교육청",
-"dday": 7,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612090012",
-"sources": [
-"콘테스트코리아"
-],
-"target": "초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-17",
-"prize": "상품·상장",
-"prize_val": 0
-},
-{
-"id": "ty:68617",
-"title": "곤충요리 숏폼 공모전",
+"id": "ty:68618",
+"title": "제 2회 화이트샌즈 우양산 패턴 디자인 공모",
 "field": "",
-"host": "원광대학교 앵커사업단",
-"dday": 11,
-"url": "https://thinkyou.co.kr/contest/68617/",
+"host": "화이트샌즈",
+"dday": 14,
+"url": "https://thinkyou.co.kr/contest/68618/",
 "sources": [
 "씽유"
 ],
 "target": "",
 "cats": [
-"영상"
+"로고·디자인"
 ],
 "new": true,
 "first": "2026-12-17",
-"prize": "최고 100만원",
-"prize_val": 100
-},
-{
-"id": "lk:371394",
-"title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
-"field": "",
-"host": "키움증권",
-"dday": 36,
-"url": "https://linkareer.com/activity/371394",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2026-12-17",
-"prize": "총상금 1,000만원",
-"prize_val": 1000
-},
-{
-"id": "ck:202612150008",
-"title": "'숏~폼나는 빙판생활' 숏폼 공모전",
-"field": "사진•영상•영화제",
-"host": "서울특별시체육회",
-"dday": 54,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150008",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-17",
-"prize": "상품·상장",
-"prize_val": 0
+"prize": "총상금 150만원",
+"prize_val": 150
 },
 {
 "id": "wevity:112443",
@@ -960,6 +903,25 @@
 "prize_val": 50
 },
 {
+"id": "ck:202612090012",
+"title": "「RAS ON! 나의 하루를 담다!」- RAS 실천 숏폼 영상 공모전",
+"field": "사진•영상•영화제",
+"host": "경기도교육청",
+"dday": 7,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612090012",
+"sources": [
+"콘테스트코리아"
+],
+"target": "초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-17",
+"prize": "상품·상장",
+"prize_val": 0
+},
+{
 "id": "wevity:112742",
 "title": "2026 지역 중소기업 숏폼 영상 공모전",
 "field": "영상/UCC/사진 중소벤처기업부",
@@ -1212,6 +1174,26 @@
 "first": "2026-12-08",
 "prize": "",
 "prize_val": 0
+},
+{
+"id": "ck:202612170004",
+"title": "곤충요리 숏폼 공모전",
+"field": "사진•영상•영화제",
+"host": "원광대학교 앵커사업단",
+"dday": 11,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612170004",
+"sources": [
+"콘테스트코리아",
+"씽유"
+],
+"target": "유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-17",
+"prize": "총상금 170만원",
+"prize_val": 170
 },
 {
 "id": "ck:202612010035",
@@ -2406,25 +2388,6 @@
 "prize_val": 100
 },
 {
-"id": "lk:370522",
-"title": "UC_Whales 캐릭터 이름 공모전 안내",
-"field": "",
-"host": "울산과학대학교",
-"dday": 17,
-"url": "https://linkareer.com/activity/370522",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-10",
-"prize": "",
-"prize_val": 0
-},
-{
 "id": "wevity:112904",
 "title": "프뢰벨 가족사랑 공모전",
 "field": "영상/UCC/사진 프뢰벨",
@@ -3284,6 +3247,25 @@
 "prize_val": 300
 },
 {
+"id": "lk:371394",
+"title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+"field": "",
+"host": "키움증권",
+"dday": 36,
+"url": "https://linkareer.com/activity/371394",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": true,
+"first": "2026-12-17",
+"prize": "총상금 1,000만원",
+"prize_val": 1000
+},
+{
 "id": "wevity:112262",
 "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
 "field": "",
@@ -3780,6 +3762,25 @@
 "first": "2026-12-16",
 "prize": "1등 3,000만원",
 "prize_val": 3000
+},
+{
+"id": "ck:202612150008",
+"title": "'숏~폼나는 빙판생활' 숏폼 공모전",
+"field": "사진•영상•영화제",
+"host": "서울특별시체육회",
+"dday": 54,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150008",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-17",
+"prize": "상품·상장",
+"prize_val": 0
 },
 {
 "id": "ty:68430",
@@ -5951,25 +5952,6 @@
 "first": "2026-12-04",
 "prize": "총상금 360만원",
 "prize_val": 360
-},
-{
-"id": "ck:202611140016",
-"title": "2026년 수산물 검역대상 홍보 공모전",
-"field": "미술•디자인•웹툰",
-"host": "해양수산부",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611140016",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "최고 5만원",
-"prize_val": 5
 }
 ],
 "closed": [
@@ -6074,6 +6056,40 @@
 ],
 "prize": "",
 "prize_val": 0,
+"end": "2026-12-16"
+},
+{
+"id": "lk:370522",
+"title": "UC_Whales 캐릭터 이름 공모전 안내",
+"field": "",
+"host": "울산과학대학교",
+"url": "https://linkareer.com/activity/370522",
+"sources": [
+"링커리어"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"prize": "",
+"prize_val": 0,
+"end": "2026-12-16"
+},
+{
+"id": "ck:202611140016",
+"title": "2026년 수산물 검역대상 홍보 공모전",
+"field": "미술•디자인•웹툰",
+"host": "해양수산부",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611140016",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"로고·디자인"
+],
+"prize": "최고 5만원",
+"prize_val": 5,
 "end": "2026-12-16"
 },
 {
