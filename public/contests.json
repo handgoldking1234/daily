@@ -1,8 +1,46 @@
 {
 "date": "2026-12-19",
-"updated": "2026-12-19 17:42",
+"updated": "2026-12-19 23:27",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
+{
+"id": "wevity:112959",
+"title": "제2회 화이트샌즈 우양산 패턴 디자인 공모전",
+"field": "디자인/캐릭터/웹툰 화이트샌즈",
+"host": "화이트샌즈",
+"dday": 12,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112959",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": true,
+"first": "2026-12-19",
+"prize": "1등 100만원",
+"prize_val": 100
+},
+{
+"id": "wevity:112964",
+"title": "대한중환자의학회 2027 중환자실 사랑방 기고문 및 사진공모",
+"field": "영상/UCC/사진, 기타 대한중환자의학회",
+"host": "대한중환자의학회",
+"dday": 43,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112964",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-19",
+"prize": "1등 60만원",
+"prize_val": 60
+},
 {
 "id": "wevity:112825",
 "title": "청소년 60초 영상 챌린지",
@@ -1394,6 +1432,25 @@
 "prize_val": 3975
 },
 {
+"id": "wevity:111812",
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"field": "",
+"host": "",
+"dday": 12,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0
+},
+{
 "id": "wevity:110826",
 "title": "2026 제1회 KIBE 융합디자인 공모전",
 "field": "",
@@ -1412,25 +1469,6 @@
 "first": "2026-12-04",
 "prize": "1등 1,000만원",
 "prize_val": 1000
-},
-{
-"id": "wevity:111812",
-"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-"field": "",
-"host": "",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0
 },
 {
 "id": "wevity:112867",
@@ -2830,13 +2868,14 @@
 "prize_val": 300
 },
 {
-"id": "ty:68619",
+"id": "wevity:112965",
 "title": "왕건카레 AI 숏폼 공모전",
-"field": "",
+"field": "영상/UCC/사진 왕건카레",
 "host": "왕건카레",
 "dday": 23,
-"url": "https://thinkyou.co.kr/contest/68619/",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112965",
 "sources": [
+"위비티",
 "씽유"
 ],
 "target": "",
@@ -2844,10 +2883,10 @@
 "AI",
 "영상"
 ],
-"new": false,
-"first": "2026-12-17",
-"prize": "총상금 200만원",
-"prize_val": 200
+"new": true,
+"first": "2026-12-19",
+"prize": "1등 100만원",
+"prize_val": 100
 },
 {
 "id": "lk:372183",
@@ -5109,83 +5148,6 @@
 "prize_val": 50
 },
 {
-"id": "wevity:112570",
-"title": "2026 학생과 함께하는 충북교육(WITH STUDENTS) 학생 정책 아이디어 공모전",
-"field": "기획/아이디어 충청북도교육청",
-"host": "충청북도교육청",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112570",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 30만원",
-"prize_val": 30
-},
-{
-"id": "wevity:112568",
-"title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
-"field": "웹/모바일/IT 국토안전관리원",
-"host": "국토안전관리원",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112568",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 20만원",
-"prize_val": 20
-},
-{
-"id": "wevity:112567",
-"title": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전",
-"field": "기획/아이디어 울산항만공사",
-"host": "울산항만공사",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112567",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500
-},
-{
-"id": "wevity:112565",
-"title": "2026 제5회 대국민 K-water AI 경진대회",
-"field": "웹/모바일/IT 한국수자원공사",
-"host": "한국수자원공사",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112565",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300
-},
-{
 "id": "ck:202612030023",
 "title": "일상 속 나의 혁신 경험 쇼츠 공모전「#나의_혁신순간 제주」",
 "field": "사진•영상•영화제",
@@ -6077,6 +6039,75 @@
 "target": "",
 "cats": [
 "영상"
+],
+"prize": "1등 300만원",
+"prize_val": 300,
+"end": "2026-12-18"
+},
+{
+"id": "wevity:112570",
+"title": "2026 학생과 함께하는 충북교육(WITH STUDENTS) 학생 정책 아이디어 공모전",
+"field": "기획/아이디어 충청북도교육청",
+"host": "충청북도교육청",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112570",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "1등 30만원",
+"prize_val": 30,
+"end": "2026-12-18"
+},
+{
+"id": "wevity:112568",
+"title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
+"field": "웹/모바일/IT 국토안전관리원",
+"host": "국토안전관리원",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112568",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"prize": "1등 20만원",
+"prize_val": 20,
+"end": "2026-12-18"
+},
+{
+"id": "wevity:112567",
+"title": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전",
+"field": "기획/아이디어 울산항만공사",
+"host": "울산항만공사",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112567",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"prize": "1등 500만원",
+"prize_val": 500,
+"end": "2026-12-18"
+},
+{
+"id": "wevity:112565",
+"title": "2026 제5회 대국민 K-water AI 경진대회",
+"field": "웹/모바일/IT 한국수자원공사",
+"host": "한국수자원공사",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112565",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
 ],
 "prize": "1등 300만원",
 "prize_val": 300,
