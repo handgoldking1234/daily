@@ -48,6 +48,17 @@ def fetch_wevity(pages):
     return list(items.values())
 
 
+def fetch_wevity_character(pages):
+    """위비티 '디자인/캐릭터/웹툰' 분야만 더 깊이 읽는다(전체 목록 20쪽 뒤에 있는 공고 보충)."""
+    items = {}
+    for p in range(1, pages + 1):
+        got = parse_wevity(get(f"{WEVITY}?c=find&s=1&gub=1&cidx=5&gp={p}"))
+        if not got:
+            break
+        items.update(got)
+    return list(items.values())
+
+
 def parse_wevity(text):
     soup = BeautifulSoup(text, "html.parser")
     out = {}
@@ -146,6 +157,7 @@ def norm(t):
 def collect(cfg):
     pg = cfg.get("pages", {})
     sources = [("위비티", fetch_wevity, pg.get("wevity", 20)),
+               ("위비티 캐릭터", fetch_wevity_character, pg.get("wevity_character", 0)),
                ("콘테스트코리아", fetch_contestkorea, pg.get("contestkorea", 4)),
                ("씽유", fetch_thinkyou, pg.get("thinkyou", 3)),
                ("링커리어", fetch_linkareer, pg.get("linkareer", 4))]

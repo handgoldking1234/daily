@@ -30,6 +30,21 @@
         "포스터"
       ]
     },
+    "캐릭터": {
+      "on": true,
+      "fields": [
+        "캐릭터/만화/게임"
+      ],
+      "keywords": [
+        "캐릭터",
+        "마스코트",
+        "이모티콘",
+        "굿즈",
+        "웹툰",
+        "인스타툰",
+        "만화"
+      ]
+    },
     "제안서·기획": {
       "on": true,
       "fields": [
@@ -100,8 +115,9 @@
   "also_closing_within_days": 3,
   "pages": {
     "wevity": 20,
-    "contestkorea": 4,
-    "thinkyou": 3,
-    "linkareer": 4
+    "contestkorea": 8,
+    "thinkyou": 6,
+    "linkareer": 8,
+    "wevity_character": 6
   }
 }

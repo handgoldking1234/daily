@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>매일공모 - 오늘의 공모전 모음 (AI·로고·제안서·소설·영상·영화제)</title>
-<meta name="description" content="위비티·콘테스트코리아·씽유·링커리어의 공모전을 매일 아침 모아 AI, 로고·디자인, 제안서·기획, 소설·문학, 영상, 영화제 분야별로 보여드려요. 마감일과 상금까지 한눈에.">
+<meta name="description" content="위비티·콘테스트코리아·씽유·링커리어의 공모전을 매일 아침 모아 AI, 로고·디자인, 캐릭터, 제안서·기획, 소설·문학, 영상, 영화제 분야별로 보여드려요. 마감일과 상금까지 한눈에.">
 <meta name="keywords" content="공모전, 공모전 사이트, AI 공모전, 로고 공모전, 디자인 공모전, 아이디어 공모전, 문학 공모전, 소설 공모전, 영상 공모전, 영화제, 대외활동">
 <link rel="canonical" href="https://gongmo.iux.kr/">
 <meta name="robots" content="index,follow">
@@ -26,7 +26,7 @@
    COLOUR and TYPE: 흰 바탕, 먹색·회색 글자, 당근 오렌지 #ff6f0f 포인트 / Noto Sans KR
    LAYOUT: 상단바(분야 선택·검색) → 칩 → 브리핑 → 피드 → 탭바 */
 :root{color-scheme:light;--bg:#fff;--ink:#212124;--g:#868b94;--g2:#b0b3ba;--sf:#f2f3f6;--line:#eaebee;--or:#ff6f0f;--or2:#fff2e8;
---AI:#6b5cff;--로고·디자인:#ff5a5a;--제안서·기획:#1aa174;--소설·문학:#d9821a;--영상:#2e7cf6;--영화제:#c2389a}
+--AI:#6b5cff;--로고·디자인:#ff5a5a;--캐릭터:#f08a24;--제안서·기획:#1aa174;--소설·문학:#d9821a;--영상:#2e7cf6;--영화제:#c2389a}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans KR",-apple-system,system-ui,sans-serif;overflow-x:clip;padding-bottom:72px;-webkit-font-smoothing:antialiased}
@@ -278,7 +278,7 @@ li.cl .th{filter:grayscale(1);opacity:.55}li.cl h3{color:#868b94}
 const pad=n=>String(n).padStart(2,'0');
 const now=new Date();now.setHours(0,0,0,0);
 const fmt=d=>`${d.getMonth()+1}.${pad(d.getDate())}`;
-const CATS=[['AI','sparkles'],['로고·디자인','pen-tool'],['제안서·기획','lightbulb'],['소설·문학','book-open'],['영상','clapperboard'],['영화제','film']];
+const CATS=[['AI','sparkles'],['로고·디자인','pen-tool'],['캐릭터','smile'],['제안서·기획','lightbulb'],['소설·문학','book-open'],['영상','clapperboard'],['영화제','film']];
 const ICON=Object.fromEntries(CATS);const COL=c=>`var(--${c})`;
 const COMP=[['링커리어','대학생·취준생','공모전·인턴·채용 통합, 팀원 모집 채팅, 스크랩 마감 알림','채용 중심이라 창작 공모전이 묻힘'],
 ['위비티','대학생·일반','세부 분야·응시대상·시상규모 필터, 메일링','오래된 웹 UI, 개인 맞춤 알림 약함'],
@@ -345,6 +345,7 @@ const draw=()=>{
   const q=S.q.trim();if(q)r=r.filter(d=>(d.title+d.host).includes(q));
   r.sort(cv?(a,b)=>b.left-a.left:S.view==='all'&&!S.quick?(a,b)=>b.new-a.new||a.left-b.left:(a,b)=>(a.left<0)-(b.left<0)||a.left-b.left);
   listEl.innerHTML=r.length?r.slice(0,limit).map(item).join(''):`<li class="empty"><i data-lucide="${S.view==='saved'?'heart':cv?'archive':'inbox'}" class="ic"></i>${S.view==='saved'?'하트를 눌러 관심 공모전을 모아 보세요.':cv?'마감된 공모전이 아직 없어요.':DATA.length?'조건에 맞는 공모전이 없어요.':'아직 수집된 공고가 없어요.'}</li>`;
+  if(S.cat==='캐릭터'&&!cv)listEl.insertAdjacentHTML('beforeend',`<li><a class="snap" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit" href="https://www.loud.kr/search?search=%EC%BA%90%EB%A6%AD%ED%84%B0&type=%EC%BD%98%ED%85%8C%EC%8A%A4%ED%8A%B8&page=1&state=%EC%A7%84%ED%96%89%EC%A4%91" target="_blank" rel="noopener"><i data-lucide="external-link" class="ic" style="width:20px;height:20px;flex:none"></i><span><span style="font-weight:700;color:var(--ink)">라우드소싱 캐릭터 콘테스트 더 보기</span><br><small>기업이 의뢰한 캐릭터 디자인 콘테스트 · 라우드소싱에서 열려요</small></span></a></li>`);
   document.getElementById('moreBtn').hidden=r.length<=limit;
  }
  icons();
