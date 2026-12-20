@@ -1,6 +1,6 @@
 {
 "date": "2026-12-20",
-"updated": "2026-12-20 08:11",
+"updated": "2026-12-20 10:23",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
@@ -1647,6 +1647,25 @@
 "prize_val": 20
 },
 {
+"id": "wevity:111812",
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"field": "",
+"host": "",
+"dday": 12,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0
+},
+{
 "id": "wevity:110826",
 "title": "2026 제1회 KIBE 융합디자인 공모전",
 "field": "",
@@ -1665,25 +1684,6 @@
 "first": "2026-12-04",
 "prize": "1등 1,000만원",
 "prize_val": 1000
-},
-{
-"id": "wevity:111812",
-"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-"field": "",
-"host": "",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0
 },
 {
 "id": "wevity:112959",
