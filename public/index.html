@@ -28,6 +28,7 @@
 :root{color-scheme:light;--bg:#fff;--ink:#212124;--g:#868b94;--g2:#b0b3ba;--sf:#f2f3f6;--line:#eaebee;--or:#ff6f0f;--or2:#fff2e8;
 --AI:#6b5cff;--로고·디자인:#ff5a5a;--제안서·기획:#1aa174;--소설·문학:#d9821a;--영상:#2e7cf6;--영화제:#c2389a}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans KR",-apple-system,system-ui,sans-serif;overflow-x:clip;padding-bottom:72px;-webkit-font-smoothing:antialiased}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0;padding:0}
@@ -65,6 +66,7 @@ small,.mute{color:var(--g);font-size:13px}
     <span class="loc" id="locTxt">매일공모</span>
     <button class="icb" id="schBtn" aria-label="검색"><i data-lucide="search" class="ic"></i></button>
     <button class="icb" id="bellBtn" aria-label="알림 안내"><i data-lucide="bell" class="ic"></i></button>
+    <button class="icb" id="meBtn" aria-label="로그인"><span id="meIc"><i data-lucide="circle-user-round" class="ic"></i></span></button>
   </div>
   <div class="sch" id="sch"><input id="q" type="search" placeholder="공모전, 주최사 검색"></div>
   <div class="tabs" id="chips" role="tablist" aria-label="분야"></div>
@@ -140,6 +142,46 @@ small,.mute{color:var(--g);font-size:13px}
 </section>
 
 <style>
+.me-ban{display:flex;gap:12px;align-items:center;background:#fff7f0;border:1px solid #ffe3cc;border-radius:12px;padding:14px;margin:12px 0 4px}
+.me-ban p{margin:0;font-size:14px;color:#4d5159;flex:1}.me-ban b{display:block;color:var(--ink);font-size:15px}
+.btn{min-height:44px;padding:0 16px;border-radius:8px;background:var(--or);color:#fff;font-weight:700;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none}
+.btn.gh{background:var(--sf);color:var(--ink)}.btn.ln{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;margin:12px 0;padding:12px 0}
+.sum button{text-align:center;border-left:1px solid var(--line)}.sum button:first-child{border-left:0}
+.sum b{display:block;font-size:22px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}.sum small{font-size:12px}
+.seg{display:flex;background:var(--sf);border-radius:10px;padding:4px;gap:4px;margin:4px 0 8px}
+.seg button{flex:1;min-height:40px;border-radius:8px;font-size:14px;font-weight:700;color:var(--g)}
+.seg button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.fl{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0 8px}.fl::-webkit-scrollbar{display:none}
+.fl button{flex:none;min-height:34px;padding:0 12px;border-radius:500px;border:1px solid var(--line);font-size:13px;font-weight:500;color:#4d5159}
+.fl button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.en{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px}
+.en .t{display:flex;gap:8px;align-items:flex-start}.en h3{flex:1;font-size:16px;font-weight:700;margin:0;line-height:1.4}
+.en .meta{font-size:13px;color:var(--g);margin-top:2px}
+.en .dt{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.en .dt span{font-size:12px;font-weight:700;border-radius:6px;padding:4px 8px;background:var(--sf);color:#4d5159}
+.en .dt span.h{background:#ffecee;color:#e5303f}.en .dt span.a{background:#eaf3ff;color:#2e7cf6}
+.en .mm{font-size:13px;color:#4d5159;margin:8px 0 0;white-space:pre-wrap;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.st{font-size:12px;font-weight:700;border-radius:4px;padding:2px 7px;flex:none;white-space:nowrap}
+.st.ready{background:#f2f3f6;color:#4d5159}.st.submitted{background:#eaf3ff;color:#2e7cf6}.st.won{background:#fff2e8;color:#ff6f0f}.st.lost{background:#f2f3f6;color:#9a9ea6}
+.add{display:flex;width:100%;justify-content:center;margin-top:12px}
+.ag h4{font-size:14px;margin:18px 0 6px;color:var(--ink);display:flex;gap:8px;align-items:baseline}.ag h4 small{font-weight:400}
+.ev{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;padding:10px 0;border-bottom:1px solid var(--line);min-height:52px}
+.ev .k{font-size:12px;font-weight:700;border-radius:4px;padding:2px 0;width:3.2em;text-align:center}
+.ev .k.dl{background:#ffecee;color:#e5303f}.ev .k.an{background:#eaf3ff;color:#2e7cf6}
+.ev span b{display:block;font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ev span em{font-style:normal;font-size:12px;color:var(--g)}
+.ev .dd{font-size:13px;font-weight:700}
+.snap{display:block;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--line)}
+.snap b{font-weight:500;color:var(--g)}
+</style>
+<section id="v-mine" hidden>
+  <div id="meBan"></div>
+  <div class="sum" id="mSum"></div>
+  <div class="seg" role="tablist" id="mSeg"></div>
+  <div id="mBody"></div>
+</section>
+
+<style>
 .rs h2{font-size:22px;line-height:1.35;margin:20px 0 8px;font-weight:800}
 .rs h3{font-size:17px;margin:28px 0 10px;font-weight:800}
 .rs .lead{color:#4d5159;margin:0 0 12px}
@@ -188,12 +230,26 @@ li.cl .th{filter:grayscale(1);opacity:.55}li.cl h3{color:#868b94}
 .act .hv{width:48px;height:48px;display:grid;place-items:center;border-right:1px solid var(--line);padding-right:8px}
 .act .hv[aria-pressed=true]{color:var(--or)}.act .hv[aria-pressed=true] svg{fill:currentColor}
 .act .dd{font-weight:800;font-size:17px}
+.frm label{display:block;font-size:13px;color:var(--g);margin:14px 0 6px;font-weight:500}
+.frm input,.frm textarea{width:100%;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:10px 12px;font-size:16px;background:#fff}
+.frm textarea{min-height:84px;resize:vertical}
+.frm .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.frm .two label{margin-top:14px}
+.frm .hint{font-size:12px;color:#2e7cf6;margin-top:4px}
+.sts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.sts button{min-height:42px;border:1px solid var(--line);border-radius:8px;font-size:14px;font-weight:700;color:#4d5159}
+.sts button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.frm .row{display:flex;gap:8px;margin-top:20px}.frm .row .btn{flex:1}
+.lg{display:grid;gap:8px;margin-top:16px}.lg .btn{width:100%;min-height:50px}
+.lg .kk{background:#fee500;color:#191600}.lg .nv{background:#03c75a}.lg .gg{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.or{display:flex;align-items:center;gap:10px;color:var(--g);font-size:13px;margin:16px 0 4px}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.msg{font-size:13px;margin:8px 0 0;color:var(--g)}.msg.e{color:#e5303f}
+.act .rec{background:var(--sf);color:var(--ink);font-weight:700;border-radius:6px;padding:0 14px;min-height:44px;display:flex;align-items:center;gap:4px;font-size:15px}
 .act a{margin-left:auto;background:var(--or);color:#fff;text-decoration:none;font-weight:700;border-radius:6px;padding:0 18px;min-height:44px;display:flex;align-items:center;gap:4px}
 </style>
 <nav class="tabbar" role="tablist"><div class="in">
   <button role="tab" data-v="today" aria-selected="true"><i data-lucide="house" class="ic"></i>홈</button>
   <button role="tab" data-v="all" aria-selected="false"><i data-lucide="layout-list" class="ic"></i>전체 공모</button>
-  <button role="tab" data-v="saved" aria-selected="false"><i data-lucide="heart" class="ic"></i>관심목록</button>
+  <button role="tab" data-v="mine" aria-selected="false"><i data-lucide="folder-heart" class="ic"></i>내 공모</button>
   <button role="tab" data-v="closed" aria-selected="false"><i data-lucide="archive" class="ic"></i>마감</button>
   <button role="tab" data-v="research" aria-selected="false"><i data-lucide="chart-no-axes-column" class="ic"></i>분석</button>
 </div></nav>
@@ -201,6 +257,7 @@ li.cl .th{filter:grayscale(1);opacity:.55}li.cl h3{color:#868b94}
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="공모전 상세"><div class="grab"></div><div id="sheetBody"></div></div>
 
 <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 {
 const pad=n=>String(n).padStart(2,'0');
@@ -222,7 +279,7 @@ let DATA=[],limit=30,DATE='';
 let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('mg_saved2')||'[]'))}catch(e){}
 const store=()=>{try{localStorage.setItem('mg_saved2',JSON.stringify([...saved]))}catch(e){}};
 const S={view:'today',cat:'',q:'',quick:''};
-try{const u=JSON.parse(localStorage.getItem('mg_ui4')||'{}');S.view=u.view||'today';S.cat=u.cat||''}catch(e){}
+try{const u=JSON.parse(localStorage.getItem('mg_ui4')||'{}');S.view=u.view==='saved'?'mine':u.view||'today';S.cat=u.cat||''}catch(e){}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icons=()=>{try{lucide.createIcons()}catch(e){}};
 const listEl=document.getElementById('list'),chipsEl=document.getElementById('chips'),briefEl=document.getElementById('brief');
@@ -232,9 +289,9 @@ const ddTxt=d=>d.left<0?'마감':d.left>=99?'일정 확인':d.left===0?'오늘 �
 const drawChips=()=>{const o=S.view==='closed'?DATA.filter(d=>d.left<0):open();
  chipsEl.innerHTML=[['','전체','layout-grid']].concat(CATS.map(([c,i])=>[c,c,i])).map(([v,l,i])=>`<button class="tab" role="tab" data-c="${v}" aria-selected="${S.cat===v}">${l} <small>${v?o.filter(d=>d.cats.includes(v)).length:o.length}</small></button>`).join('')};
 const drawDash=()=>{const o=open().filter(d=>!S.cat||d.cats.includes(S.cat));
- const box=(k,ic,bg,fg,v,l)=>`<button class="db" data-k="${k}" aria-pressed="${k==='saved'?S.view==='saved':k==='all'?S.view==='all'&&!S.quick:S.quick===k}"><span class="r"><span class="tx"><small>${l}</small><b>${v}</b></span><span class="bx" style="background:${bg};color:${fg}"><i data-lucide="${ic}" class="ic"></i></span></span></button>`;
+ const box=(k,ic,bg,fg,v,l)=>`<button class="db" data-k="${k}" aria-pressed="${k==='saved'?S.view==='mine':k==='all'?S.view==='all'&&!S.quick:S.quick===k}"><span class="r"><span class="tx"><small>${l}</small><b>${v}</b></span><span class="bx" style="background:${bg};color:${fg}"><i data-lucide="${ic}" class="ic"></i></span></span></button>`;
  document.getElementById('dash').innerHTML=[box('all','layers','#f2f3f6','#212124',o.length,'접수 중'),box('new','bell-plus','#fff2e8','#ff6f0f',o.filter(d=>d.new).length,'새 공고'),box('soon','alarm-clock','#ffecee','#e5303f',o.filter(d=>d.left<=3).length,'마감임박'),
- box('week','calendar-clock','#eaf3ff','#2e7cf6',o.filter(d=>d.left<=7).length,'이번 주'),box('saved','heart','#ffeef8','#c2389a',saved.size,'관심목록'),box('multi','copy','#e8f7f1','#1aa174',o.filter(d=>d.sources.length>1).length,'여러 곳')].join('')};
+ box('week','calendar-clock','#eaf3ff','#2e7cf6',o.filter(d=>d.left<=7).length,'이번 주'),box('saved','heart','#ffeef8','#c2389a',saved.size,'찜한 공모'),box('multi','copy','#e8f7f1','#1aa174',o.filter(d=>d.sources.length>1).length,'여러 곳')].join('')};
 const drawBrief=()=>{
  if(S.view!=='today'||S.quick||S.q.trim()||!DATA.length){briefEl.innerHTML='';return}
  const o0=open(),o=o0.filter(d=>!S.cat||d.cats.includes(S.cat));
@@ -257,11 +314,12 @@ const item=d=>{const c=d.cats[0]||'AI';return `<li${d.left<0?' class="cl"':''}><
 
 const draw=()=>{
  document.querySelectorAll('.tabbar button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===S.view));
- const res=S.view==='research';
- document.getElementById('v-list').hidden=res;document.getElementById('v-research').hidden=!res;
- chipsEl.hidden=res;
- document.getElementById('locTxt').textContent=res?'경쟁사 분석':S.view==='saved'?'관심목록':S.view==='closed'?'마감된 공모':'매일공모';
- if(!res){
+ const res=S.view==='research',mine=S.view==='mine';
+ document.getElementById('v-list').hidden=res||mine;document.getElementById('v-research').hidden=!res;document.getElementById('v-mine').hidden=!mine;
+ chipsEl.hidden=res||mine;
+ document.getElementById('locTxt').textContent=res?'경쟁사 분석':mine?'내 공모':S.view==='closed'?'마감된 공모':'매일공모';
+ if(mine)drawMine();
+ if(!res&&!mine){
   const cv=S.view==='closed';document.getElementById('dash').style.display=cv?'none':'';
   drawChips();drawDash();drawBrief();
   let r=DATA.filter(d=>S.view==='saved'?saved.has(d.id):cv?d.left<0:d.left>=0);
@@ -284,15 +342,15 @@ const closeSheet=()=>{sheet.classList.remove('on');dim.classList.remove('on');cu
 const openItem=id=>{const d=DATA.find(x=>x.id===id);if(!d)return;cur=d;const c=d.cats[0]||'AI';
  showSheet(`<div class="hd">${thumb(c,1)}<div><b>${esc(d.host||'주최 미상')}</b><br><small>${esc(d.sources.join(' · '))}에서 수집</small></div></div>
  <h3>${esc(d.title)}</h3><small>${d.cats.map(esc).join(' · ')}</small>
- <dl class="kv"><dt>마감</dt><dd>${ddTxt(d)}${d.left>=0&&d.left<99?` (${fmt(d.dl)})`:''}</dd><dt>상금</dt><dd>${d.prize?`<b>${esc(d.prize)}</b>`:'원문에서 확인'}</dd>${d.field?`<dt>분야</dt><dd>${esc(d.field)}</dd>`:''}${d.target?`<dt>참가 대상</dt><dd>${esc(d.target)}</dd>`:''}</dl>
+ <dl class="kv"><dt>마감</dt><dd>${ddTxt(d)}${d.left>=0&&d.left<99?` (${fmt(d.dl)})`:''}</dd>${d.ann?`<dt>결과 발표</dt><dd>${annTxt(d.ann)}</dd>`:''}<dt>상금</dt><dd>${d.prize?`<b>${esc(d.prize)}</b>`:'원문에서 확인'}</dd>${d.field?`<dt>분야</dt><dd>${esc(d.field)}</dd>`:''}${d.target?`<dt>참가 대상</dt><dd>${esc(d.target)}</dd>`:''}</dl>
  <p class="note">참가 자격·AI 허용 여부·제출 규격은 원문에서 꼭 확인하세요.</p>
  <div class="act"><button class="hv" id="shv" aria-label="관심목록에 담기" aria-pressed="${saved.has(d.id)}"><i data-lucide="heart" class="ic"></i></button>
- <span class="dd">${ddTxt(d)}</span><a href="${esc(d.url)}" target="_blank" rel="noopener">원문 보러가기</a></div>`)};
+ <button class="rec" id="srec">${(x=>x?`<span class="st ${x.status}">${STL[x.status]}</span>`:'<i data-lucide="pencil-line" class="ic" style="width:18px;height:18px"></i>응모 기록')(entries.find(x=>x.contest_id===d.id))}</button><a href="${esc(d.url)}" target="_blank" rel="noopener">원문 보러가기</a></div>`)};
 
 document.querySelector('.tabbar').addEventListener('click',e=>{const b=e.target.closest('button');if(b){S.view=b.dataset.v;S.quick='';limit=30;draw();scrollTo(0,0)}});
 chipsEl.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;S.cat=b.dataset.c;if(S.view==='research')S.view='today';limit=30;draw();b.scrollIntoView({inline:'center',block:'nearest'})});
 document.getElementById('dash').addEventListener('click',e=>{const b=e.target.closest('.db');if(!b)return;const k=b.dataset.k;
- if(k==='saved'){S.view='saved';S.quick=''}else if(k==='all'){S.view='all';S.quick=''}else{if(S.view==='saved')S.view='today';S.quick=S.quick===k?'':k}
+ if(k==='saved'){S.view='mine';M.seg='saved';S.quick=''}else if(k==='all'){S.view='all';S.quick=''}else{if(S.view==='mine')S.view='today';S.quick=S.quick===k?'':k}
  limit=30;draw()});
 document.getElementById('schBtn').addEventListener('click',()=>{const s=document.getElementById('sch');s.classList.toggle('on');if(s.classList.contains('on'))document.getElementById('q').focus()});
 document.getElementById('bellBtn').addEventListener('click',()=>showSheet(`<h3 style="margin-top:0">매일 아침 8시 브리핑</h3><p style="color:#4d5159;font-size:15px">공고는 매일 아침 8시에 새로 모아요. 관심 분야의 새 공고와 3일 안에 마감되는 공고는 이메일과 카카오톡(나에게 보내기)으로도 보내드려요. 관심 분야와 받는 곳은 저장소의 config.json과 Secrets에서 정해요.</p><div class="act"><button class="hv" style="border:0" aria-label="닫기" id="cls"><i data-lucide="x" class="ic"></i></button></div>`));
@@ -300,16 +358,178 @@ const q=document.getElementById('q');q.addEventListener('input',()=>{S.q=q.value
 document.getElementById('moreBtn').addEventListener('click',()=>{limit+=30;draw()});
 listEl.addEventListener('click',e=>{
  const h=e.target.closest('.lk');
- if(h){const id=h.dataset.id;const on=!saved.has(id);on?saved.add(id):saved.delete(id);store();
-  if(S.view==='saved'){draw();return}
+ if(h){const id=h.dataset.id;const on=!saved.has(id);toggleSaved(id,on);
+  if(S.view==='mine'){draw();return}
   h.setAttribute('aria-pressed',on);h.setAttribute('aria-label',on?'관심목록에서 빼기':'관심목록에 담기');h.classList.remove('pop');void h.offsetWidth;if(on)h.classList.add('pop');drawDash();icons();return}
  const b=e.target.closest('.it');if(b)openItem(b.dataset.id)});
 briefEl.addEventListener('click',e=>{const t=e.target.closest('.pt');if(t){S.cat=t.dataset.c;limit=30;draw();return}const b=e.target.closest('.hl');if(b)openItem(b.dataset.id)});
 dim.addEventListener('click',closeSheet);
+/* ---------- 내 공모: 로그인·찜 동기화·응모 기록·발표 일정 ---------- */
+const SB_URL='https://flrdiplgoeyuvffwxvhq.supabase.co',SB_KEY='sb_publishable_2ksFf_0qhrfq513RhbyEdA_dmGoJNb5';
+const STL={ready:'준비 중',submitted:'제출 완료',won:'수상',lost:'미선정'};
+const M={seg:'saved',st:''};
+let sbc=null,user=null,entries=[],snaps={},otpMail='';
+try{entries=JSON.parse(localStorage.getItem('mg_entries')||'[]')}catch(e){}
+try{snaps=JSON.parse(localStorage.getItem('mg_snap')||'{}')}catch(e){}
+const keepLocal=()=>{try{localStorage.setItem('mg_snap',JSON.stringify(snaps));if(!user)localStorage.setItem('mg_entries',JSON.stringify(entries))}catch(e){}};
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const toD=s=>{if(!s)return null;const [y,m,d]=String(s).slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
+const leftOf=s=>{const d=toD(s);return d?Math.round((d-now)/864e5):null};
+const md=s=>{const d=toD(s);return d?`${d.getMonth()+1}.${pad(d.getDate())}`:''};
+const dTag=n=>n===0?'오늘':n>0?`D-${n}`:`${-n}일 지남`;
+const annTxt=s=>{const n=leftOf(s);return `${md(s)} <small>(${n>=0?dTag(n):'발표일 지남'})</small> <small>· 공고 글에서 찾은 날짜예요</small>`};
+const snapOf=d=>({title:d.title,host:d.host||'',url:d.url,end:d.left>=0&&d.left<99?iso(d.dl):d.end||'',cats:d.cats,ann:d.ann||''});
+const fromContest=d=>({contest_id:d.id,title:d.title,host:d.host||'',url:d.url||'',deadline:d.left>=0&&d.left<99?iso(d.dl):(d.left<0?iso(d.dl):''),status:'ready',submitted_at:'',result_date:d.ann||'',result_note:'',memo:''});
+
+/* 찜 */
+const toggleSaved=(id,on)=>{
+ on?saved.add(id):saved.delete(id);store();
+ const d=DATA.find(x=>x.id===id);if(on&&d)snaps[id]=snapOf(d);keepLocal();
+ if(user&&sbc){on?sbc.from('gm_saved').upsert({contest_id:id,snap:snaps[id]||{}}).then(()=>{}):sbc.from('gm_saved').delete().eq('contest_id',id).then(()=>{})}
+};
+const syncSaved=async()=>{
+ const {data,error}=await sbc.from('gm_saved').select('contest_id,snap');if(error)return;
+ const srv=new Set(data.map(r=>r.contest_id));data.forEach(r=>{if(r.snap&&r.snap.title&&!snaps[r.contest_id])snaps[r.contest_id]=r.snap});
+ const up=[...saved].filter(id=>!srv.has(id)).map(id=>({contest_id:id,snap:snaps[id]||(DATA.find(x=>x.id===id)?snapOf(DATA.find(x=>x.id===id)):{})}));
+ if(up.length)await sbc.from('gm_saved').upsert(up);
+ srv.forEach(id=>saved.add(id));store();keepLocal();
+};
+/* 응모 기록 */
+const COLS=['contest_id','title','host','url','deadline','status','submitted_at','result_date','result_note','memo'];
+const clean=e=>Object.fromEntries(COLS.map(k=>[k,e[k]===''?null:e[k]??null]));
+const loadEntries=async()=>{
+ const loc=entries.filter(e=>String(e.id||'').startsWith('l_'));
+ if(loc.length){const {error}=await sbc.from('gm_entries').insert(loc.map(clean));if(!error){try{localStorage.removeItem('mg_entries')}catch(e){}}}
+ const {data,error}=await sbc.from('gm_entries').select('*').order('created_at',{ascending:false});
+ if(!error)entries=data.map(r=>({...r,deadline:r.deadline||'',submitted_at:r.submitted_at||'',result_date:r.result_date||'',result_note:r.result_note||'',memo:r.memo||'',host:r.host||'',url:r.url||''}));
+};
+const saveEntry=async e=>{
+ if(user&&sbc){
+  const row=clean(e);
+  const q=e.id&&!String(e.id).startsWith('l_')?sbc.from('gm_entries').update(row).eq('id',e.id).select().single():sbc.from('gm_entries').insert(row).select().single();
+  const {data,error}=await q;if(error)throw error;
+  const i=entries.findIndex(x=>x.id===e.id);const r={...e,...data,deadline:data.deadline||'',submitted_at:data.submitted_at||'',result_date:data.result_date||''};i>=0?entries[i]=r:entries.unshift(r);
+ }else{
+  if(!e.id)e.id='l_'+Date.now().toString(36);
+  const i=entries.findIndex(x=>x.id===e.id);i>=0?entries[i]=e:entries.unshift(e);keepLocal();
+ }
+};
+const delEntry=async id=>{
+ if(user&&sbc&&!String(id).startsWith('l_')){const {error}=await sbc.from('gm_entries').delete().eq('id',id);if(error)throw error}
+ entries=entries.filter(x=>x.id!==id);keepLocal();
+};
+
+/* 화면 */
+const savedRows=()=>[...saved].map(id=>DATA.find(x=>x.id===id)||(snaps[id]?{id,gone:1,...snaps[id]}:{id,gone:1,title:'지난 공모전',host:''}));
+const entryCard=e=>{const dl=leftOf(e.deadline),an=leftOf(e.result_date);
+ return `<button class="en" data-eid="${esc(e.id)}"><span class="t"><h3>${esc(e.title)}</h3><span class="st ${e.status}">${STL[e.status]}</span></span>
+ ${e.host?`<div class="meta">${esc(e.host)}${e.result_note?` · ${esc(e.result_note)}`:''}</div>`:e.result_note?`<div class="meta">${esc(e.result_note)}</div>`:''}
+ <span class="dt">${e.deadline?`<span class="${e.status==='ready'&&dl!=null&&dl>=0&&dl<=3?'h':''}">마감 ${md(e.deadline)}${e.status==='ready'&&dl>=0?` · ${dTag(dl)}`:''}</span>`:''}${e.submitted_at?`<span>제출 ${md(e.submitted_at)}</span>`:''}${e.result_date?`<span class="a">발표 ${md(e.result_date)}${an!=null&&(e.status==='ready'||e.status==='submitted')?` · ${an>=0?dTag(an):'결과 확인'}`:''}</span>`:(e.status==='submitted'?'<span>발표일 미입력</span>':'')}</span>
+ ${e.memo?`<p class="mm">${esc(e.memo)}</p>`:''}</button>`};
+const events=()=>{const ev=[];const has=new Set(entries.map(e=>e.contest_id).filter(Boolean));
+ entries.forEach(e=>{if(e.status==='ready'&&e.deadline)ev.push({k:'dl',date:e.deadline,title:e.title,sub:STL[e.status],eid:e.id});
+  if(e.result_date&&(e.status==='ready'||e.status==='submitted'))ev.push({k:'an',date:e.result_date,title:e.title,sub:STL[e.status],eid:e.id})});
+ savedRows().forEach(d=>{if(has.has(d.id)||d.gone)return;if(d.left>=0&&d.left<99)ev.push({k:'dl',date:iso(d.dl),title:d.title,sub:'찜',cid:d.id});if(d.ann)ev.push({k:'an',date:d.ann,title:d.title,sub:'찜',cid:d.id})});
+ return ev};
+const drawMine=()=>{
+ const ban=document.getElementById('meBan');
+ ban.innerHTML=user?'':`<div class="me-ban"><p><b>로그인하고 어디서나 이어 보기</b>휴대폰·PC에서 찜과 응모 기록이 함께 저장돼요. 로그인 없이도 이 기기에는 저장돼요.</p><button class="btn" data-act="login">로그인</button></div>`;
+ const c=s=>entries.filter(e=>e.status===s).length;
+ document.getElementById('mSum').innerHTML=[['saved','',saved.size,'찜'],['entries','ready',c('ready'),'준비 중'],['entries','submitted',c('submitted'),'제출 완료'],['entries','won',c('won'),'수상']].map(([s,f,n,l])=>`<button data-seg="${s}" data-st="${f}"><b>${n}</b><small>${l}</small></button>`).join('');
+ const up=events().filter(x=>leftOf(x.date)>=0).length;
+ document.getElementById('mSeg').innerHTML=[['saved',`찜한 공모 ${saved.size}`],['entries',`응모 내역 ${entries.length}`],['plan',`일정 ${up}`]].map(([v,l])=>`<button role="tab" data-seg="${v}" aria-selected="${M.seg===v}">${l}</button>`).join('');
+ const body=document.getElementById('mBody');
+ if(M.seg==='saved'){
+  const r=savedRows().sort((a,b)=>(a.gone?1e4:a.left<0?5e3-a.left:a.left)-(b.gone?1e4:b.left<0?5e3-b.left:b.left));
+  body.innerHTML=r.length?`<ul class="feed">${r.map(d=>d.gone?`<li><button class="snap" data-gone="${esc(d.id)}"><b>${esc(d.title)}</b><br><small>${esc(d.host||'')} · 목록에서 내려간 공모전${d.end?` · ${md(d.end)} 마감`:''}</small></button></li>`:item(d)).join('')}</ul>`:`<div class="empty"><i data-lucide="heart" class="ic"></i>공모전의 하트를 누르면 여기에 D-day 순으로 모여요.</div>`;
+ }else if(M.seg==='entries'){
+  const r=entries.filter(e=>!M.st||e.status===M.st).sort((a,b)=>{const rk=e=>e.status==='ready'?0:e.status==='submitted'?1:2;return rk(a)-rk(b)||String(a.deadline||'9').localeCompare(String(b.deadline||'9'))});
+  body.innerHTML=`<div class="fl">${[['','전체'],...Object.entries(STL)].map(([v,l])=>`<button data-st="${v}" aria-pressed="${M.st===v}">${l} ${v?entries.filter(e=>e.status===v).length:entries.length}</button>`).join('')}</div>
+  ${r.length?r.map(entryCard).join(''):`<div class="empty"><i data-lucide="send" class="ic"></i>낸 공모전, 낼 공모전을 기록해 두면<br>마감과 발표일을 챙겨 드려요.</div>`}
+  <div class="add"><button class="btn ln" data-act="new"><i data-lucide="plus" class="ic" style="width:18px;height:18px"></i>직접 추가</button></div>`;
+ }else{
+  const ev=events();const need=entries.filter(e=>e.status==='submitted'&&e.result_date&&leftOf(e.result_date)<0);
+  const fut=ev.filter(x=>leftOf(x.date)>=0).sort((a,b)=>a.date.localeCompare(b.date));
+  const g={};fut.forEach(x=>{const k=x.date.slice(0,7);(g[k]=g[k]||[]).push(x)});
+  const row=x=>`<button class="ev" ${x.eid?`data-eid="${esc(x.eid)}"`:`data-id="${esc(x.cid)}"`}><span class="k ${x.k}">${x.k==='dl'?'마감':'발표'}</span><span><b>${esc(x.title)}</b><em>${md(x.date)} · ${esc(x.sub)}</em></span><span class="dd">${dTag(leftOf(x.date))}</span></button>`;
+  body.innerHTML=`<div class="ag">${need.length?`<h4>결과를 확인해 보세요 <small>발표일이 지났어요</small></h4>${need.map(e=>`<button class="ev" data-eid="${esc(e.id)}"><span class="k an">발표</span><span><b>${esc(e.title)}</b><em>${md(e.result_date)} 발표 · 결과 입력하기</em></span><span class="dd">${dTag(leftOf(e.result_date))}</span></button>`).join('')}`:''}
+  ${Object.keys(g).length?Object.entries(g).map(([k,xs])=>`<h4>${Number(k.slice(5))}월 <small>${xs.length}건</small></h4>${xs.map(row).join('')}`).join(''):`<div class="empty"><i data-lucide="calendar-days" class="ic"></i>찜한 공모의 마감일과, 응모 기록의 발표일이<br>날짜순으로 여기 모여요.</div>`}</div>`;
+ }
+ icons();
+};
+document.getElementById('v-mine').addEventListener('click',e=>{
+ const s=e.target.closest('[data-seg]');if(s){M.seg=s.dataset.seg;if(s.dataset.st!==undefined&&s.closest('#mSum'))M.st=s.dataset.st;draw();return}
+ const f=e.target.closest('.fl [data-st]');if(f){M.st=f.dataset.st;draw();return}
+ const a=e.target.closest('[data-act]');if(a){a.dataset.act==='login'?openLogin():openForm({status:'ready'});return}
+ const h=e.target.closest('.lk');if(h){toggleSaved(h.dataset.id,!saved.has(h.dataset.id));draw();return}
+ const g=e.target.closest('[data-gone]');if(g){const sn=snaps[g.dataset.gone]||{};showSheet(`<h3 style="margin-top:0">${esc(sn.title||'지난 공모전')}</h3><p class="mute">목록에서 내려간 공모전이에요.</p><div class="frm"><div class="row">${sn.url?`<a class="btn ln" href="${esc(sn.url)}" target="_blank" rel="noopener">원문 보기</a>`:''}<button class="btn gh" data-act="unsave" data-id="${esc(g.dataset.gone)}">찜 해제</button></div></div>`);return}
+ const en=e.target.closest('[data-eid]');if(en){const x=entries.find(z=>String(z.id)===en.dataset.eid);if(x)openForm(x);return}
+ const it=e.target.closest('[data-id]');if(it)openItem(it.dataset.id);
+});
+
+/* 입력 시트 */
+let editing=null;
+const openForm=e=>{editing={...e};const d=e.contest_id&&DATA.find(x=>x.id===e.contest_id);
+ showSheet(`<h3 style="margin-top:0">${e.id?'응모 기록 수정':'응모 기록'}</h3>
+ <div class="frm">
+ <label for="fTitle">공모전 이름</label><input id="fTitle" maxlength="200" value="${esc(e.title||'')}" placeholder="예: 2026 힐링충남 관광 아이디어 공모전">
+ <label>진행 상태</label><div class="sts">${Object.entries(STL).map(([k,l])=>`<button type="button" data-sts="${k}" aria-pressed="${(e.status||'ready')===k}">${l}</button>`).join('')}</div>
+ <div class="two"><div><label for="fDl">접수 마감</label><input id="fDl" type="date" value="${esc(e.deadline||'')}"></div><div><label for="fSub">제출한 날</label><input id="fSub" type="date" value="${esc(e.submitted_at||'')}"></div></div>
+ <label for="fAnn">결과 발표일</label><input id="fAnn" type="date" value="${esc(e.result_date||'')}">
+ ${d&&d.ann?`<p class="hint">공고 글에서 찾은 발표일: ${md(d.ann)} — 원문과 다르면 고쳐 주세요.</p>`:'<p class="mute" style="font-size:12px;margin:4px 0 0">공고에 적힌 발표일을 넣으면 일정에 표시돼요.</p>'}
+ <label for="fRes">결과 메모</label><input id="fRes" maxlength="200" value="${esc(e.result_note||'')}" placeholder="예: 장려상, 1차 통과">
+ <label for="fMemo">메모</label><textarea id="fMemo" maxlength="2000" placeholder="제출 파일, 준비할 것, 담당자 연락처 등">${esc(e.memo||'')}</textarea>
+ <p class="msg" id="fMsg">${user?'':'로그인하지 않으면 이 기기에만 저장돼요.'}</p>
+ <div class="row">${e.id?'<button class="btn gh" data-act="del">삭제</button>':''}<button class="btn" data-act="save">저장</button></div></div>`)};
+const v=id=>document.getElementById(id).value.trim();
+async function mineSheetClick(e){
+ const st=e.target.closest('[data-sts]');if(st){editing.status=st.dataset.sts;sheet.querySelectorAll('[data-sts]').forEach(b=>b.setAttribute('aria-pressed',b===st));if(st.dataset.sts!=='ready'&&!v('fSub'))document.getElementById('fSub').value=iso(now);return}
+ const a=e.target.closest('[data-act]');if(!a)return;const act=a.dataset.act,msg=document.getElementById('fMsg');
+ if(act==='save'){
+  const t=v('fTitle');if(!t){msg.textContent='공모전 이름을 적어 주세요.';msg.className='msg e';return}
+  Object.assign(editing,{title:t,status:editing.status||'ready',deadline:v('fDl'),submitted_at:v('fSub'),result_date:v('fAnn'),result_note:v('fRes'),memo:v('fMemo')});
+  a.disabled=true;try{await saveEntry(editing);closeSheet();if(S.view!=='mine'){S.view='mine'}M.seg='entries';M.st='';draw()}catch(err){msg.textContent='저장하지 못했어요. 잠시 후 다시 해 주세요.';msg.className='msg e';a.disabled=false}
+ }else if(act==='del'){
+  if(a.dataset.sure!=='1'){a.dataset.sure='1';a.textContent='한 번 더 누르면 삭제';return}
+  try{await delEntry(editing.id);closeSheet();draw()}catch(err){msg.textContent='삭제하지 못했어요.';msg.className='msg e'}
+ }else if(act==='unsave'){toggleSaved(a.dataset.id,false);closeSheet();draw()}
+ else if(act==='oauth'){if(!sbc)return;const pv=a.dataset.pv;await sbc.auth.signInWithOAuth({provider:pv==='naver'?'custom:naver':pv,options:{redirectTo:location.origin+location.pathname}})}
+ else if(act==='otp'){const m=v('lMail');const lm=document.getElementById('lMsg');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){lm.textContent='이메일 주소를 확인해 주세요.';lm.className='msg e';return}
+  a.disabled=true;const {error}=await sbc.auth.signInWithOtp({email:m,options:{shouldCreateUser:true}});a.disabled=false;
+  if(error){lm.textContent='메일을 보내지 못했어요. 잠시 후 다시 해 주세요.';lm.className='msg e';return}
+  otpMail=m;document.getElementById('lCodeBox').hidden=false;lm.textContent=`${m}로 보낸 인증번호를 넣어 주세요.`;lm.className='msg';document.getElementById('lCode').focus()}
+ else if(act==='verify'){const lm=document.getElementById('lMsg');const {error}=await sbc.auth.verifyOtp({email:otpMail,token:v('lCode'),type:'email'});
+  if(error){lm.textContent='인증번호가 맞지 않아요.';lm.className='msg e';return}closeSheet()}
+ else if(act==='logout'){await sbc.auth.signOut();closeSheet()}
+ else if(act==='login')openLogin();
+}
+/* 로그인 */
+const openLogin=()=>{
+ if(!sbc){showSheet('<h3 style="margin-top:0">로그인을 잠시 쓸 수 없어요</h3><p class="mute">로그인 도구를 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요. 찜과 응모 기록은 이 기기에 계속 저장돼요.</p>');return}
+ if(user){showSheet(`<h3 style="margin-top:0">내 계정</h3><p style="margin:0">${esc(user.email||user.user_metadata?.name||'로그인됨')}</p><p class="mute">찜 ${saved.size}개 · 응모 기록 ${entries.length}개가 계정에 저장돼 있어요.</p><div class="frm"><div class="row"><button class="btn gh" data-act="logout">로그아웃</button></div></div>`);return}
+ showSheet(`<h3 style="margin-top:0">매일공모 로그인</h3><p class="mute" style="margin:0">찜한 공모와 응모 기록을 휴대폰·PC에서 함께 봐요.</p>
+ <div class="lg"><button class="btn kk" data-act="oauth" data-pv="kakao">카카오로 시작하기</button><button class="btn nv" data-act="oauth" data-pv="naver">네이버로 시작하기</button><button class="btn gg" data-act="oauth" data-pv="google">구글로 시작하기</button></div>
+ <div class="or">또는 이메일</div><div class="frm"><input id="lMail" type="email" autocomplete="email" placeholder="이메일 주소"><div class="row" style="margin-top:8px"><button class="btn ln" data-act="otp">인증번호 받기</button></div>
+ <div id="lCodeBox" hidden><input id="lCode" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="인증번호" style="margin-top:12px"><div class="row" style="margin-top:8px"><button class="btn" data-act="verify">확인</button></div></div>
+ <p class="msg" id="lMsg"></p></div>`)};
+document.getElementById('meBtn').addEventListener('click',openLogin);
+const onUser=async()=>{
+ const ic=document.getElementById('meIc'),mb=document.getElementById('meBtn');
+ mb.setAttribute('aria-label',user?'내 계정':'로그인');
+ ic.innerHTML=user?`<span style="width:30px;height:30px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px">${esc((user.email||user.user_metadata?.name||'나')[0].toUpperCase())}</span>`:'<i data-lucide="circle-user-round" class="ic"></i>';
+ if(user){try{await syncSaved();await loadEntries()}catch(e){}}
+ else{try{entries=JSON.parse(localStorage.getItem('mg_entries')||'[]')}catch(e){entries=[]}}
+ draw();
+};
+try{if(window.supabase){sbc=supabase.createClient(SB_URL,SB_KEY,{auth:{flowType:'pkce',persistSession:true,detectSessionInUrl:true,autoRefreshToken:true}});
+ sbc.auth.onAuthStateChange((ev,s)=>{const u=s&&s.user||null;if((u&&u.id)!==(user&&user.id)){user=u;setTimeout(onUser,0)}});}}catch(e){sbc=null}
+
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('on'))closeSheet()});
 sb.addEventListener('click',e=>{
  if(e.target.closest('#cls')){closeSheet();return}
- const h=e.target.closest('#shv');if(h&&cur){saved.has(cur.id)?saved.delete(cur.id):saved.add(cur.id);store();h.setAttribute('aria-pressed',saved.has(cur.id));draw()}
+ const h=e.target.closest('#shv');if(h&&cur){toggleSaved(cur.id,!saved.has(cur.id));h.setAttribute('aria-pressed',saved.has(cur.id));draw();return}
+ if(e.target.closest('#srec')&&cur){const ex=entries.find(x=>x.contest_id===cur.id);openForm(ex||fromContest(cur));return}
+ mineSheetClick(e);
 });
 draw();
 fetch('contests.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{

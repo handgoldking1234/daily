@@ -7,7 +7,7 @@
   KAKAO_REST_KEY, KAKAO_REFRESH_TOKEN, (선택) KAKAO_CLIENT_SECRET
 """
 import json, os, re, sys, smtplib, html, time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone, date
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from pathlib import Path
@@ -222,11 +222,51 @@ def summarize(text, total_hint=None):
     return "", 0
 
 
+ANN_KEY = re.compile(r"(결과|수상작?|수상자|당선작?|당선자|입상작?|최종|심사\s*결과|시상식)\s*(발표|공지|공개|안내|선정)?\s*(일정|일)?\s*[:：]?")
+DATE_Y = re.compile(r"(20\d\d)\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})")
+DATE_M = re.compile(r"(\d{1,2})\s*월\s*(\d{1,2})\s*일")
+
+
+def find_ann(text):
+    """상세 페이지 글에서 결과 발표일(YYYY-MM-DD)을 찾는다. 못 찾으면 빈 문자열."""
+    text = re.sub(r"\s+", " ", text or "")
+    today = datetime.now(KST).date()
+    for m in ANN_KEY.finditer(text):
+        if not (m.group(2) or m.group(1) in ("시상식",)):
+            continue
+        seg = text[m.end():m.end() + 45]
+        cut = re.search(r"(접수|마감|제출|모집)", seg)
+        if cut and cut.start() < 4:
+            continue
+        y = DATE_Y.search(seg)
+        try:
+            if y:
+                d = date(int(y.group(1)), int(y.group(2)), int(y.group(3)))
+            else:
+                mm = DATE_M.search(seg)
+                if not mm:
+                    continue
+                d = date(today.year, int(mm.group(1)), int(mm.group(2)))
+                if d < today - timedelta(days=90):
+                    d = date(today.year + 1, d.month, d.day)
+        except ValueError:
+            continue
+        if today - timedelta(days=200) <= d <= today + timedelta(days=400):
+            return d.isoformat()
+    return ""
+
+
 def fetch_detail(it):
     iid, url = it["id"], it["url"]
     t = get(url)
     if not t:
         return None
+    ann = find_ann(BeautifulSoup(t, "html.parser").get_text(" ") if not iid.startswith("lk:") else re.sub(r"<[^>]+>|\\n", " ", t))
+    r = _prize(iid, t)
+    return (r[0], r[1], ann)
+
+
+def _prize(iid, t):
     if iid.startswith("lk:"):
         m = re.search(r'"tenThousandUnitOfReward":\s*(\d+)', t)
         return summarize("", int(m.group(1)) if m and int(m.group(1)) > 0 else None) if m else ("", 0)
@@ -261,7 +301,10 @@ def enrich(items, cfg, limit=450):
     for c in allcfg["categories"].values():
         c["on"] = True
     todo = [i for i in items if classify(i, allcfg) and i["id"] not in cache]
-    print(f"[상금] 새로 읽을 상세 페이지 {len(todo)}건 (한 번에 최대 {limit}건)")
+    # 발표일을 아직 안 읽은 예전 공고는 한 번에 150건씩 다시 읽는다
+    old = [i for i in items if classify(i, allcfg) and i["id"] in cache and "ann" not in cache[i["id"]]][:150]
+    todo += old
+    print(f"[상세] 새로 읽을 페이지 {len(todo)}건 (발표일 보충 {len(old)}건, 한 번에 최대 {limit}건)")
     for it in todo[:limit]:
         try:
             r = fetch_detail(it)
@@ -269,10 +312,10 @@ def enrich(items, cfg, limit=450):
             print(f"[경고] 상세 실패 {it['url']}: {e}")
             r = None
         if r is not None:
-            cache[it["id"]] = {"prize": r[0], "val": r[1]}
+            cache[it["id"]] = {"prize": r[0], "val": r[1], "ann": r[2]}
     for it in items:
         d = cache.get(it["id"], {})
-        it["prize"], it["prize_val"] = d.get("prize", ""), d.get("val", 0)
+        it["prize"], it["prize_val"], it["ann"] = d.get("prize", ""), d.get("val", 0), d.get("ann", "")
     DETAILS.parent.mkdir(exist_ok=True)
     DETAILS.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
 
@@ -411,7 +454,7 @@ def split_closed(out, day):
         end = base + timedelta(days=o["dday"]) if o.get("dday") is not None else today - timedelta(days=1)
         if end >= today:  # 마감일 전에 원문 사이트에서 내려간 공고
             end = today - timedelta(days=1)
-        c = {k: o.get(k) for k in ("id", "title", "field", "host", "url", "sources", "target", "cats", "prize", "prize_val")}
+        c = {k: o.get(k) for k in ("id", "title", "field", "host", "url", "sources", "target", "cats", "prize", "prize_val", "ann")}
         c["end"] = end.isoformat()
         closed.setdefault(o["id"], c)
     limit = (today - timedelta(days=CLOSED_KEEP_DAYS)).isoformat()
@@ -435,7 +478,7 @@ def write_site(items, cfg, seen, today):
         p["first"] = fs[p["id"]]
     fs_path.parent.mkdir(exist_ok=True)
     fs_path.write_text(json.dumps(fs, ensure_ascii=False, indent=0), encoding="utf-8")
-    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "first", "prize", "prize_val")} for p in rows]
+    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "first", "prize", "prize_val", "ann")} for p in rows]
     out, closed = split_closed(out, day)
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
