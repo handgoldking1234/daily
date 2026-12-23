@@ -1,47 +1,47 @@
 {
 "date": "2026-12-23",
-"updated": "2026-12-23 09:36",
+"updated": "2026-12-23 11:52",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "ck:202612220029",
-"title": "함께 쓰는 기후 웹소설 「소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다」",
-"field": "문학•문예",
-"host": "환경재단",
-"dday": 8,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220029",
+"id": "ck:202612160007",
+"title": "2026학년도 JST공유대학 드림업(Dream-Up) 기업분석 & 창업아이디어 경진대회",
+"field": "아이디어•건축•창업",
+"host": "JST공유대학",
+"dday": 4,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612160007",
 "sources": [
 "콘테스트코리아"
 ],
-"target": "고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생",
 "cats": [
-"소설·문학"
+"제안서·기획"
 ],
 "new": true,
 "first": "2026-12-23",
-"prize": "총상금 20만원",
-"prize_val": 20,
+"prize": "상품·상장",
+"prize_val": 0,
 "ann": ""
 },
 {
-"id": "ck:202612160027",
-"title": "'학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전",
-"field": "문학•문예",
-"host": "아이누리",
-"dday": 21,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160027",
+"id": "ck:202612160016",
+"title": "NRO 2027 여름 음악제 단원 영상 오디션",
+"field": "음악•콩쿠르•댄스",
+"host": "National Repertory Orchestra",
+"dday": 33,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612160016",
 "sources": [
 "콘테스트코리아"
 ],
-"target": "일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
+"target": "해당자",
 "cats": [
-"소설·문학"
+"영상"
 ],
 "new": true,
 "first": "2026-12-23",
 "prize": "",
 "prize_val": 0,
-"ann": ""
+"ann": "2027-06-02"
 },
 {
 "id": "ck:202612040035",
@@ -1136,6 +1136,26 @@
 "first": "2026-12-20",
 "prize": "1등 500만원",
 "prize_val": 500,
+"ann": ""
+},
+{
+"id": "ck:202612220029",
+"title": "함께 쓰는 기후 웹소설 「소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다」",
+"field": "문학•문예",
+"host": "환경재단",
+"dday": 8,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220029",
+"sources": [
+"콘테스트코리아"
+],
+"target": "고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-23",
+"prize": "총상금 20만원",
+"prize_val": 20,
 "ann": ""
 },
 {
@@ -2861,8 +2881,7 @@
 "위비티",
 "위비티",
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인",
 "cats": [
@@ -3067,6 +3086,26 @@
 "prize": "최고 300만원",
 "prize_val": 300,
 "ann": "2027-02-01"
+},
+{
+"id": "ck:202612160027",
+"title": "'학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전",
+"field": "문학•문예",
+"host": "아이누리",
+"dday": 21,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160027",
+"sources": [
+"콘테스트코리아"
+],
+"target": "일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-23",
+"prize": "",
+"prize_val": 0,
+"ann": ""
 },
 {
 "id": "ck:202612160019",
@@ -3468,8 +3507,7 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611270034",
 "sources": [
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -3758,8 +3796,7 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112714",
 "sources": [
 "위비티",
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생",
 "cats": [
@@ -9506,26 +9543,6 @@
 "ann": ""
 },
 {
-"id": "ck:202611040027",
-"title": "[산림청] 산림공공데이터 활용 사례 공모",
-"field": "아이디어•건축•창업",
-"host": "산림청",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611040027",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "상품·상장",
-"prize_val": 0,
-"ann": "2026-12-08"
-},
-{
 "id": "ty:68535",
 "title": "2027 원자력 AI 부트캠프",
 "field": "",
@@ -10493,6 +10510,24 @@
 "prize": "총상금 710만원",
 "prize_val": 710,
 "ann": "",
+"end": "2026-12-22"
+},
+{
+"id": "ck:202611040027",
+"title": "[산림청] 산림공공데이터 활용 사례 공모",
+"field": "아이디어•건축•창업",
+"host": "산림청",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611040027",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"cats": [
+"제안서·기획"
+],
+"prize": "상품·상장",
+"prize_val": 0,
+"ann": "2026-12-08",
 "end": "2026-12-22"
 },
 {
