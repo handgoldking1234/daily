@@ -1,87 +1,46 @@
 {
 "date": "2026-12-24",
-"updated": "2026-12-24 09:32",
+"updated": "2026-12-24 11:55",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "wevity:113030",
-"title": "Kstory.ai AI 동화책 만들기 공모전",
-"field": "문학/글/시나리오 틸론소프트",
-"host": "틸론소프트",
-"dday": 8,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113030",
+"id": "lk:373398",
+"title": "[상하이일보] 상하이 영상 공모전",
+"field": "",
+"host": "상하이일보",
+"dday": 7,
+"url": "https://linkareer.com/activity/373398",
 "sources": [
-"위비티"
+"링커리어"
 ],
 "target": "",
 "cats": [
-"AI",
-"소설·문학"
+"영상"
 ],
 "new": true,
 "first": "2026-12-24",
-"prize": "",
-"prize_val": 0,
+"prize": "총상금 600만원",
+"prize_val": 600,
 "ann": ""
 },
 {
-"id": "wevity:113032",
-"title": "제6기 충청남도 청년정책조정위원회 위원 모집",
-"field": "대외활동/서포터즈 충청남도",
-"host": "충청남도",
-"dday": 11,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113032",
+"id": "lk:373390",
+"title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+"field": "",
+"host": "makeitall",
+"dday": 17,
+"url": "https://linkareer.com/activity/373390",
 "sources": [
-"위비티"
+"링커리어"
 ],
 "target": "",
 "cats": [
-"제안서·기획"
+"AI"
 ],
 "new": true,
 "first": "2026-12-24",
-"prize": "",
-"prize_val": 0,
-"ann": ""
-},
-{
-"id": "wevity:113031",
-"title": "국가교육위원회 교육정책 학생·청소년 참여패널 모집",
-"field": "대외활동/서포터즈 국가교육위원회",
-"host": "국가교육위원회",
-"dday": 11,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113031",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2026-12-24",
-"prize": "",
-"prize_val": 0,
-"ann": ""
-},
-{
-"id": "ck:202612220009",
-"title": "'인간관계 유통기한' 공모전",
-"field": "문학•문예",
-"host": "루프웍스",
-"dday": 31,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220009",
-"sources": [
-"콘테스트코리아"
-],
-"target": "일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
-"cats": [
-"소설·문학"
-],
-"new": true,
-"first": "2026-12-24",
-"prize": "최고 50만원",
-"prize_val": 50,
+"prize": "총상금 450만원",
+"prize_val": 450,
 "ann": ""
 },
 {
@@ -103,26 +62,6 @@
 "prize": "상품·상장",
 "prize_val": 0,
 "ann": ""
-},
-{
-"id": "lk:365130",
-"title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-"field": "",
-"host": "비디에이아이(BDAI)",
-"dday": 0,
-"url": "https://linkareer.com/activity/365130",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-14",
-"prize": "총상금 100만원",
-"prize_val": 100,
-"ann": "2027-02-20"
 },
 {
 "id": "wevity:112742",
@@ -582,6 +521,27 @@
 "ann": ""
 },
 {
+"id": "ty:68707",
+"title": "학산문화사 제4회 장르불문 웹툰 공모전",
+"field": "",
+"host": "(주)학산문화사",
+"dday": 4,
+"url": "https://thinkyou.co.kr/contest/68707/",
+"sources": [
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"캐릭터"
+],
+"new": true,
+"first": "2026-12-24",
+"prize": "총상금 3,000만원",
+"prize_val": 3000,
+"ann": ""
+},
+{
 "id": "ty:68632",
 "title": "DEEPX NPU Physical AI Challenge 2027 ; Make It Real",
 "field": "",
@@ -823,8 +783,7 @@
 "sources": [
 "위비티",
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -1140,8 +1099,7 @@
 "dday": 7,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611300040",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
 "cats": [
@@ -1476,6 +1434,27 @@
 ],
 "new": false,
 "first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": ""
+},
+{
+"id": "wevity:113030",
+"title": "Kstory.ai AI 동화책 만들기 공모전",
+"field": "문학/글/시나리오 틸론소프트",
+"host": "틸론소프트",
+"dday": 8,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113030",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-24",
 "prize": "",
 "prize_val": 0,
 "ann": ""
@@ -2142,8 +2121,7 @@
 "위비티",
 "위비티",
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생",
 "cats": [
@@ -2240,6 +2218,46 @@
 ],
 "new": false,
 "first": "2026-12-10",
+"prize": "",
+"prize_val": 0,
+"ann": ""
+},
+{
+"id": "wevity:113032",
+"title": "제6기 충청남도 청년정책조정위원회 위원 모집",
+"field": "대외활동/서포터즈 충청남도",
+"host": "충청남도",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113032",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-24",
+"prize": "",
+"prize_val": 0,
+"ann": ""
+},
+{
+"id": "wevity:113031",
+"title": "국가교육위원회 교육정책 학생·청소년 참여패널 모집",
+"field": "대외활동/서포터즈 국가교육위원회",
+"host": "국가교육위원회",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113031",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-24",
 "prize": "",
 "prize_val": 0,
 "ann": ""
@@ -3669,7 +3687,8 @@
 "위비티",
 "위비티",
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인",
 "cats": [
@@ -3702,6 +3721,26 @@
 "prize": "총상금 5억 원",
 "prize_val": 50000,
 "ann": "2027-02-03"
+},
+{
+"id": "ck:202612220009",
+"title": "'인간관계 유통기한' 공모전",
+"field": "문학•문예",
+"host": "루프웍스",
+"dday": 31,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612220009",
+"sources": [
+"콘테스트코리아"
+],
+"target": "일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t해당자",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-24",
+"prize": "최고 50만원",
+"prize_val": 50,
+"ann": ""
 },
 {
 "id": "ck:202612230001",
@@ -4028,6 +4067,7 @@
 "위비티",
 "위비티",
 "씽유",
+"링커리어",
 "링커리어"
 ],
 "target": "",
@@ -4453,8 +4493,7 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112681",
 "sources": [
 "위비티",
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
 "cats": [
@@ -4867,26 +4906,6 @@
 "ann": ""
 },
 {
-"id": "lk:372841",
-"title": "학산문화사 제4회 장르불문 웹툰 공모전",
-"field": "",
-"host": "학산문화사",
-"dday": 94,
-"url": "https://linkareer.com/activity/372841",
-"sources": [
-"링커리어"
-],
-"target": "",
-"cats": [
-"캐릭터"
-],
-"new": false,
-"first": "2026-12-22",
-"prize": "총상금 3,000만원",
-"prize_val": 3000,
-"ann": ""
-},
-{
 "id": "wevity:112800",
 "title": "제 8회 상하사진전",
 "field": "영상/UCC/사진 상하농원(유)",
@@ -4895,8 +4914,7 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112800",
 "sources": [
 "위비티",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "",
 "cats": [
@@ -4977,10 +4995,9 @@
 "dday": 128,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112089",
 "sources": [
-"위비티",
-"콘테스트코리아"
+"위비티"
 ],
-"target": "누구나\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t유치원\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t초등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t중학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t고등학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t일반인\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t외국인",
+"target": "",
 "cats": [
 "소설·문학"
 ],
@@ -5131,6 +5148,27 @@
 "prize": "1등 2,000만원",
 "prize_val": 2000,
 "ann": "2027-12-20"
+},
+{
+"id": "ck:202611170034",
+"title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
+"field": "학문•과학•IT",
+"host": "Superb AI × BDAI",
+"dday": 365,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
+"sources": [
+"콘테스트코리아",
+"링커리어"
+],
+"target": "대학생\t\t\t\t\t\t\t\t\t, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t대학원생",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 100만원",
+"prize_val": 100,
+"ann": ""
 },
 {
 "id": "ty:68414",
@@ -9330,26 +9368,6 @@
 "ann": ""
 },
 {
-"id": "ck:202611040054",
-"title": "2026년 경산시 숏폼영상공모전",
-"field": "사진•영상•영화제",
-"host": "경산시",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611040054",
-"sources": [
-"콘테스트코리아"
-],
-"target": "해당자",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 800만원",
-"prize_val": 800,
-"ann": ""
-},
-{
 "id": "ty:68615",
 "title": "2026 청년 1인가구 건강레시피북 활용 조리 영상 공모전",
 "field": "",
@@ -10522,6 +10540,24 @@
 ],
 "prize": "총상금 950만원",
 "prize_val": 950,
+"ann": "",
+"end": "2026-12-23"
+},
+{
+"id": "ck:202611040054",
+"title": "2026년 경산시 숏폼영상공모전",
+"field": "사진•영상•영화제",
+"host": "경산시",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611040054",
+"sources": [
+"콘테스트코리아"
+],
+"target": "해당자",
+"cats": [
+"영상"
+],
+"prize": "총상금 800만원",
+"prize_val": 800,
 "ann": "",
 "end": "2026-12-23"
 },
