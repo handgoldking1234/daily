@@ -26,7 +26,7 @@
    COLOUR and TYPE: 흰 바탕, 먹색·회색 글자, 당근 오렌지 #ff6f0f 포인트 / Noto Sans KR
    LAYOUT: 상단바(분야 선택·검색) → 칩 → 브리핑 → 피드 → 탭바 */
 :root{color-scheme:light;--bg:#fff;--ink:#212124;--g:#868b94;--g2:#b0b3ba;--sf:#f2f3f6;--line:#eaebee;--or:#ff6f0f;--or2:#fff2e8;
---AI:#6b5cff;--로고·디자인:#ff5a5a;--캐릭터:#f08a24;--제안서·기획:#1aa174;--소설·문학:#d9821a;--영상:#2e7cf6;--영화제:#c2389a}
+--AI:#6b5cff;--로고·디자인:#ff5a5a;--캐릭터:#f08a24;--일러스트·그림:#e0568f;--사진:#0f9fb5;--네이밍·슬로건:#7a8b1f;--제안서·기획:#1aa174;--소설·문학:#d9821a;--영상:#2e7cf6;--영화제:#c2389a}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans KR",-apple-system,system-ui,sans-serif;overflow-x:clip;padding-bottom:72px;-webkit-font-smoothing:antialiased}
@@ -54,6 +54,12 @@ small,.mute{color:var(--g);font-size:13px}
 .sch input{width:100%;border:0;background:var(--sf);border-radius:8px;min-height:44px;padding:0 14px;font-size:16px}
 .tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none;margin:0 -16px;padding:0 8px}
 .tabs::-webkit-scrollbar{display:none}
+.flt{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 0 0;margin:0 -16px;padding-left:16px;padding-right:16px}.flt::-webkit-scrollbar{display:none}
+.flt label{flex:none;position:relative;display:flex;align-items:center}
+.flt select{appearance:none;-webkit-appearance:none;min-height:36px;padding:0 28px 0 12px;border:1px solid var(--line);border-radius:500px;background:#fff;font:inherit;font-size:13px;font-weight:500;color:#4d5159}
+.flt label::after{content:"";position:absolute;right:12px;top:50%;width:6px;height:6px;border-right:1.5px solid #868b94;border-bottom:1.5px solid #868b94;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.flt select.on{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}.flt label:has(select.on)::after{border-color:#fff}
+.flt button{flex:none;min-height:36px;padding:0 12px;border-radius:500px;font-size:13px;color:var(--g);text-decoration:underline}
 .tab{flex:none;display:flex;align-items:center;gap:5px;min-height:46px;padding:0 10px;font-size:15px;font-weight:500;color:var(--g);border-bottom:2px solid transparent;margin-bottom:-1px}
 .tab .ic{width:17px;height:17px}
 .tab small{font-size:12px;color:var(--g2)}
@@ -70,6 +76,7 @@ small,.mute{color:var(--g);font-size:13px}
   </div>
   <div class="sch" id="sch"><input id="q" type="search" placeholder="공모전, 주최사 검색"></div>
   <div class="tabs" id="chips" role="tablist" aria-label="분야"></div>
+  <div class="flt" id="flt"></div>
 </div></header>
 
 <style>
@@ -278,7 +285,7 @@ li.cl .th{filter:grayscale(1);opacity:.55}li.cl h3{color:#868b94}
 const pad=n=>String(n).padStart(2,'0');
 const now=new Date();now.setHours(0,0,0,0);
 const fmt=d=>`${d.getMonth()+1}.${pad(d.getDate())}`;
-const CATS=[['AI','sparkles'],['로고·디자인','pen-tool'],['캐릭터','smile'],['제안서·기획','lightbulb'],['소설·문학','book-open'],['영상','clapperboard'],['영화제','film']];
+const CATS=[['AI','sparkles'],['로고·디자인','pen-tool'],['캐릭터','smile'],['일러스트·그림','palette'],['제안서·기획','lightbulb'],['네이밍·슬로건','quote'],['소설·문학','book-open'],['영상','clapperboard'],['사진','camera'],['영화제','film']];
 const ICON=Object.fromEntries(CATS);const COL=c=>`var(--${c})`;
 const COMP=[['링커리어','대학생·취준생','공모전·인턴·채용 통합, 팀원 모집 채팅, 스크랩 마감 알림','채용 중심이라 창작 공모전이 묻힘'],
 ['위비티','대학생·일반','세부 분야·응시대상·시상규모 필터, 메일링','오래된 웹 UI, 개인 맞춤 알림 약함'],
@@ -293,8 +300,8 @@ document.getElementById('cmp').innerHTML=COMP.map(c=>`<div class="cp"><b>${c[0]}
 let DATA=[],limit=30,DATE='';
 let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('mg_saved2')||'[]'))}catch(e){}
 const store=()=>{try{localStorage.setItem('mg_saved2',JSON.stringify([...saved]))}catch(e){}};
-const S={view:'today',cat:'',q:'',quick:''};
-try{const u=JSON.parse(localStorage.getItem('mg_ui4')||'{}');S.view=u.view==='saved'?'mine':u.view||'today';S.cat=u.cat||''}catch(e){}
+const S={view:'today',cat:'',q:'',quick:'',aud:'',ai:'',pz:'',sort:''};
+try{const u=JSON.parse(localStorage.getItem('mg_ui4')||'{}');S.view=u.view==='saved'?'mine':u.view||'today';S.cat=u.cat||'';S.aud=u.aud||'';S.ai=u.ai||'';S.pz=u.pz||'';S.sort=u.sort||''}catch(e){}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icons=()=>{try{lucide.createIcons()}catch(e){}};
 const listEl=document.getElementById('list'),chipsEl=document.getElementById('chips'),briefEl=document.getElementById('brief');
@@ -324,14 +331,29 @@ const thumb=(c,small)=>`<span class="th" style="background:${COL(c)}"><i data-lu
 const item=d=>{const c=d.cats[0]||'AI';return `<li${d.left<0?' class="cl"':''}><button class="it" data-id="${esc(d.id)}">${thumb(c)}
  <span class="bd"><h3>${esc(d.title)}</h3>
  <span class="m">${esc(d.host||'주최 미상')} · ${esc(d.sources.join('·'))}</span>
- <span class="p"><span class="${d.left<=3&&d.left>=0?'hot':''}">${ddTxt(d)}</span>${d.left<0?`<small>${fmt(d.dl)} 마감</small>`:''}${d.prize?`<span class="pz">${esc(d.prize)}</span>`:`${d.left>=0&&d.left<99?`<small>${fmt(d.dl)} 마감</small>`:''}`}${d.new?'<span class="bdg n">NEW</span>':''}${d.cats.slice(1).map(x=>`<span class="bdg">${esc(x)}</span>`).join('')}</span>
+ <span class="p"><span class="${d.left<=3&&d.left>=0?'hot':''}">${ddTxt(d)}</span>${d.left<0?`<small>${fmt(d.dl)} 마감</small>`:''}${d.prize?`<span class="pz">${esc(d.prize)}</span>`:`${d.left>=0&&d.left<99?`<small>${fmt(d.dl)} 마감</small>`:''}`}${d.new?'<span class="bdg n">NEW</span>':''}${d.ai==='ok'?'<span class="bdg" style="color:#6b5cff">AI 가능</span>':d.ai==='no'?'<span class="bdg" style="color:#e5303f">AI 금지</span>':''}${d.cats.slice(1).map(x=>`<span class="bdg">${esc(x)}</span>`).join('')}</span>
 </span></button><button class="lk" data-id="${esc(d.id)}" aria-label="${saved.has(d.id)?'관심목록에서 빼기':'관심목록에 담기'}" aria-pressed="${saved.has(d.id)}"><i data-lucide="heart" class="ic"></i></button></li>`};
 
+/* 필터: 대상 · AI 활용 · 상금 · 정렬 */
+const audOf=d=>{const t=((d.target||'')+' '+d.title).replace(/\s+/g,'');const a=[];
+ if(/누구나|일반인|일반부|전국민|국민누구나|제한없음|제한없|성인/.test(t))a.push('gen');
+ if(/대학생|대학원생|대학\(원\)|대학부|청년/.test(t))a.push('univ');
+ if(/중학생|고등학생|청소년|중고등|중·고|고교/.test(t))a.push('teen');
+ if(/유치원|초등|어린이|유아|아동/.test(t))a.push('kid');
+ if(!a.length&&!(d.target||'').trim())a.push('gen','unk');return a};
+const FLT=[['aud','대상',[['','대상 전체'],['gen','일반·누구나'],['univ','대학생'],['teen','청소년(중·고)'],['kid','어린이(유·초)']]],
+ ['ai','AI',[['','AI 활용 전체'],['ok','AI 활용 가능'],['no','AI 금지']]],
+ ['pz','상금',[['','상금 전체'],['1000000','100만 원 이상'],['5000000','500만 원 이상'],['10000000','1,000만 원 이상']]],
+ ['sort','정렬',[['','기본 순'],['dl','마감 빠른 순'],['prize','상금 높은 순'],['new','새로 올라온 순']]]];
+const drawFlt=cv=>{const el=document.getElementById('flt');const any=S.aud||S.ai||S.pz||S.sort;
+ el.innerHTML=FLT.map(([k,l,os])=>`<label><select data-f="${k}" aria-label="${l}" class="${S[k]?'on':''}">${os.map(([v,t])=>`<option value="${v}"${S[k]===v?' selected':''}>${t}</option>`).join('')}</select></label>`).join('')+(any?'<button data-f="reset">초기화</button>':'')};
+document.getElementById('flt').addEventListener('change',e=>{const s=e.target.closest('select');if(s){S[s.dataset.f]=s.value;limit=30;draw()}});
+document.getElementById('flt').addEventListener('click',e=>{if(e.target.closest('[data-f="reset"]')){S.aud=S.ai=S.pz=S.sort='';limit=30;draw()}});
 const draw=()=>{
  document.querySelectorAll('.tabbar button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===S.view));
  const res=S.view==='research',mine=S.view==='mine',my=S.view==='my';
  document.getElementById('v-list').hidden=res||mine||my;document.getElementById('v-research').hidden=!res;document.getElementById('v-mine').hidden=!mine;document.getElementById('v-my').hidden=!my;
- chipsEl.hidden=res||mine||my;
+ chipsEl.hidden=res||mine||my;document.getElementById('flt').hidden=res||mine||my;
  document.getElementById('locTxt').textContent=res?'경쟁사 분석':mine?'내 공모':my?'마이페이지':S.view==='closed'?'마감된 공모':'매일공모';
  if(mine)drawMine();if(my)drawMy();
  if(typeof drawBell==='function')drawBell();
@@ -342,14 +364,18 @@ const draw=()=>{
   if(S.view==='today'&&!S.quick)r=r.filter(d=>d.new||d.left<=7);
   if(S.quick==='new')r=r.filter(d=>d.new);if(S.quick==='multi')r=r.filter(d=>d.sources.length>1);if(S.quick==='soon')r=r.filter(d=>d.left<=3);if(S.quick==='week')r=r.filter(d=>d.left<=7);
   if(S.cat)r=r.filter(d=>d.cats.includes(S.cat));
+  if(S.aud)r=r.filter(d=>audOf(d).includes(S.aud));
+  if(S.ai)r=r.filter(d=>S.ai==='ok'?d.ai==='ok'||d.cats.includes('AI')&&d.ai!=='no':d.ai==='no');
+  if(S.pz)r=r.filter(d=>(d.prize_val||0)>=Number(S.pz));
+  drawFlt(cv);
   const q=S.q.trim();if(q)r=r.filter(d=>(d.title+d.host).includes(q));
-  r.sort(cv?(a,b)=>b.left-a.left:S.view==='all'&&!S.quick?(a,b)=>b.new-a.new||a.left-b.left:(a,b)=>(a.left<0)-(b.left<0)||a.left-b.left);
+  r.sort(S.sort==='prize'?(a,b)=>(b.prize_val||0)-(a.prize_val||0)||a.left-b.left:S.sort==='new'?(a,b)=>String(b.first||'').localeCompare(String(a.first||''))||a.left-b.left:S.sort==='dl'&&!cv?(a,b)=>a.left-b.left:cv?(a,b)=>b.left-a.left:S.view==='all'&&!S.quick?(a,b)=>b.new-a.new||a.left-b.left:(a,b)=>(a.left<0)-(b.left<0)||a.left-b.left);
   listEl.innerHTML=r.length?r.slice(0,limit).map(item).join(''):`<li class="empty"><i data-lucide="${S.view==='saved'?'heart':cv?'archive':'inbox'}" class="ic"></i>${S.view==='saved'?'하트를 눌러 관심 공모전을 모아 보세요.':cv?'마감된 공모전이 아직 없어요.':DATA.length?'조건에 맞는 공모전이 없어요.':'아직 수집된 공고가 없어요.'}</li>`;
   if(S.cat==='캐릭터'&&!cv)listEl.insertAdjacentHTML('beforeend',`<li><a class="snap" style="display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit" href="https://www.loud.kr/search?search=%EC%BA%90%EB%A6%AD%ED%84%B0&type=%EC%BD%98%ED%85%8C%EC%8A%A4%ED%8A%B8&page=1&state=%EC%A7%84%ED%96%89%EC%A4%91" target="_blank" rel="noopener"><i data-lucide="external-link" class="ic" style="width:20px;height:20px;flex:none"></i><span><span style="font-weight:700;color:var(--ink)">라우드소싱 캐릭터 콘테스트 더 보기</span><br><small>기업이 의뢰한 캐릭터 디자인 콘테스트 · 라우드소싱에서 열려요</small></span></a></li>`);
   document.getElementById('moreBtn').hidden=r.length<=limit;
  }
  icons();
- try{localStorage.setItem('mg_ui4',JSON.stringify({view:S.view,cat:S.cat}))}catch(e){}
+ try{localStorage.setItem('mg_ui4',JSON.stringify({view:S.view,cat:S.cat,aud:S.aud,ai:S.ai,pz:S.pz,sort:S.sort}))}catch(e){}
 };
 
 const sheet=document.getElementById('sheet'),dim=document.getElementById('dim'),sb=document.getElementById('sheetBody');
@@ -359,7 +385,7 @@ const closeSheet=()=>{sheet.classList.remove('on');dim.classList.remove('on');cu
 const openItem=id=>{const d=DATA.find(x=>x.id===id);if(!d)return;cur=d;const c=d.cats[0]||'AI';
  showSheet(`<div class="hd">${thumb(c,1)}<div><b>${esc(d.host||'주최 미상')}</b><br><small>${esc(d.sources.join(' · '))}에서 수집</small></div></div>
  <h3>${esc(d.title)}</h3><small>${d.cats.map(esc).join(' · ')}</small>
- <dl class="kv"><dt>마감</dt><dd>${ddTxt(d)}${d.left>=0&&d.left<99?` (${fmt(d.dl)})`:''}</dd>${d.ann?`<dt>결과 발표</dt><dd>${annTxt(d.ann)}</dd>`:''}<dt>상금</dt><dd>${d.prize?`<b>${esc(d.prize)}</b>`:'원문에서 확인'}</dd>${d.field?`<dt>분야</dt><dd>${esc(d.field)}</dd>`:''}${d.target?`<dt>참가 대상</dt><dd>${esc(d.target)}</dd>`:''}</dl>
+ <dl class="kv"><dt>마감</dt><dd>${ddTxt(d)}${d.left>=0&&d.left<99?` (${fmt(d.dl)})`:''}</dd>${d.ann?`<dt>결과 발표</dt><dd>${annTxt(d.ann)}</dd>`:''}<dt>상금</dt><dd>${d.prize?`<b>${esc(d.prize)}</b>`:'원문에서 확인'}</dd>${d.field?`<dt>분야</dt><dd>${esc(d.field)}</dd>`:''}${d.target?`<dt>참가 대상</dt><dd>${esc(d.target)}</dd>`:''}${d.ai?`<dt>AI 활용</dt><dd>${d.ai==='ok'?'가능':'금지·제한'} <small>· 공고 글에서 찾은 내용이라 원문을 확인하세요</small></dd>`:''}</dl>
  <p class="note">참가 자격·AI 허용 여부·제출 규격은 원문에서 꼭 확인하세요.</p>
  <div class="act"><button class="hv" id="shv" aria-label="관심목록에 담기" aria-pressed="${saved.has(d.id)}"><i data-lucide="heart" class="ic"></i></button>
  <button class="rec" id="srec">${(x=>x?`<span class="st ${x.status}">${STL[x.status]}</span>`:'<i data-lucide="pencil-line" class="ic" style="width:18px;height:18px"></i>응모 기록')(entries.find(x=>x.contest_id===d.id))}</button><a href="${esc(d.url)}" target="_blank" rel="noopener">원문 보러가기</a></div>`)};

@@ -268,14 +268,34 @@ def find_ann(text):
     return ""
 
 
+AI_OK = re.compile(r"(AI|인공지능|생성형)[^.。\n]{0,40}(활용|사용|제작)[^.。\n]{0,12}(가능|허용|인정|권장|필수|우대)|AI\s*(부문|분야|영상|창작|활용작)")
+AI_NO = re.compile(r"(AI|인공지능|생성형)[^.。\n]{0,40}(활용|사용|제작|생성)[^.。\n]{0,14}(금지|불가|제외|제한|실격|결격|불허|안\s*됨|할 수 없)")
+TG_KEY = re.compile(r"(응모|참가|참여|지원|공모)\s*(대상|자격)\s*[:：]?\s*")
+
+
+def find_ai(text):
+    """공고 글에서 AI 활용 규정을 찾는다. ok=가능, no=금지, ""=언급 없음."""
+    text = re.sub(r"\s+", " ", text or "")
+    if AI_NO.search(text):
+        return "no"
+    return "ok" if AI_OK.search(text) else ""
+
+
+def find_target(text):
+    """공고 글에서 응모 대상 문구를 60자까지 가져온다."""
+    text = re.sub(r"\s+", " ", text or "")
+    m = TG_KEY.search(text)
+    return text[m.end():m.end() + 60].strip() if m else ""
+
+
 def fetch_detail(it):
     iid, url = it["id"], it["url"]
     t = get(url)
     if not t:
         return None
-    ann = find_ann(BeautifulSoup(t, "html.parser").get_text(" ") if not iid.startswith("lk:") else re.sub(r"<[^>]+>|\\n", " ", t))
+    text = BeautifulSoup(t, "html.parser").get_text(" ") if not iid.startswith("lk:") else re.sub(r"<[^>]+>|\\n", " ", t)
     r = _prize(iid, t)
-    return (r[0], r[1], ann)
+    return (r[0], r[1], find_ann(text), find_ai(text), find_target(text))
 
 
 def _prize(iid, t):
@@ -314,9 +334,9 @@ def enrich(items, cfg, limit=450):
         c["on"] = True
     todo = [i for i in items if classify(i, allcfg) and i["id"] not in cache]
     # 발표일을 아직 안 읽은 예전 공고는 한 번에 150건씩 다시 읽는다
-    old = [i for i in items if classify(i, allcfg) and i["id"] in cache and "ann" not in cache[i["id"]]][:150]
+    old = [i for i in items if classify(i, allcfg) and i["id"] in cache and "ai" not in cache[i["id"]]][:150]
     todo += old
-    print(f"[상세] 새로 읽을 페이지 {len(todo)}건 (발표일 보충 {len(old)}건, 한 번에 최대 {limit}건)")
+    print(f"[상세] 새로 읽을 페이지 {len(todo)}건 (AI 규정·대상 보충 {len(old)}건, 한 번에 최대 {limit}건)")
     for it in todo[:limit]:
         try:
             r = fetch_detail(it)
@@ -324,10 +344,12 @@ def enrich(items, cfg, limit=450):
             print(f"[경고] 상세 실패 {it['url']}: {e}")
             r = None
         if r is not None:
-            cache[it["id"]] = {"prize": r[0], "val": r[1], "ann": r[2]}
+            cache[it["id"]] = {"prize": r[0], "val": r[1], "ann": r[2], "ai": r[3], "tg": r[4]}
     for it in items:
         d = cache.get(it["id"], {})
         it["prize"], it["prize_val"], it["ann"] = d.get("prize", ""), d.get("val", 0), d.get("ann", "")
+        it["ai"] = d.get("ai", "")
+        it["target"] = re.sub(r"\s+", " ", it.get("target") or "").strip() or d.get("tg", "")
     DETAILS.parent.mkdir(exist_ok=True)
     DETAILS.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
 
@@ -466,7 +488,7 @@ def split_closed(out, day):
         end = base + timedelta(days=o["dday"]) if o.get("dday") is not None else today - timedelta(days=1)
         if end >= today:  # 마감일 전에 원문 사이트에서 내려간 공고
             end = today - timedelta(days=1)
-        c = {k: o.get(k) for k in ("id", "title", "field", "host", "url", "sources", "target", "cats", "prize", "prize_val", "ann")}
+        c = {k: o.get(k) for k in ("id", "title", "field", "host", "url", "sources", "target", "cats", "prize", "prize_val", "ann", "ai")}
         c["end"] = end.isoformat()
         closed.setdefault(o["id"], c)
     limit = (today - timedelta(days=CLOSED_KEEP_DAYS)).isoformat()
@@ -490,7 +512,7 @@ def write_site(items, cfg, seen, today):
         p["first"] = fs[p["id"]]
     fs_path.parent.mkdir(exist_ok=True)
     fs_path.write_text(json.dumps(fs, ensure_ascii=False, indent=0), encoding="utf-8")
-    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "first", "prize", "prize_val", "ann")} for p in rows]
+    out = [{k: p[k] for k in ("id", "title", "field", "host", "dday", "url", "sources", "target", "cats", "new", "first", "prize", "prize_val", "ann", "ai")} for p in rows]
     out, closed = split_closed(out, day)
     (ROOT / "public").mkdir(exist_ok=True)
     (ROOT / "public" / "contests.json").write_text(
