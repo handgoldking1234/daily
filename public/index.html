@@ -262,6 +262,7 @@ li.cl .th{filter:grayscale(1);opacity:.55}li.cl h3{color:#868b94}
 .sts button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
 .frm .row{display:flex;gap:8px;margin-top:20px}.frm .row .btn{flex:1}
 .lg{display:grid;gap:8px;margin-top:16px}.lg .btn{width:100%;min-height:50px}
+.lg .btn{position:relative}.lg .pm{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;background:rgba(0,0,0,.12);color:inherit;overflow:hidden}.lg .gg .pm{background:var(--sf)}.lg .pm img{width:100%;height:100%;object-fit:contain}
 .lg .kk{background:#fee500;color:#191600}.lg .nv{background:#03c75a}.lg .gg{background:#fff;border:1px solid var(--line);color:var(--ink)}
 .or{display:flex;align-items:center;gap:10px;color:var(--g);font-size:13px;margin:16px 0 4px}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 .msg{font-size:13px;margin:8px 0 0;color:var(--g)}.msg.e{color:#e5303f}
@@ -578,7 +579,7 @@ const openLogin=()=>{
  if(!sbc){showSheet('<h3 style="margin-top:0">로그인을 잠시 쓸 수 없어요</h3><p class="mute">로그인 도구를 불러오지 못했어요. 인터넷 연결을 확인한 뒤 새로고침해 주세요. 찜과 응모 기록은 이 기기에 계속 저장돼요.</p>');return}
  if(user){showSheet(`<h3 style="margin-top:0">내 계정</h3><p style="margin:0">${esc(user.email||user.user_metadata?.name||'로그인됨')}</p><p class="mute">찜 ${saved.size}개 · 응모 기록 ${entries.length}개가 계정에 저장돼 있어요.</p><div class="frm"><div class="row"><button class="btn gh" data-act="logout">로그아웃</button></div></div>`);return}
  showSheet(`<h3 style="margin-top:0">매일공모 로그인</h3><p class="mute" style="margin:0">찜한 공모와 응모 기록을 휴대폰·PC에서 함께 봐요.</p>
- <div class="lg"><button class="btn kk" data-act="oauth" data-pv="kakao">카카오로 시작하기</button><button class="btn nv" data-act="oauth" data-pv="naver">네이버로 시작하기</button><button class="btn gg" data-act="oauth" data-pv="google">구글로 시작하기</button></div>
+ <div class="lg"><button class="btn kk" data-act="oauth" data-pv="kakao"><span class="pm" data-pv="kakao" aria-hidden="true">K</span>카카오로 시작하기</button><button class="btn nv" data-act="oauth" data-pv="naver"><span class="pm" data-pv="naver" aria-hidden="true">N</span>네이버로 시작하기</button><button class="btn gg" data-act="oauth" data-pv="google"><span class="pm" data-pv="google" aria-hidden="true">G</span>구글로 시작하기</button></div>
  <div class="or">또는 이메일</div><div class="frm"><input id="lMail" type="email" autocomplete="email" placeholder="이메일 주소"><div class="row" style="margin-top:8px"><button class="btn ln" data-act="otp">인증번호 받기</button></div>
  <div id="lCodeBox" hidden><input id="lCode" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="인증번호" style="margin-top:12px"><div class="row" style="margin-top:8px"><button class="btn" data-act="verify">확인</button></div></div>
  <p class="msg" id="lMsg"></p></div>`)};
