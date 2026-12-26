@@ -349,7 +349,12 @@ def enrich(items, cfg, limit=450):
         d = cache.get(it["id"], {})
         it["prize"], it["prize_val"], it["ann"] = d.get("prize", ""), d.get("val", 0), d.get("ann", "")
         it["ai"] = d.get("ai", "")
-        it["target"] = re.sub(r"\s+", " ", it.get("target") or "").strip() or d.get("tg", "")
+        if it["ai"] == "no" and re.search(r"AI|인공지능", it.get("title", "")):
+            it["ai"] = "ok"  # AI 공모전의 '일부 제한' 문구를 금지로 잘못 읽지 않게
+        tg = d.get("tg", "")
+        if re.search(r"로그인|회원|참여 신규|HOT", tg):
+            tg = ""  # 사이트 메뉴 글자가 섞인 경우는 버린다
+        it["target"] = re.sub(r"\s+", " ", it.get("target") or "").strip() or tg
     DETAILS.parent.mkdir(exist_ok=True)
     DETAILS.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
 
