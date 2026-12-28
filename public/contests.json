@@ -1,30 +1,8 @@
 {
 "date": "2026-12-28",
-"updated": "2026-12-28 00:31",
+"updated": "2026-12-28 09:02",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
-{
-"id": "wevity:113051",
-"title": "제 1회 AI 숏폼 페스타",
-"field": "영상/UCC/사진 전남광주통합특별시",
-"host": "전남광주통합특별시",
-"dday": 3,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113051",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"영상"
-],
-"new": true,
-"first": "2026-12-28",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
-"ai": ""
-},
 {
 "id": "ck:202612170004",
 "title": "곤충요리 숏폼 공모전",
@@ -398,6 +376,28 @@
 "prize_val": 0,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:113051",
+"title": "제 1회 AI 숏폼 페스타",
+"field": "영상/UCC/사진 전남광주통합특별시",
+"host": "전남광주통합특별시",
+"dday": 3,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113051",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": true,
+"first": "2026-12-28",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": ""
 },
 {
 "id": "wevity:112990",
@@ -2119,8 +2119,7 @@
 "sources": [
 "위비티",
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "대학생 , 대학원생",
 "cats": [
@@ -2929,7 +2928,8 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160035",
 "sources": [
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -3703,9 +3703,10 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113091",
 "sources": [
 "위비티",
+"콘테스트코리아",
 "씽유"
 ],
-"target": "",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
 "AI"
 ],
@@ -4056,9 +4057,10 @@
 "sources": [
 "위비티",
 "위비티",
+"콘테스트코리아",
 "씽유"
 ],
-"target": "",
+"target": "대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
 "cats": [
 "AI"
 ],
@@ -4975,9 +4977,10 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113085",
 "sources": [
 "위비티",
-"위비티"
+"위비티",
+"콘테스트코리아"
 ],
-"target": "",
+"target": "대학생 , 대학원생 , 일반인",
 "cats": [
 "AI",
 "영상"
@@ -9751,112 +9754,6 @@
 "ai": "ok"
 },
 {
-"id": "ck:202611050026",
-"title": "(재)양산문화재단 CI 재공모",
-"field": "미술•디자인•웹툰",
-"host": "(재)양산문화재단",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611050026",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 400만원",
-"prize_val": 400,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611050024",
-"title": "2026 제17회 국제 청소년 평화 휴머니즘 영상 공모제",
-"field": "사진•영상•영화제",
-"host": "사단법인 미래사회와종교성연구원",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611050024",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "",
-"prize_val": 0,
-"ann": "2026-12-19",
-"ai": "ok"
-},
-{
-"id": "ck:202611050027",
-"title": "2027 KUSF U-리그 / KUSF 클럽챔피언십 슬로건 공모전",
-"field": "네이밍•슬로건",
-"host": "한국대학스포츠협의회",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611050027",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"네이밍·슬로건"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "최고 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611050005",
-"title": "Tree Eco 파충류 캐릭터 디자인 공모전",
-"field": "미술•디자인•웹툰",
-"host": "트리에코",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611050005",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": "no"
-},
-{
-"id": "ck:202611040030",
-"title": "15만원 앰플 공짜로 써보는 '케이스키니' 사용챌린지 영상 공모전",
-"field": "사진•영상•영화제",
-"host": "KSKINNY",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611040030",
-"sources": [
-"콘테스트코리아"
-],
-"target": "대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 70만원",
-"prize_val": 70,
-"ann": "2026-12-14",
-"ai": "ok"
-},
-{
 "id": "ty:68725",
 "title": "또봉이통닭 AI 굿즈 인스타그램 공모전",
 "field": "",
@@ -10846,6 +10743,102 @@
 "prize_val": 100,
 "ann": "2026-12-04",
 "ai": "",
+"end": "2026-12-27"
+},
+{
+"id": "ck:202611050026",
+"title": "(재)양산문화재단 CI 재공모",
+"field": "미술•디자인•웹툰",
+"host": "(재)양산문화재단",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611050026",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"로고·디자인"
+],
+"prize": "총상금 400만원",
+"prize_val": 400,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-27"
+},
+{
+"id": "ck:202611050024",
+"title": "2026 제17회 국제 청소년 평화 휴머니즘 영상 공모제",
+"field": "사진•영상•영화제",
+"host": "사단법인 미래사회와종교성연구원",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611050024",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상"
+],
+"prize": "",
+"prize_val": 0,
+"ann": "2026-12-19",
+"ai": "ok",
+"end": "2026-12-27"
+},
+{
+"id": "ck:202611050027",
+"title": "2027 KUSF U-리그 / KUSF 클럽챔피언십 슬로건 공모전",
+"field": "네이밍•슬로건",
+"host": "한국대학스포츠협의회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611050027",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"네이밍·슬로건"
+],
+"prize": "최고 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-27"
+},
+{
+"id": "ck:202611050005",
+"title": "Tree Eco 파충류 캐릭터 디자인 공모전",
+"field": "미술•디자인•웹툰",
+"host": "트리에코",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611050005",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"로고·디자인",
+"캐릭터"
+],
+"prize": "총상금 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": "no",
+"end": "2026-12-27"
+},
+{
+"id": "ck:202611040030",
+"title": "15만원 앰플 공짜로 써보는 '케이스키니' 사용챌린지 영상 공모전",
+"field": "사진•영상•영화제",
+"host": "KSKINNY",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611040030",
+"sources": [
+"콘테스트코리아"
+],
+"target": "대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상"
+],
+"prize": "총상금 70만원",
+"prize_val": 70,
+"ann": "2026-12-14",
+"ai": "ok",
 "end": "2026-12-27"
 },
 {
