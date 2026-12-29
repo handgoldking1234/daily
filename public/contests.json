@@ -1,28 +1,114 @@
 {
 "date": "2026-12-29",
-"updated": "2026-12-29 13:24",
+"updated": "2026-12-29 19:07",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "wevity:113134",
-"title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전 신규",
-"field": "예체능/미술/음악 세계책나라축제위원회(남이섬)",
-"host": "세계책나라축제위원회(남이섬)",
-"dday": 45,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113134",
+"id": "ty:68756",
+"title": "2027 상상인 신춘문예 공모",
+"field": "",
+"host": "상상인 신춘문예 운영위원회",
+"dday": 7,
+"url": "https://thinkyou.co.kr/contest/68756/",
 "sources": [
-"위비티"
+"씽유"
+],
+"target": "미등단자 & 신인 (연령제한 없음) 응모마감 2027년 1월 5일 (오후 6시) 시상내역 각 부문 200만원",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-29",
+"prize": "최고 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": ""
+},
+{
+"id": "ty:68760",
+"title": "[CCF 7th 창의융합포럼] What Remains — AI 시대, 삶의 본질을 디자인하다 참가자 모집",
+"field": "",
+"host": "경남정보대학교 산학협력단",
+"dday": 18,
+"url": "https://thinkyou.co.kr/contest/68760/",
+"sources": [
+"씽유"
 ],
 "target": "",
 "cats": [
-"일러스트·그림"
+"AI",
+"로고·디자인"
 ],
 "new": true,
 "first": "2026-12-29",
 "prize": "",
 "prize_val": 0,
-"ann": "2027-03-19",
+"ann": "",
 "ai": ""
+},
+{
+"id": "lk:374257",
+"title": "제 1회 송송책방 페이지 만화 공모전",
+"field": "",
+"host": "송송책방",
+"dday": 47,
+"url": "https://linkareer.com/activity/374257",
+"sources": [
+"링커리어"
+],
+"target": "대상 제한 없음 시상규모 900만 원 접수기간 2027.01.01 ~ 2027.02.14 홈페이지 https",
+"cats": [
+"캐릭터"
+],
+"new": true,
+"first": "2026-12-29",
+"prize": "총상금 900만원",
+"prize_val": 900,
+"ann": "2027-03-31",
+"ai": ""
+},
+{
+"id": "wevity:113138",
+"title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전 신규",
+"field": "영상/UCC/사진 주식회사 맛쎈푸드",
+"host": "주식회사 맛쎈푸드",
+"dday": 61,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113138",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-29",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "ck:202612290033",
+"title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+"field": "사진•영상•영화제",
+"host": "주식회사 맛쏀푸드",
+"dday": 61,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612290033",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-29",
+"prize": "총상금 490만원",
+"prize_val": 490,
+"ann": "2027-03-31",
+"ai": "ok"
 },
 {
 "id": "wevity:112682",
@@ -1822,7 +1908,8 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612280032",
 "sources": [
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "해당자",
 "cats": [
@@ -2553,23 +2640,24 @@
 "ai": "ok"
 },
 {
-"id": "lk:374090",
+"id": "ty:68759",
 "title": "제7회 한국수어의 날 디자인 공모전",
 "field": "",
 "host": "한국농아인협회",
 "dday": 12,
-"url": "https://linkareer.com/activity/374090",
+"url": "https://thinkyou.co.kr/contest/68759/",
 "sources": [
+"씽유",
 "링커리어"
 ],
-"target": "대상 제한 없음 시상규모 780만 원 접수기간 2026.12.29 ~ 2027.01.10 활동혜택 상장 수여",
+"target": "누구나 참여 가능 기간 및 일정 - 제출 기간: 2026. 12. 24.(목) ~ 2027. 1. 10.(일",
 "cats": [
 "로고·디자인"
 ],
 "new": true,
 "first": "2026-12-29",
-"prize": "총상금 780만원",
-"prize_val": 780,
+"prize": "최고 100만원",
+"prize_val": 100,
 "ann": "",
 "ai": "ok"
 },
@@ -2753,28 +2841,6 @@
 "prize": "총상금 800만원",
 "prize_val": 800,
 "ann": "2027-01-21",
-"ai": "ok"
-},
-{
-"id": "lk:371109",
-"title": "[왕건카레] 전국 AI 숏폼 공모전",
-"field": "",
-"host": "수라메이커즈",
-"dday": 13,
-"url": "https://linkareer.com/activity/371109",
-"sources": [
-"링커리어"
-],
-"target": "대상 제한 없음 시상규모 200만 원 접수기간 2026.12.15 ~ 2027.01.11 홈페이지 https",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-15",
-"prize": "총상금 200만원",
-"prize_val": 200,
-"ann": "2027-01-22",
 "ai": "ok"
 },
 {
@@ -4278,8 +4344,7 @@
 "dday": 33,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "대학생 , 일반인",
 "cats": [
@@ -4595,6 +4660,27 @@
 "prize_val": 0,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:113134",
+"title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전 신규",
+"field": "예체능/미술/음악 세계책나라축제위원회(남이섬)",
+"host": "세계책나라축제위원회(남이섬)",
+"dday": 45,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113134",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-29",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-03-19",
+"ai": ""
 },
 {
 "id": "wevity:113127",
@@ -9570,48 +9656,6 @@
 "ai": "ok"
 },
 {
-"id": "ck:202611090008",
-"title": "2026년 제6회 진료정보교류 사업 우수사례 공모전",
-"field": "문학•문예",
-"host": "한국보건의료정보원",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611090008",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 450만원",
-"prize_val": 450,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611090006",
-"title": "2027년 도서관의 날 및 도서관주간 전국민 대상 공식주제 공모",
-"field": "네이밍•슬로건",
-"host": "한국도서관협회",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611090006",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"네이밍·슬로건"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 100만원",
-"prize_val": 100,
-"ann": "2026-12-03",
-"ai": "ok"
-},
-{
 "id": "ty:68566",
 "title": "문학고을 계간지 하반기 등단 신인 문학상 공모 (제 92회 1차 공모)",
 "field": "",
@@ -10858,6 +10902,64 @@
 "prize": "총상금 1,800만원",
 "prize_val": 1800,
 "ann": "2026-12-11",
+"ai": "ok",
+"end": "2026-12-28"
+},
+{
+"id": "lk:371109",
+"title": "[왕건카레] 전국 AI 숏폼 공모전",
+"field": "",
+"host": "수라메이커즈",
+"url": "https://linkareer.com/activity/371109",
+"sources": [
+"링커리어"
+],
+"target": "대상 제한 없음 시상규모 200만 원 접수기간 2026.12.15 ~ 2027.01.11 홈페이지 https",
+"cats": [
+"AI",
+"영상"
+],
+"prize": "총상금 200만원",
+"prize_val": 200,
+"ann": "2027-01-22",
+"ai": "ok",
+"end": "2026-12-28"
+},
+{
+"id": "ck:202611090008",
+"title": "2026년 제6회 진료정보교류 사업 우수사례 공모전",
+"field": "문학•문예",
+"host": "한국보건의료정보원",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611090008",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"소설·문학"
+],
+"prize": "총상금 450만원",
+"prize_val": 450,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-28"
+},
+{
+"id": "ck:202611090006",
+"title": "2027년 도서관의 날 및 도서관주간 전국민 대상 공식주제 공모",
+"field": "네이밍•슬로건",
+"host": "한국도서관협회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611090006",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"네이밍·슬로건"
+],
+"prize": "총상금 100만원",
+"prize_val": 100,
+"ann": "2026-12-03",
 "ai": "ok",
 "end": "2026-12-28"
 },
