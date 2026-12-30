@@ -1,220 +1,8 @@
 {
 "date": "2026-12-30",
-"updated": "2026-12-30 01:42",
+"updated": "2026-12-30 10:24",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
-{
-"id": "wevity:113144",
-"title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집 신규",
-"field": "기타 누코드(Nucode)",
-"host": "누코드(Nucode)",
-"dday": 5,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113144",
-"sources": [
-"위비티",
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113103",
-"title": "2026 AI X Solution 로컬창업 IR경진대회",
-"field": "취업/창업 국립공주대학교 앵커사업단",
-"host": "국립공주대학교 앵커사업단",
-"dday": 6,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113103",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113097",
-"title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
-"field": "예체능/미술/음악 한국화랑협회",
-"host": "한국화랑협회",
-"dday": 10,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113097",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"일러스트·그림"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113146",
-"title": "누수몬스터 누수 이야기 공모전 신규",
-"field": "영상/UCC/사진 누수몬스터",
-"host": "누수몬스터",
-"dday": 14,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113146",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113102",
-"title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
-"field": "영상/UCC/사진 대구국제개발협력센터",
-"host": "대구국제개발협력센터",
-"dday": 19,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113102",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 60만원",
-"prize_val": 60,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113093",
-"title": "2027년 그리고 그림책 4기 작가 공모",
-"field": "예체능/미술/음악 국립어린이청소년도서관",
-"host": "국립어린이청소년도서관",
-"dday": 24,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113093",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"일러스트·그림"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113143",
-"title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027) 신규",
-"field": "예체능/미술/음악 아이테르 (AITHER)",
-"host": "아이테르 (AITHER)",
-"dday": 30,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113143",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"일러스트·그림"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113145",
-"title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감) 신규",
-"field": "디자인/캐릭터/웹툰 키위웹툰 (키위툴즈)",
-"host": "키위웹툰 (키위툴즈)",
-"dday": 34,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113145",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-02-10",
-"ai": "no"
-},
-{
-"id": "wevity:113128",
-"title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전 신규",
-"field": "영상/UCC/사진 (주)SBS A&T TEAM SeeU",
-"host": "(주)SBS A&T TEAM SeeU",
-"dday": 47,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113128",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "2027-03-09",
-"ai": ""
-},
-{
-"id": "wevity:113094",
-"title": "제5회 나를 닮은 책 속의 얼굴 그림 공모전",
-"field": "예체능/미술/음악 국립어린이청소년도서관",
-"host": "국립어린이청소년도서관",
-"dday": 80,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113094",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"일러스트·그림"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": ""
-},
 {
 "id": "ck:202612210038",
 "title": "2027년 하반기 개관 예정 소사도서관 명칭 공모",
@@ -1837,8 +1625,7 @@
 "dday": 4,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612220042",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생",
 "cats": [
@@ -1874,6 +1661,28 @@
 "prize_val": 0,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:113144",
+"title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집 신규",
+"field": "기타 누코드(Nucode)",
+"host": "누코드(Nucode)",
+"dday": 5,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113144",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
 },
 {
 "id": "wevity:113032",
@@ -2004,6 +1813,27 @@
 "ai": ""
 },
 {
+"id": "wevity:113103",
+"title": "2026 AI X Solution 로컬창업 IR경진대회",
+"field": "취업/창업 국립공주대학교 앵커사업단",
+"host": "국립공주대학교 앵커사업단",
+"dday": 6,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113103",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": ""
+},
+{
 "id": "wevity:112702",
 "title": "한중일 사진 공모전",
 "field": "영상/UCC/사진 한중일3국협력사무국",
@@ -2126,8 +1956,7 @@
 "sources": [
 "위비티",
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "대학생 , 대학원생",
 "cats": [
@@ -2314,6 +2143,27 @@
 "prize": "최고 30만원",
 "prize_val": 30,
 "ann": "2027-02-13",
+"ai": ""
+},
+{
+"id": "wevity:113097",
+"title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
+"field": "예체능/미술/음악 한국화랑협회",
+"host": "한국화랑협회",
+"dday": 10,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113097",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
 "ai": ""
 },
 {
@@ -2859,6 +2709,27 @@
 "ai": ""
 },
 {
+"id": "wevity:113146",
+"title": "누수몬스터 누수 이야기 공모전 신규",
+"field": "영상/UCC/사진 누수몬스터",
+"host": "누수몬스터",
+"dday": 14,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113146",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 30만원",
+"prize_val": 30,
+"ann": "",
+"ai": ""
+},
+{
 "id": "ck:202612160027",
 "title": "'학교야, 반가워!' 우리 아이 초등학교 첫걸음 수기 공모전",
 "field": "문학•문예",
@@ -3002,7 +2873,8 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160035",
 "sources": [
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -3091,9 +2963,10 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113098",
 "sources": [
 "위비티",
+"콘테스트코리아",
 "씽유"
 ],
-"target": "",
+"target": "중학생 , 고등학생 , 대학생 , 일반인",
 "cats": [
 "로고·디자인",
 "캐릭터"
@@ -3447,6 +3320,27 @@
 "ai": "ok"
 },
 {
+"id": "wevity:113102",
+"title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
+"field": "영상/UCC/사진 대구국제개발협력센터",
+"host": "대구국제개발협력센터",
+"dday": 19,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113102",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 60만원",
+"prize_val": 60,
+"ann": "",
+"ai": ""
+},
+{
 "id": "wevity:113061",
 "title": "[강원국제개발협력센터] 2026-2027년 SDGs 사진 공모전 (물의 증언)",
 "field": "영상/UCC/사진 강원국제개발협력센터",
@@ -3541,9 +3435,10 @@
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112998",
 "sources": [
 "위비티",
+"콘테스트코리아",
 "링커리어"
 ],
-"target": "",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
 "cats": [
 "제안서·기획"
 ],
@@ -3813,6 +3708,27 @@
 "ai": ""
 },
 {
+"id": "wevity:113093",
+"title": "2027년 그리고 그림책 4기 작가 공모",
+"field": "예체능/미술/음악 국립어린이청소년도서관",
+"host": "국립어린이청소년도서관",
+"dday": 24,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113093",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
 "id": "wevity:112819",
 "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
 "field": "건축/건설/인테리어 한국토지주택공사(LH)",
@@ -4033,6 +3949,27 @@
 "ai": "ok"
 },
 {
+"id": "wevity:113143",
+"title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027) 신규",
+"field": "예체능/미술/음악 아이테르 (AITHER)",
+"host": "아이테르 (AITHER)",
+"dday": 30,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113143",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
 "id": "ck:202612160003",
 "title": "2027 DOAM OPEN CALL: 도암갤러리 기획 공모",
 "field": "미술•디자인•웹툰",
@@ -4176,7 +4113,8 @@
 "dday": 32,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001",
 "sources": [
-"콘테스트코리아"
+"콘테스트코리아",
+"링커리어"
 ],
 "target": "대학생 , 일반인",
 "cats": [
@@ -4504,6 +4442,28 @@
 "ai": "ok"
 },
 {
+"id": "wevity:113145",
+"title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감) 신규",
+"field": "디자인/캐릭터/웹툰 키위웹툰 (키위툴즈)",
+"host": "키위웹툰 (키위툴즈)",
+"dday": 34,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113145",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인",
+"캐릭터"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-02-10",
+"ai": "no"
+},
+{
 "id": "wevity:113019",
 "title": "제24회 서울국제환경영화제 출품 공모",
 "field": "영상/UCC/사진 환경재단",
@@ -4769,7 +4729,7 @@
 },
 {
 "id": "wevity:113127",
-"title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈 신규",
+"title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈",
 "field": "디자인/캐릭터/웹툰 세계책나라축제위원회",
 "host": "세계책나라축제위원회",
 "dday": 45,
@@ -4791,28 +4751,6 @@
 "ai": ""
 },
 {
-"id": "ck:202612210023",
-"title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
-"field": "사진•영상•영화제",
-"host": "(주)SBS A&T TEAM SeeU",
-"dday": 46,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612210023",
-"sources": [
-"콘테스트코리아",
-"링커리어"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-29",
-"prize": "총상금 2,200만원",
-"prize_val": 2200,
-"ann": "2027-03-09",
-"ai": "no"
-},
-{
 "id": "lk:374257",
 "title": "제 1회 송송책방 페이지 만화 공모전",
 "field": "",
@@ -4831,6 +4769,29 @@
 "prize": "총상금 900만원",
 "prize_val": 900,
 "ann": "2027-03-31",
+"ai": ""
+},
+{
+"id": "wevity:113128",
+"title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
+"field": "영상/UCC/사진 (주)SBS A&T TEAM SeeU",
+"host": "(주)SBS A&T TEAM SeeU",
+"dday": 47,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113128",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"링커리어"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "2027-03-09",
 "ai": ""
 },
 {
@@ -5500,6 +5461,27 @@
 "first": "2026-12-04",
 "prize": "1등 500만원",
 "prize_val": 500,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113094",
+"title": "제5회 나를 닮은 책 속의 얼굴 그림 공모전",
+"field": "예체능/미술/음악 국립어린이청소년도서관",
+"host": "국립어린이청소년도서관",
+"dday": 80,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113094",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 30만원",
+"prize_val": 30,
 "ann": "",
 "ai": ""
 },
@@ -9656,71 +9638,6 @@
 "ai": "ok"
 },
 {
-"id": "ck:202611090007",
-"title": "2026 (사)한국화훼자조금협의회 30초 AI 영상 광고제",
-"field": "사진•영상•영화제",
-"host": "(사)한국화훼자조금협의회",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611090007",
-"sources": [
-"콘테스트코리아"
-],
-"target": "대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 250만원",
-"prize_val": 250,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611090017",
-"title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
-"field": "음악•콩쿠르•댄스",
-"host": "주식회사 프롬프트뱅크",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202611090017",
-"sources": [
-"콘테스트코리아",
-"씽유"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "상품·상장",
-"prize_val": 0,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611090010",
-"title": "제12회 수원시 건강한 내-일, 행복한 내일 동영상 공모전",
-"field": "사진•영상•영화제",
-"host": "수원시비정규직노동자복지센터",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611090010",
-"sources": [
-"콘테스트코리아"
-],
-"target": "해당자",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "최고 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": "ok"
-},
-{
 "id": "ty:68415",
 "title": "[한국벤처투자] '스타트업에 날개를!' 대국민 AI 영상 공모전",
 "field": "",
@@ -10337,6 +10254,27 @@
 "ai": "ok"
 },
 {
+"id": "ty:68014",
+"title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
+"field": "",
+"host": "프롬프트뱅크",
+"dday": null,
+"url": "https://thinkyou.co.kr/contest/68014/",
+"sources": [
+"씽유"
+],
+"target": "AI뮤직타운(AMT)에서 활동하는 모든 AI 음악 크리에이터 AI를 활용해 자신만의 댄스 음악을 만들 수 있",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "최고 59만원",
+"prize_val": 59,
+"ann": "",
+"ai": ""
+},
+{
 "id": "ty:67763",
 "title": "﻿VIVID RE: PLAY AI 영상 창작 공모전",
 "field": "",
@@ -10859,6 +10797,45 @@
 "prize_val": 100,
 "ann": "",
 "ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611090007",
+"title": "2026 (사)한국화훼자조금협의회 30초 AI 영상 광고제",
+"field": "사진•영상•영화제",
+"host": "(사)한국화훼자조금협의회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611090007",
+"sources": [
+"콘테스트코리아"
+],
+"target": "대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
+"cats": [
+"AI",
+"영상"
+],
+"prize": "총상금 250만원",
+"prize_val": 250,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611090010",
+"title": "제12회 수원시 건강한 내-일, 행복한 내일 동영상 공모전",
+"field": "사진•영상•영화제",
+"host": "수원시비정규직노동자복지센터",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611090010",
+"sources": [
+"콘테스트코리아"
+],
+"target": "해당자",
+"cats": [
+"영상"
+],
+"prize": "최고 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": "ok",
 "end": "2026-12-29"
 },
 {
