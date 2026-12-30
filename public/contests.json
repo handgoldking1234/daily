@@ -1,42 +1,21 @@
 {
 "date": "2026-12-30",
-"updated": "2026-12-30 11:58",
+"updated": "2026-12-30 18:58",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "lk:374501",
-"title": "『문재인의 필사노트』 손글씨 공모전",
+"id": "ty:68782",
+"title": "2027 건설 아이디어 공모전",
 "field": "",
-"host": "평산책방",
-"dday": 18,
-"url": "https://linkareer.com/activity/374501",
+"host": "대한건설단체총연합회",
+"dday": 2,
+"url": "https://thinkyou.co.kr/contest/68782/",
 "sources": [
-"링커리어"
+"씽유"
 ],
-"target": "대상 제한 없음 접수기간 2026.12.12 ~ 2027.01.17 홈페이지 https://www.psboo",
+"target": "(대학부) - 대학별 5인 내외의 학생과 지도교수 1인으로 팀을 구성하여 참가 ※ 지도교수 중복 금지 - 접",
 "cats": [
-"일러스트·그림"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-01-22",
-"ai": ""
-},
-{
-"id": "lk:374506",
-"title": "[아이테르] 2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
-"field": "",
-"host": "아이테르",
-"dday": 29,
-"url": "https://linkareer.com/activity/374506",
-"sources": [
-"링커리어"
-],
-"target": "직장인/일반인 접수기간 2026.12.28 ~ 2027.01.28 홈페이지 https://aither.kr",
-"cats": [
-"일러스트·그림"
+"제안서·기획"
 ],
 "new": true,
 "first": "2026-12-30",
@@ -46,23 +25,379 @@
 "ai": ""
 },
 {
-"id": "lk:374498",
-"title": "2027 삼각산금암미술관 은평 공예 공모전",
+"id": "wevity:113157",
+"title": "2027년 인문사회·예체능 AI 아이디어 경진대회 신규",
+"field": "기획/아이디어 국립창원대학교 DRIVE 부트캠프사업단",
+"host": "국립창원대학교 DRIVE 부트캠프사업단",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113157",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "lk:374514",
+"title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
 "field": "",
-"host": "은평역사한옥박물관",
-"dday": 48,
-"url": "https://linkareer.com/activity/374498",
+"host": "주식회사 휘테커",
+"dday": 4,
+"url": "https://linkareer.com/activity/374514",
 "sources": [
 "링커리어"
 ],
-"target": "직장인/일반인 시상규모 400만 원 접수기간 2027.02.10 ~ 2027.02.16 홈페이지 https:",
+"target": "대학생 접수기간 2026.12.28 ~ 2027.01.03 홈페이지 https://forms.gle/1egR",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "lk:374534",
+"title": "[보껨뉴스] 제3회 보드게임 사진공모전",
+"field": "",
+"host": "보껨뉴스",
+"dday": 8,
+"url": "https://linkareer.com/activity/374534",
+"sources": [
+"링커리어"
+],
+"target": "대상 제한 없음 접수기간 2026.12.28 ~ 2027.01.07 홈페이지 https://docs.goog",
+"cats": [
+"사진"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "ty:68776",
+"title": "27년 문학고을 계간지 상반기 등단 신인 문학상 공모 <제 92회 2차 공모> (엘리트 문학의 산실 / 등단의 길잡이)",
+"field": "",
+"host": "문학고을/문학고을출판사",
+"dday": 12,
+"url": "https://thinkyou.co.kr/contest/68776/",
+"sources": [
+"씽유"
+],
+"target": "1) 대상 - 대학생, 일반인 2) 심사 및 규정 ​가) 심사위원은 장르별 대학교수, 문학박사, 시인,수필가",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "최고 70만원",
+"prize_val": 70,
+"ann": "2027-01-12",
+"ai": ""
+},
+{
+"id": "ck:202612230041",
+"title": "2026 교육박물관 특별기획전 연계 공모전",
+"field": "문학•문예",
+"host": "교육박물관",
+"dday": 18,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612230041",
+"sources": [
+"콘테스트코리아"
+],
+"target": "일반인",
+"cats": [
+"제안서·기획",
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-01-23",
+"ai": "ok"
+},
+{
+"id": "wevity:113166",
+"title": "2027 서울드럼페스티벌 시민기획단 모집 신규",
+"field": "대외활동/서포터즈 서울특별시",
+"host": "서울특별시",
+"dday": 25,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113166",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "ck:202612300004",
+"title": "문학광장 제123기 신인문학상 공모",
+"field": "문학•문예",
+"host": "문학광장",
+"dday": 26,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612300004",
+"sources": [
+"콘테스트코리아"
+],
+"target": "대학생 , 대학원생 , 일반인 , 해당자",
+"cats": [
+"소설·문학"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "상품·상장",
+"prize_val": 0,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "ck:202612290023",
+"title": "[KR갤러리] 2027년 전시 대관 작가 2차 모집",
+"field": "미술•디자인•웹툰",
+"host": "KR갤러리",
+"dday": 30,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290023",
+"sources": [
+"콘테스트코리아"
+],
+"target": "대학생 , 일반인",
+"cats": [
+"로고·디자인"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-02-02",
+"ai": "ok"
+},
+{
+"id": "wevity:113165",
+"title": "2027 삼각산금암미술관 은평 공예 공모전 신규",
+"field": "예체능/미술/음악 은평역사한옥박물관",
+"host": "은평역사한옥박물관",
+"dday": 48,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113165",
+"sources": [
+"위비티"
+],
+"target": "",
 "cats": [
 "일러스트·그림"
 ],
 "new": true,
 "first": "2026-12-30",
-"prize": "총상금 400만원",
-"prize_val": 400,
+"prize": "",
+"prize_val": 0,
+"ann": "2027-03-02",
+"ai": ""
+},
+{
+"id": "wevity:113173",
+"title": "2027 건설 아이디어 공모전 신규",
+"field": "건축/건설/인테리어 대한건설단체총연합회",
+"host": "대한건설단체총연합회",
+"dday": 60,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113173",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113051",
+"title": "제 1회 AI 숏폼 페스타",
+"field": "영상/UCC/사진 전남광주통합특별시",
+"host": "전남광주통합특별시",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113051",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-28",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112990",
+"title": "(가칭)소사도서관 명칭 공모",
+"field": "네이밍/슬로건 부천시",
+"host": "부천시",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112990",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"네이밍·슬로건"
+],
+"new": false,
+"first": "2026-12-22",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112945",
+"title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
+"field": "영상/UCC/사진 Dobogo (Fana AI)",
+"host": "Dobogo (Fana AI)",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112945",
+"sources": [
+"위비티",
+"위비티",
+"링커리어",
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-16",
+"prize": "총상금 5천만원~3천만원",
+"prize_val": 5000,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "wevity:112912",
+"title": "파워그래핀동전패치 단상자 디자인 공모전",
+"field": "디자인/캐릭터/웹툰 금산패드",
+"host": "금산패드",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112912",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"링커리어"
+],
+"target": "대학생",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-16",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "2027-01-15",
+"ai": ""
+},
+{
+"id": "wevity:112550",
+"title": "2027 K-디카시저널 디카시 신춘문예",
+"field": "문학/글/시나리오 K-디카시저널",
+"host": "K-디카시저널",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112550",
+"sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "일반인",
+"cats": [
+"소설·문학",
+"사진"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112488",
+"title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
+"field": "기획/아이디어 주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
+"host": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112488",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "대학생 , 대학원생",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111880",
+"title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
+"field": "디자인/캐릭터/웹툰, 예체능/미술/음악, 기타 여성신문 / (사)여성문화네트워크",
+"host": "여성신문 / (사)여성문화네트워크",
+"dday": 0,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111880",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인",
+"일러스트·그림"
+],
+"new": false,
+"first": "2026-12-20",
+"prize": "1등 500만원",
+"prize_val": 500,
 "ann": "",
 "ai": ""
 },
@@ -153,113 +488,265 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113051",
-"title": "제 1회 AI 숏폼 페스타",
-"field": "영상/UCC/사진 전남광주통합특별시",
-"host": "전남광주통합특별시",
+"id": "wevity:113125",
+"title": "[국립경국대학교 글로컬대학추진단] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+"field": "기타 국립경국대학교",
+"host": "국립경국대학교",
 "dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113051",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113125",
 "sources": [
 "위비티",
-"씽유"
+"콘테스트코리아",
+"씽유",
+"링커리어"
 ],
-"target": "",
+"target": "대학생",
 "cats": [
-"AI",
-"영상"
+"AI"
 ],
-"new": false,
-"first": "2026-12-28",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112990",
-"title": "(가칭)소사도서관 명칭 공모",
-"field": "네이밍/슬로건 부천시",
-"host": "부천시",
-"dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112990",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"네이밍·슬로건"
-],
-"new": false,
-"first": "2026-12-22",
+"new": true,
+"first": "2026-12-30",
 "prize": "",
 "prize_val": 0,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:112945",
-"title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
-"field": "영상/UCC/사진 Dobogo (Fana AI)",
-"host": "Dobogo (Fana AI)",
+"id": "wevity:113042",
+"title": "2026 한국여성건축가협회 학생공모전 (IMAGINING NEW ARCHITECTURE + AI)",
+"field": "건축/건설/인테리어 (사)한국여성건축가협회 (KIFA)",
+"host": "(사)한국여성건축가협회 (KIFA)",
 "dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112945",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113042",
 "sources": [
 "위비티",
-"위비티",
-"링커리어",
-"링커리어"
+"위비티"
 ],
 "target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-24",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113030",
+"title": "Kstory.ai AI 동화책 만들기 공모전",
+"field": "문학/글/시나리오 틸론소프트",
+"host": "틸론소프트",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113030",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-24",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112988",
+"title": "한전KPS Interesting KPS - 윤리·인권 아이디어 공모전",
+"field": "기획/아이디어 한전KPS",
+"host": "한전KPS",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112988",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-21",
+"prize": "1등 30만원",
+"prize_val": 30,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112959",
+"title": "제2회 화이트샌즈 우양산 패턴 디자인 공모전",
+"field": "디자인/캐릭터/웹툰 화이트샌즈",
+"host": "화이트샌즈",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112959",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-19",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112867",
+"title": "워홀메이트 홍보영상 공모전 (총상금 50만 원)",
+"field": "광고/마케팅 워홀메이트",
+"host": "워홀메이트",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112867",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유",
+"링커리어"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"제안서·기획",
+"영상"
+],
+"new": false,
+"first": "2026-12-14",
+"prize": "1등 30만원",
+"prize_val": 30,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "wevity:112818",
+"title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+"field": "게임/소프트웨어 교육부, 한국장학재단",
+"host": "교육부, 한국장학재단",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112818",
+"sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "고등학생",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-13",
+"prize": "1등 500만원",
+"prize_val": 500,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112817",
+"title": "아르콘의 AI디어 어워즈",
+"field": "영상/UCC/사진 컴투스 <제우스: 오만의 신>",
+"host": "컴투스 <제우스: 오만의 신>",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112817",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "대학생 , 대학원생 , 일반인 , 해당자",
 "cats": [
 "AI",
 "영상"
 ],
 "new": false,
-"first": "2026-12-16",
-"prize": "총상금 5천만원~3천만원",
-"prize_val": 5000,
+"first": "2026-12-10",
+"prize": "1등 300만원",
+"prize_val": 300,
 "ann": "",
-"ai": "ok"
-},
-{
-"id": "wevity:112912",
-"title": "파워그래핀동전패치 단상자 디자인 공모전",
-"field": "디자인/캐릭터/웹툰 금산패드",
-"host": "금산패드",
-"dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112912",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"링커리어"
-],
-"target": "대학생",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-16",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "2027-01-15",
 "ai": ""
 },
 {
-"id": "wevity:112550",
-"title": "2027 K-디카시저널 디카시 신춘문예",
-"field": "문학/글/시나리오 K-디카시저널",
-"host": "K-디카시저널",
+"id": "wevity:112785",
+"title": "봄날엔 Ai런 맛 어때 공모전",
+"field": "영상/UCC/사진 봄날엔",
+"host": "봄날엔",
 "dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112550",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112785",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": false,
+"first": "2026-12-09",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112724",
+"title": "제2회 달리 그림책&동화책 공모전",
+"field": "문학/글/시나리오 달리출판사",
+"host": "달리출판사",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112724",
 "sources": [
 "위비티",
 "콘테스트코리아"
 ],
-"target": "일반인",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
-"소설·문학",
+"일러스트·그림",
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 500만원",
+"prize_val": 500,
+"ann": "2027-02-05",
+"ai": ""
+},
+{
+"id": "wevity:112717",
+"title": "닭도리탕은 도리당 연말 사진리뷰 공모전",
+"field": "영상/UCC/사진 주식회사 도리당",
+"host": "주식회사 도리당",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112717",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
 "사진"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "2027-01-31",
+"ai": ""
+},
+{
+"id": "wevity:112696",
+"title": "CUBE 2027(CUrieus Biosimulation Exercise) AI 신약 설계 공모전",
+"field": "기타 커넥츠",
+"host": "커넥츠",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112696",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
 ],
 "new": false,
 "first": "2026-12-04",
@@ -269,20 +756,42 @@
 "ai": ""
 },
 {
-"id": "wevity:112488",
-"title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
-"field": "기획/아이디어 주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
-"host": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
+"id": "wevity:112692",
+"title": "통합 진에어 항공기 디자인 & 음원 공모전",
+"field": "예체능/미술/음악 진에어",
+"host": "진에어",
 "dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112488",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112692",
 "sources": [
 "위비티",
 "콘테스트코리아",
 "씽유"
 ],
-"target": "대학생 , 대학원생",
+"target": "대학생 , 일반인 , 해당자",
 "cats": [
-"제안서·기획"
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": "no"
+},
+{
+"id": "wevity:112658",
+"title": "내가 다녀온 핫플 영상 공모전 (2차)",
+"field": "영상/UCC/사진 주식회사 엠코스",
+"host": "주식회사 엠코스",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112658",
+"sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "대학생 , 대학원생 , 일반인",
+"cats": [
+"영상"
 ],
 "new": false,
 "first": "2026-12-04",
@@ -292,25 +801,422 @@
 "ai": ""
 },
 {
-"id": "wevity:111880",
-"title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
-"field": "디자인/캐릭터/웹툰, 예체능/미술/음악, 기타 여성신문 / (사)여성문화네트워크",
-"host": "여성신문 / (사)여성문화네트워크",
+"id": "wevity:112642",
+"title": "제2회 어린이 킥보드&자전거 안전 그림그리기 대회",
+"field": "예체능/미술/음악 주식회사 아른",
+"host": "주식회사 아른",
 "dday": 1,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111880",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112642",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "유치원 , 초등학생",
+"cats": [
+"일러스트·그림"
+],
+"new": false,
+"first": "2026-12-25",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
+"ann": "2027-03-13",
+"ai": ""
+},
+{
+"id": "wevity:112615",
+"title": "2026 여성정책 숏폼 공모전",
+"field": "영상/UCC/사진 국민의힘",
+"host": "국민의힘",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112615",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"제안서·기획",
+"영상"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112613",
+"title": "제1회 푸슐랭 짧은 글 공모전",
+"field": "문학/글/시나리오 푸슐랭",
+"host": "푸슐랭",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112613",
+"sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 30만원",
+"prize_val": 30,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112585",
+"title": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
+"field": "네이밍/슬로건 인사혁신처",
+"host": "인사혁신처",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112585",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"로고·디자인",
-"일러스트·그림"
+"네이밍·슬로건"
 ],
 "new": false,
-"first": "2026-12-20",
-"prize": "1등 500만원",
-"prize_val": 500,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
 "ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112563",
+"title": "HJC 헬멧 그래픽 디자인 공모전 2026",
+"field": "디자인/캐릭터/웹툰 (주) 에이치제이씨 (HJC Corporation)",
+"host": "(주) 에이치제이씨 (HJC Corporation)",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112563",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "대학생",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112552",
+"title": "나만의 순간, 나만의 시선 사진 공모전",
+"field": "영상/UCC/사진 샤오미코리아",
+"host": "샤오미코리아",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112552",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상",
+"사진"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112542",
+"title": "2027년도 제8회 미니픽션 신인상 공모",
+"field": "문학/글/시나리오 한국미니픽션작가회",
+"host": "한국미니픽션작가회",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112542",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112487",
+"title": "제3.5회 올해의 미술 수업 공모전",
+"field": "기획/아이디어 (주)해냄에듀",
+"host": "(주)해냄에듀",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112487",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"일러스트·그림",
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112330",
+"title": "대만의 동쪽 23.5°N 국제 관광 시간제한 영상 창작 공모전 East of Taiwan 23.5°N: International Tourism Film limited-time Challenge",
+"field": "영상/UCC/사진, 해외 교통부 관광서 화둥종곡 국가풍경구 관리처",
+"host": "교통부 관광서 화둥종곡 국가풍경구 관리처",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112330",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
+"영화제"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112319",
+"title": "2026 SCENE AI·실사 숏드라마 공모전 (내용 수정)",
+"field": "영상/UCC/사진 씬(SCENE)",
+"host": "씬(SCENE)",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112319",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "2027-01-15",
+"ai": "ok"
+},
+{
+"id": "wevity:111812",
+"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+"field": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타 교정의 신",
+"host": "교정의 신",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획",
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111800",
+"title": "2026 AI 플레이 콘텐츠 제작 공모전",
+"field": "웹/모바일/IT 중앙대학교",
+"host": "중앙대학교",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111800",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 30만원",
+"prize_val": 30,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111655",
+"title": "실상문학 신인문학상 작품 모집",
+"field": "문학/글/시나리오 (사)부산불교문인협회",
+"host": "(사)부산불교문인협회",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111655",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111065",
+"title": "[CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전",
+"field": "논문/리포트 CPU AI 설교연구소 x 미주복음방송(KGBC)",
+"host": "CPU AI 설교연구소 x 미주복음방송(KGBC)",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111065",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111023",
+"title": "제25회 사계절문학상 공모",
+"field": "문학/글/시나리오 사계절출판사",
+"host": "사계절출판사",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111023",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 2,000만원",
+"prize_val": 2000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:110926",
+"title": "2026년 제2회 김포시 반려동물 사진·영상 콘테스트",
+"field": "영상/UCC/사진 김포시",
+"host": "김포시",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110926",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
+"사진"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 250만원",
+"prize_val": 250,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:110884",
+"title": "제5회 책읽는곰 어린이책 공모전",
+"field": "문학/글/시나리오 책읽는곰",
+"host": "책읽는곰",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110884",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:110826",
+"title": "2026 제1회 KIBE 융합디자인 공모전",
+"field": "건축/건설/인테리어, 예체능/미술/음악, 기타 (사)한국녹색플랜연구원",
+"host": "(사)한국녹색플랜연구원",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110826",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:109368",
+"title": "세종사이버대학교 정보보호학과 나를 지키는 1분 디지털 호신술 챌린지 공모전",
+"field": "영상/UCC/사진 세종사이버대학교 정보보호학과",
+"host": "세종사이버대학교 정보보호학과",
+"dday": 1,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=109368",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "2027-01-20",
 "ai": ""
 },
 {
@@ -789,783 +1695,6 @@
 "ai": ""
 },
 {
-"id": "wevity:113125",
-"title": "[국립경국대학교 글로컬대학추진단] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
-"field": "기타 국립경국대학교",
-"host": "국립경국대학교",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113125",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어"
-],
-"target": "대학생",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113042",
-"title": "2026 한국여성건축가협회 학생공모전 (IMAGINING NEW ARCHITECTURE + AI)",
-"field": "건축/건설/인테리어 (사)한국여성건축가협회 (KIFA)",
-"host": "(사)한국여성건축가협회 (KIFA)",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113042",
-"sources": [
-"위비티",
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-24",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113030",
-"title": "Kstory.ai AI 동화책 만들기 공모전",
-"field": "문학/글/시나리오 틸론소프트",
-"host": "틸론소프트",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113030",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-24",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112988",
-"title": "한전KPS Interesting KPS - 윤리·인권 아이디어 공모전",
-"field": "기획/아이디어 한전KPS",
-"host": "한전KPS",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112988",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-21",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112959",
-"title": "제2회 화이트샌즈 우양산 패턴 디자인 공모전",
-"field": "디자인/캐릭터/웹툰 화이트샌즈",
-"host": "화이트샌즈",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112959",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-19",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112867",
-"title": "워홀메이트 홍보영상 공모전 (총상금 50만 원)",
-"field": "광고/마케팅 워홀메이트",
-"host": "워홀메이트",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112867",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"제안서·기획",
-"영상"
-],
-"new": false,
-"first": "2026-12-14",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "wevity:112818",
-"title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
-"field": "게임/소프트웨어 교육부, 한국장학재단",
-"host": "교육부, 한국장학재단",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112818",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "고등학생",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-13",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112817",
-"title": "아르콘의 AI디어 어워즈",
-"field": "영상/UCC/사진 컴투스 <제우스: 오만의 신>",
-"host": "컴투스 <제우스: 오만의 신>",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112817",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "대학생 , 대학원생 , 일반인 , 해당자",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-10",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112785",
-"title": "봄날엔 Ai런 맛 어때 공모전",
-"field": "영상/UCC/사진 봄날엔",
-"host": "봄날엔",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112785",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-09",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112724",
-"title": "제2회 달리 그림책&동화책 공모전",
-"field": "문학/글/시나리오 달리출판사",
-"host": "달리출판사",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112724",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"일러스트·그림",
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "2027-02-05",
-"ai": ""
-},
-{
-"id": "wevity:112717",
-"title": "닭도리탕은 도리당 연말 사진리뷰 공모전",
-"field": "영상/UCC/사진 주식회사 도리당",
-"host": "주식회사 도리당",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112717",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상",
-"사진"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "2027-01-31",
-"ai": ""
-},
-{
-"id": "wevity:112696",
-"title": "CUBE 2027(CUrieus Biosimulation Exercise) AI 신약 설계 공모전",
-"field": "기타 커넥츠",
-"host": "커넥츠",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112696",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112692",
-"title": "통합 진에어 항공기 디자인 & 음원 공모전",
-"field": "예체능/미술/음악 진에어",
-"host": "진에어",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112692",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "대학생 , 일반인 , 해당자",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
-"ai": "no"
-},
-{
-"id": "wevity:112658",
-"title": "내가 다녀온 핫플 영상 공모전 (2차)",
-"field": "영상/UCC/사진 주식회사 엠코스",
-"host": "주식회사 엠코스",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112658",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "대학생 , 대학원생 , 일반인",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112642",
-"title": "제2회 어린이 킥보드&자전거 안전 그림그리기 대회",
-"field": "예체능/미술/음악 주식회사 아른",
-"host": "주식회사 아른",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112642",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "유치원 , 초등학생",
-"cats": [
-"일러스트·그림"
-],
-"new": false,
-"first": "2026-12-25",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "2027-03-13",
-"ai": ""
-},
-{
-"id": "wevity:112615",
-"title": "2026 여성정책 숏폼 공모전",
-"field": "영상/UCC/사진 국민의힘",
-"host": "국민의힘",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112615",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"제안서·기획",
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112613",
-"title": "제1회 푸슐랭 짧은 글 공모전",
-"field": "문학/글/시나리오 푸슐랭",
-"host": "푸슐랭",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112613",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112585",
-"title": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
-"field": "네이밍/슬로건 인사혁신처",
-"host": "인사혁신처",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112585",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"네이밍·슬로건"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112563",
-"title": "HJC 헬멧 그래픽 디자인 공모전 2026",
-"field": "디자인/캐릭터/웹툰 (주) 에이치제이씨 (HJC Corporation)",
-"host": "(주) 에이치제이씨 (HJC Corporation)",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112563",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "대학생",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112552",
-"title": "나만의 순간, 나만의 시선 사진 공모전",
-"field": "영상/UCC/사진 샤오미코리아",
-"host": "샤오미코리아",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112552",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상",
-"사진"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112542",
-"title": "2027년도 제8회 미니픽션 신인상 공모",
-"field": "문학/글/시나리오 한국미니픽션작가회",
-"host": "한국미니픽션작가회",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112542",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112487",
-"title": "제3.5회 올해의 미술 수업 공모전",
-"field": "기획/아이디어 (주)해냄에듀",
-"host": "(주)해냄에듀",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112487",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"일러스트·그림",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112330",
-"title": "대만의 동쪽 23.5°N 국제 관광 시간제한 영상 창작 공모전 East of Taiwan 23.5°N: International Tourism Film limited-time Challenge",
-"field": "영상/UCC/사진, 해외 교통부 관광서 화둥종곡 국가풍경구 관리처",
-"host": "교통부 관광서 화둥종곡 국가풍경구 관리처",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112330",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상",
-"영화제"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112319",
-"title": "2026 SCENE AI·실사 숏드라마 공모전 (내용 수정)",
-"field": "영상/UCC/사진 씬(SCENE)",
-"host": "씬(SCENE)",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112319",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "2027-01-15",
-"ai": "ok"
-},
-{
-"id": "wevity:111812",
-"title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-"field": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타 교정의 신",
-"host": "교정의 신",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111812",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"제안서·기획",
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:111800",
-"title": "2026 AI 플레이 콘텐츠 제작 공모전",
-"field": "웹/모바일/IT 중앙대학교",
-"host": "중앙대학교",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111800",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:111655",
-"title": "실상문학 신인문학상 작품 모집",
-"field": "문학/글/시나리오 (사)부산불교문인협회",
-"host": "(사)부산불교문인협회",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111655",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:111065",
-"title": "[CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전",
-"field": "논문/리포트 CPU AI 설교연구소 x 미주복음방송(KGBC)",
-"host": "CPU AI 설교연구소 x 미주복음방송(KGBC)",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111065",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:111023",
-"title": "제25회 사계절문학상 공모",
-"field": "문학/글/시나리오 사계절출판사",
-"host": "사계절출판사",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111023",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 2,000만원",
-"prize_val": 2000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:110926",
-"title": "2026년 제2회 김포시 반려동물 사진·영상 콘테스트",
-"field": "영상/UCC/사진 김포시",
-"host": "김포시",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110926",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상",
-"사진"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 250만원",
-"prize_val": 250,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:110884",
-"title": "제5회 책읽는곰 어린이책 공모전",
-"field": "문학/글/시나리오 책읽는곰",
-"host": "책읽는곰",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110884",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:110826",
-"title": "2026 제1회 KIBE 융합디자인 공모전",
-"field": "건축/건설/인테리어, 예체능/미술/음악, 기타 (사)한국녹색플랜연구원",
-"host": "(사)한국녹색플랜연구원",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110826",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:109368",
-"title": "세종사이버대학교 정보보호학과 나를 지키는 1분 디지털 호신술 챌린지 공모전",
-"field": "영상/UCC/사진 세종사이버대학교 정보보호학과",
-"host": "세종사이버대학교 정보보호학과",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=109368",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "2027-01-20",
-"ai": ""
-},
-{
-"id": "wevity:107059",
-"title": "소소한설 공모전",
-"field": "문학/글/시나리오 도서출판 득수",
-"host": "도서출판 득수",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=107059",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:105316",
-"title": "제2회 생활 속 숨어있는 수학 사진 공모전",
-"field": "영상/UCC/사진 노원수학문화관",
-"host": "노원수학문화관",
-"dday": 2,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=105316",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상",
-"사진"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
 "id": "ty:68752",
 "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모",
 "field": "",
@@ -1612,10 +1741,9 @@
 "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
 "field": "기획/아이디어 한국기술교육대학교 앵커사업단",
 "host": "한국기술교육대학교 앵커사업단",
-"dday": 4,
+"dday": 3,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112805",
 "sources": [
-"위비티",
 "위비티",
 "콘테스트코리아",
 "씽유",
@@ -1638,7 +1766,7 @@
 "title": "ZENprep Global AI Marketing Challenge",
 "field": "광고/마케팅 Zentryx",
 "host": "Zentryx",
-"dday": 4,
+"dday": 3,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112736",
 "sources": [
 "위비티",
@@ -1655,6 +1783,114 @@
 "prize_val": 100,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:113144",
+"title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집 신규",
+"field": "기타 누코드(Nucode)",
+"host": "누코드(Nucode)",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113144",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113032",
+"title": "제6기 충청남도 청년정책조정위원회 위원 모집",
+"field": "대외활동/서포터즈 충청남도",
+"host": "충청남도",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113032",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-24",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113031",
+"title": "국가교육위원회 교육정책 학생·청소년 참여패널 모집",
+"field": "대외활동/서포터즈 국가교육위원회",
+"host": "국가교육위원회",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113031",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-24",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112904",
+"title": "프뢰벨 가족사랑 공모전",
+"field": "영상/UCC/사진 프뢰벨",
+"host": "프뢰벨",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112904",
+"sources": [
+"위비티",
+"링커리어"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": false,
+"first": "2026-12-16",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112851",
+"title": "2027 청소년 활동 기획단 유닛(YOUNIT) 1기 모집",
+"field": "대외활동/서포터즈 시립보라매청소년센터",
+"host": "시립보라매청소년센터",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112851",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-12",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
 },
 {
 "id": "ck:202612280032",
@@ -1725,110 +1961,47 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113144",
-"title": "[누코드] 제품 마케팅부터 행사 운영까지, 누코더스 3기 앰버서더 모집 신규",
-"field": "기타 누코드(Nucode)",
-"host": "누코드(Nucode)",
+"id": "wevity:113103",
+"title": "2026 AI X Solution 로컬창업 IR경진대회",
+"field": "취업/창업 국립공주대학교 앵커사업단",
+"host": "국립공주대학교 앵커사업단",
 "dday": 5,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113144",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113103",
 "sources": [
-"위비티",
 "위비티"
 ],
 "target": "",
 "cats": [
-"제안서·기획"
+"AI"
 ],
 "new": true,
 "first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
+"prize": "1등 50만원",
+"prize_val": 50,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:113032",
-"title": "제6기 충청남도 청년정책조정위원회 위원 모집",
-"field": "대외활동/서포터즈 충청남도",
-"host": "충청남도",
+"id": "wevity:112702",
+"title": "한중일 사진 공모전",
+"field": "영상/UCC/사진 한중일3국협력사무국",
+"host": "한중일3국협력사무국",
 "dday": 5,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113032",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-24",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113031",
-"title": "국가교육위원회 교육정책 학생·청소년 참여패널 모집",
-"field": "대외활동/서포터즈 국가교육위원회",
-"host": "국가교육위원회",
-"dday": 5,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113031",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-24",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112904",
-"title": "프뢰벨 가족사랑 공모전",
-"field": "영상/UCC/사진 프뢰벨",
-"host": "프뢰벨",
-"dday": 5,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112904",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112702",
 "sources": [
 "위비티",
-"링커리어"
+"콘테스트코리아",
+"씽유"
 ],
-"target": "",
+"target": "고등학생 , 대학생 , 일반인 , 외국인 , 해당자",
 "cats": [
-"영상"
+"영상",
+"사진"
 ],
 "new": false,
-"first": "2026-12-16",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112851",
-"title": "2027 청소년 활동 기획단 유닛(YOUNIT) 1기 모집",
-"field": "대외활동/서포터즈 시립보라매청소년센터",
-"host": "시립보라매청소년센터",
-"dday": 5,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112851",
-"sources": [
-"위비티",
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-12",
-"prize": "",
-"prize_val": 0,
+"first": "2026-12-04",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
 "ann": "",
 "ai": ""
 },
@@ -1854,68 +2027,72 @@
 "ai": ""
 },
 {
-"id": "lk:373954",
-"title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
-"field": "",
-"host": "국립공주대학교 앵커사업단",
-"dday": 5,
-"url": "https://linkareer.com/activity/373954",
-"sources": [
-"링커리어"
-],
-"target": "대상 제한 없음 시상규모 150만 원 접수기간 2026.12.28 ~ 2027.01.04 홈페이지 https",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-28",
-"prize": "총상금 150만원",
-"prize_val": 150,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113103",
-"title": "2026 AI X Solution 로컬창업 IR경진대회",
-"field": "취업/창업 국립공주대학교 앵커사업단",
-"host": "국립공주대학교 앵커사업단",
+"id": "wevity:112589",
+"title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+"field": "사진•영상•영화제",
+"host": "뉴테이크",
 "dday": 6,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113103",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112702",
-"title": "한중일 사진 공모전",
-"field": "영상/UCC/사진 한중일3국협력사무국",
-"host": "한중일3국협력사무국",
-"dday": 6,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112702",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112589",
 "sources": [
 "위비티",
-"콘테스트코리아",
-"씽유"
+"위비티",
+"콘테스트코리아"
 ],
-"target": "고등학생 , 대학생 , 일반인 , 외국인 , 해당자",
+"target": "고등학생 , 대학생 , 대학원생 , 일반인",
 "cats": [
-"영상",
-"사진"
+"AI",
+"영상"
 ],
 "new": false,
 "first": "2026-12-04",
-"prize": "총상금 1천만원 이하",
+"prize": "1등 1,000만원",
 "prize_val": 1000,
+"ann": "2027-01-22",
+"ai": "ok"
+},
+{
+"id": "wevity:112871",
+"title": "제21회 쿨투라 신인상 모집",
+"field": "문학/글/시나리오 쿨투라",
+"host": "쿨투라",
+"dday": 6,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112871",
+"sources": [
+"위비티",
+"링커리어"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-16",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112293",
+"title": "제24회 KPR 대학생 PR 아이디어 공모전",
+"field": "광고/마케팅 케이피알앤드어소시에이츠",
+"host": "케이피알앤드어소시에이츠",
+"dday": 6,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112293",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유",
+"링커리어"
+],
+"target": "대학생 , 대학원생",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 500만원",
+"prize_val": 500,
 "ann": "",
 "ai": ""
 },
@@ -1963,80 +2140,11 @@
 "ai": "ok"
 },
 {
-"id": "wevity:112589",
-"title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
-"field": "사진•영상•영화제",
-"host": "뉴테이크",
-"dday": 7,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112589",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아"
-],
-"target": "고등학생 , 대학생 , 대학원생 , 일반인",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "2027-01-22",
-"ai": "ok"
-},
-{
-"id": "wevity:112871",
-"title": "제21회 쿨투라 신인상 모집",
-"field": "문학/글/시나리오 쿨투라",
-"host": "쿨투라",
-"dday": 7,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112871",
-"sources": [
-"위비티",
-"링커리어"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-16",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112293",
-"title": "제24회 KPR 대학생 PR 아이디어 공모전",
-"field": "광고/마케팅 케이피알앤드어소시에이츠",
-"host": "케이피알앤드어소시에이츠",
-"dday": 7,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112293",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "대학생 , 대학원생",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "",
-"ai": ""
-},
-{
 "id": "wevity:111713",
 "title": "[방송미디어통신위원회] 제12회 한국문화AI영상대전",
 "field": "영상/UCC/사진 방송미디어통신위원회",
 "host": "방송미디어통신위원회",
-"dday": 8,
+"dday": 7,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111713",
 "sources": [
 "위비티"
@@ -2051,6 +2159,29 @@
 "prize": "",
 "prize_val": 0,
 "ann": "",
+"ai": "ok"
+},
+{
+"id": "wevity:112508",
+"title": "제1회 서울국제AI광고영상제 (SIADAFF)",
+"field": "광고/마케팅 (주)케이미디어진흥원",
+"host": "(주)케이미디어진흥원",
+"dday": 8,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112508",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"제안서·기획",
+"영상"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "2027-01-08",
 "ai": "ok"
 },
 {
@@ -2121,27 +2252,93 @@
 "ai": "ok"
 },
 {
-"id": "wevity:112508",
-"title": "제1회 서울국제AI광고영상제 (SIADAFF)",
-"field": "광고/마케팅 (주)케이미디어진흥원",
-"host": "(주)케이미디어진흥원",
+"id": "wevity:113097",
+"title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
+"field": "예체능/미술/음악 한국화랑협회",
+"host": "한국화랑협회",
 "dday": 9,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112508",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113097",
+"sources": [
+"위비티",
+"링커리어"
+],
+"target": "",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112984",
+"title": "[시흥시] 2027년 봄편 쓰담글판 문안 공모전",
+"field": "문학/글/시나리오 시흥시",
+"host": "시흥시",
+"dday": 9,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112984",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"AI",
-"제안서·기획",
-"영상"
+"소설·문학"
 ],
 "new": false,
-"first": "2026-12-04",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "2027-01-08",
+"first": "2026-12-21",
+"prize": "1등 40만원",
+"prize_val": 40,
+"ann": "2027-01-29",
+"ai": ""
+},
+{
+"id": "wevity:112961",
+"title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+"field": "웹/모바일/IT (주)딥엑스",
+"host": "(주)딥엑스",
+"dday": 9,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112961",
+"sources": [
+"위비티",
+"위비티",
+"링커리어",
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-17",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "2027-03-18",
 "ai": "ok"
+},
+{
+"id": "wevity:112937",
+"title": "2027 대구핫페스티벌 시민기획단 핫메이커스 모집",
+"field": "대외활동/서포터즈 대구광역시",
+"host": "대구광역시",
+"dday": 9,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112937",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-16",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
 },
 {
 "id": "ck:202612190008",
@@ -2207,33 +2404,129 @@
 "ai": ""
 },
 {
-"id": "wevity:113097",
-"title": "2027 화랑미술제 신진작가 특별전 ZOOM-IN Edition 8 작가 공모",
-"field": "예체능/미술/음악 한국화랑협회",
-"host": "한국화랑협회",
-"dday": 10,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113097",
+"id": "wevity:112240",
+"title": "제1회 ALONA 웹소설 공모전",
+"field": "",
+"host": "",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112240",
 "sources": [
+"위비티",
 "위비티"
 ],
 "target": "",
 "cats": [
-"일러스트·그림"
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113104",
+"title": "제 7회 한국수어의 날 디자인 공모전",
+"field": "영상/UCC/사진 한국농아인협회",
+"host": "한국농아인협회",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113104",
+"sources": [
+"위비티",
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"로고·디자인",
+"영상"
 ],
 "new": true,
 "first": "2026-12-30",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113052",
+"title": "2026 괴산축제 상징물 디자인 공모전​",
+"field": "디자인/캐릭터/웹툰 중원대학교 지역발전연구소",
+"host": "중원대학교 지역발전연구소",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113052",
+"sources": [
+"위비티",
+"링커리어"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-28",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112972",
+"title": "제25회 시작신인상 공모전",
+"field": "문학/글/시나리오 (주)천년의시작",
+"host": "(주)천년의시작",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112972",
+"sources": [
+"위비티",
+"위비티",
+"링커리어"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-18",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112881",
+"title": "제 1회 에임무비 AI 영화 공모전",
+"field": "영상/UCC/사진 에임무비",
+"host": "에임무비",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112881",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"링커리어"
+],
+"target": "대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"AI",
+"영상",
+"영화제"
+],
+"new": false,
+"first": "2026-12-16",
 "prize": "1등 300만원",
 "prize_val": 300,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:112984",
-"title": "[시흥시] 2027년 봄편 쓰담글판 문안 공모전",
-"field": "문학/글/시나리오 시흥시",
-"host": "시흥시",
-"dday": 10,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112984",
+"id": "wevity:112811",
+"title": "제7회 계간 파란 신인상 공모",
+"field": "문학/글/시나리오 계간 파란",
+"host": "계간 파란",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112811",
 "sources": [
 "위비티"
 ],
@@ -2242,55 +2535,77 @@
 "소설·문학"
 ],
 "new": false,
-"first": "2026-12-21",
-"prize": "1등 40만원",
-"prize_val": 40,
-"ann": "2027-01-29",
+"first": "2026-12-12",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
 "ai": ""
 },
 {
-"id": "wevity:112961",
-"title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
-"field": "웹/모바일/IT (주)딥엑스",
-"host": "(주)딥엑스",
-"dday": 10,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112961",
+"id": "wevity:112755",
+"title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+"field": "광고/마케팅 착한전국꽃배달",
+"host": "착한전국꽃배달",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112755",
 "sources": [
 "위비티",
-"위비티",
-"링커리어",
-"링커리어"
+"콘테스트코리아"
 ],
-"target": "",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
-"AI"
+"AI",
+"제안서·기획"
 ],
 "new": false,
-"first": "2026-12-17",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "2027-03-18",
+"first": "2026-12-08",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "2027-01-20",
 "ai": "ok"
 },
 {
-"id": "wevity:112937",
-"title": "2027 대구핫페스티벌 시민기획단 핫메이커스 모집",
-"field": "대외활동/서포터즈 대구광역시",
-"host": "대구광역시",
-"dday": 10,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112937",
+"id": "wevity:112723",
+"title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+"field": "영상/UCC/사진 아도바",
+"host": "아도바",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112723",
 "sources": [
 "위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "대학생 , 대학원생 , 일반인",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-09",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "wevity:111608",
+"title": "포스텍 2027 SF 어워드",
+"field": "문학/글/시나리오 소통과공론연구소",
+"host": "소통과공론연구소",
+"dday": 11,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111608",
+"sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"제안서·기획"
+"소설·문학"
 ],
 "new": false,
-"first": "2026-12-16",
-"prize": "",
-"prize_val": 0,
+"first": "2026-12-04",
+"prize": "1등 500만원",
+"prize_val": 500,
 "ann": "",
 "ai": ""
 },
@@ -2360,6 +2675,27 @@
 "ai": "ok"
 },
 {
+"id": "lk:373954",
+"title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+"field": "",
+"host": "국립공주대학교 앵커사업단",
+"dday": 11,
+"url": "https://linkareer.com/activity/373954",
+"sources": [
+"링커리어"
+],
+"target": "대상 제한 없음 시상규모 150만 원 접수기간 2026.12.28 ~ 2027.01.04 홈페이지 https",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-28",
+"prize": "총상금 150만원",
+"prize_val": 150,
+"ann": "",
+"ai": ""
+},
+{
 "id": "lk:373390",
 "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
 "field": "",
@@ -2381,208 +2717,75 @@
 "ai": "ok"
 },
 {
-"id": "wevity:112240",
-"title": "제1회 ALONA 웹소설 공모전",
-"field": "",
-"host": "",
+"id": "wevity:113058",
+"title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+"field": "영상/UCC/사진 (주)아캐인",
+"host": "(주)아캐인",
 "dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112240",
-"sources": [
-"위비티",
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113104",
-"title": "제 7회 한국수어의 날 디자인 공모전",
-"field": "영상/UCC/사진 한국농아인협회",
-"host": "한국농아인협회",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113104",
-"sources": [
-"위비티",
-"씽유",
-"링커리어"
-],
-"target": "",
-"cats": [
-"로고·디자인",
-"영상"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113052",
-"title": "2026 괴산축제 상징물 디자인 공모전​",
-"field": "디자인/캐릭터/웹툰 중원대학교 지역발전연구소",
-"host": "중원대학교 지역발전연구소",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113052",
-"sources": [
-"위비티",
-"링커리어"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-28",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112972",
-"title": "제25회 시작신인상 공모전",
-"field": "문학/글/시나리오 (주)천년의시작",
-"host": "(주)천년의시작",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112972",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113058",
 "sources": [
 "위비티",
 "위비티",
-"링커리어"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-18",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112881",
-"title": "제 1회 에임무비 AI 영화 공모전",
-"field": "영상/UCC/사진 에임무비",
-"host": "에임무비",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112881",
-"sources": [
 "위비티",
-"위비티",
-"콘테스트코리아",
-"링커리어"
-],
-"target": "대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"AI",
-"영상",
-"영화제"
-],
-"new": false,
-"first": "2026-12-16",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112811",
-"title": "제7회 계간 파란 신인상 공모",
-"field": "문학/글/시나리오 계간 파란",
-"host": "계간 파란",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112811",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-12",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112755",
-"title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
-"field": "광고/마케팅 착한전국꽃배달",
-"host": "착한전국꽃배달",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112755",
-"sources": [
 "위비티",
 "콘테스트코리아"
 ],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"AI",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-08",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "2027-01-20",
-"ai": "ok"
-},
-{
-"id": "wevity:112723",
-"title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
-"field": "영상/UCC/사진 아도바",
-"host": "아도바",
-"dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112723",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "대학생 , 대학원생 , 일반인",
+"target": "고등학생 , 대학생 , 해당자",
 "cats": [
 "AI",
 "영상"
 ],
 "new": false,
-"first": "2026-12-09",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
+"first": "2026-12-23",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "2027-01-21",
 "ai": "ok"
 },
 {
-"id": "wevity:111608",
-"title": "포스텍 2027 SF 어워드",
-"field": "문학/글/시나리오 소통과공론연구소",
-"host": "소통과공론연구소",
+"id": "wevity:112974",
+"title": "GenRank.com 개발·영상 공모전 2027",
+"field": "게임/소프트웨어 주식회사 어크로스",
+"host": "주식회사 어크로스",
 "dday": 12,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111608",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112974",
 "sources": [
-"위비티"
+"위비티",
+"위비티",
+"링커리어",
+"링커리어"
 ],
 "target": "",
 "cats": [
-"소설·문학"
+"영상"
 ],
 "new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500,
+"first": "2026-12-18",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "2027-01-19",
+"ai": ""
+},
+{
+"id": "wevity:112965",
+"title": "왕건카레 AI 숏폼 공모전",
+"field": "영상/UCC/사진 왕건카레",
+"host": "왕건카레",
+"dday": 12,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112965",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-19",
+"prize": "1등 100만원",
+"prize_val": 100,
 "ann": "",
 "ai": ""
 },
@@ -2675,75 +2878,23 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113058",
-"title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
-"field": "영상/UCC/사진 (주)아캐인",
-"host": "(주)아캐인",
+"id": "wevity:113146",
+"title": "누수몬스터 누수 이야기 공모전 신규",
+"field": "영상/UCC/사진 누수몬스터",
+"host": "누수몬스터",
 "dday": 13,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113058",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113146",
 "sources": [
-"위비티",
-"위비티",
-"위비티",
-"위비티",
-"콘테스트코리아"
-],
-"target": "고등학생 , 대학생 , 해당자",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-23",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "2027-01-21",
-"ai": "ok"
-},
-{
-"id": "wevity:112974",
-"title": "GenRank.com 개발·영상 공모전 2027",
-"field": "게임/소프트웨어 주식회사 어크로스",
-"host": "주식회사 어크로스",
-"dday": 13,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112974",
-"sources": [
-"위비티",
-"위비티",
-"링커리어",
-"링커리어"
+"위비티"
 ],
 "target": "",
 "cats": [
 "영상"
 ],
-"new": false,
-"first": "2026-12-18",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "2027-01-19",
-"ai": ""
-},
-{
-"id": "wevity:112965",
-"title": "왕건카레 AI 숏폼 공모전",
-"field": "영상/UCC/사진 왕건카레",
-"host": "왕건카레",
-"dday": 13,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112965",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-19",
-"prize": "1등 100만원",
-"prize_val": 100,
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 30만원",
+"prize_val": 30,
 "ann": "",
 "ai": ""
 },
@@ -2770,23 +2921,25 @@
 "ai": ""
 },
 {
-"id": "wevity:113146",
-"title": "누수몬스터 누수 이야기 공모전 신규",
-"field": "영상/UCC/사진 누수몬스터",
-"host": "누수몬스터",
+"id": "wevity:112944",
+"title": "제20회 토요타 드림 카 아트 콘테스트 (내용수정)",
+"field": "디자인/캐릭터/웹툰 한국토요타자동차",
+"host": "한국토요타자동차",
 "dday": 14,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113146",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112944",
 "sources": [
-"위비티"
+"위비티",
+"씽유",
+"링커리어"
 ],
 "target": "",
 "cats": [
-"영상"
+"로고·디자인"
 ],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 30만원",
-"prize_val": 30,
+"new": false,
+"first": "2026-12-16",
+"prize": "1등 200만원",
+"prize_val": 200,
 "ann": "",
 "ai": ""
 },
@@ -2835,12 +2988,201 @@
 "ai": "ok"
 },
 {
-"id": "wevity:112944",
-"title": "제20회 토요타 드림 카 아트 콘테스트 (내용수정)",
-"field": "디자인/캐릭터/웹툰 한국토요타자동차",
-"host": "한국토요타자동차",
-"dday": 15,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112944",
+"id": "wevity:110179",
+"title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
+"field": "영상/UCC/사진 Da-Ho Construction Co., Ltd.",
+"host": "Da-Ho Construction Co., Ltd.",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110179",
+"sources": [
+"위비티",
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
+"영화제"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 3천만원~1천만원",
+"prize_val": 3000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113098",
+"title": "주한이스라엘대사관 마스코트 캐릭터 공모전",
+"field": "디자인/캐릭터/웹툰 주한이스라엘대사관",
+"host": "주한이스라엘대사관",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113098",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "중학생 , 고등학생 , 대학생 , 일반인",
+"cats": [
+"로고·디자인",
+"캐릭터"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 70만원",
+"prize_val": 70,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113057",
+"title": "네덜란드인 박연 조선 도착 400주년 기념 로고 공모전",
+"field": "디자인/캐릭터/웹툰 주한네덜란드대사관, 주네덜란드한국대사관",
+"host": "주한네덜란드대사관, 주네덜란드한국대사관",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113057",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-28",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113026",
+"title": "2027년 청소년기획단(H.A.N.D) 신규 단원 모집",
+"field": "기타 서울특별시립청소년활동진흥센터",
+"host": "서울특별시립청소년활동진흥센터",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113026",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-21",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112948",
+"title": "제15회 디아스포라영화제 출품작 공모",
+"field": "영상/UCC/사진 인천광역시 영상위원회",
+"host": "인천광역시 영상위원회",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112948",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"링커리어"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상",
+"영화제"
+],
+"new": false,
+"first": "2026-12-19",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112913",
+"title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+"field": "광고/마케팅 부산앵커센터",
+"host": "부산앵커센터",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112913",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"링커리어",
+"링커리어"
+],
+"target": "대학생",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-16",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "2027-01-21",
+"ai": "ok"
+},
+{
+"id": "wevity:112853",
+"title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
+"field": "영상/UCC/사진 무신사스튜디오",
+"host": "무신사스튜디오",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112853",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "대학생",
+"cats": [
+"AI",
+"영상",
+"영화제"
+],
+"new": false,
+"first": "2026-12-12",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "2027-01-29",
+"ai": ""
+},
+{
+"id": "wevity:112840",
+"title": "계란공룡 동화 리메이크 스토리 공모전",
+"field": "문학/글/시나리오 계란공룡",
+"host": "계란공룡",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112840",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-11",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112599",
+"title": "G20 인천 유치 응원 영상 공모전",
+"field": "영상/UCC/사진 인천광역시",
+"host": "인천광역시",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112599",
 "sources": [
 "위비티",
 "씽유",
@@ -2848,12 +3190,34 @@
 ],
 "target": "",
 "cats": [
-"로고·디자인"
+"영상"
 ],
 "new": false,
-"first": "2026-12-16",
-"prize": "1등 200만원",
-"prize_val": 200,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-01-29",
+"ai": ""
+},
+{
+"id": "wevity:110750",
+"title": "상주시 대표축제 대국민 아이디어 공모전",
+"field": "기획/아이디어 상주시",
+"host": "상주시",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110750",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 3,000만원",
+"prize_val": 3000,
 "ann": "",
 "ai": ""
 },
@@ -2934,8 +3298,7 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160035",
 "sources": [
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -2992,241 +3355,6 @@
 "ai": ""
 },
 {
-"id": "wevity:110179",
-"title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
-"field": "영상/UCC/사진 Da-Ho Construction Co., Ltd.",
-"host": "Da-Ho Construction Co., Ltd.",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110179",
-"sources": [
-"위비티",
-"위비티",
-"위비티"
-],
-"target": "",
-"cats": [
-"영상",
-"영화제"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 3천만원~1천만원",
-"prize_val": 3000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113098",
-"title": "주한이스라엘대사관 마스코트 캐릭터 공모전",
-"field": "디자인/캐릭터/웹툰 주한이스라엘대사관",
-"host": "주한이스라엘대사관",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113098",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "중학생 , 고등학생 , 대학생 , 일반인",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 70만원",
-"prize_val": 70,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113057",
-"title": "네덜란드인 박연 조선 도착 400주년 기념 로고 공모전",
-"field": "디자인/캐릭터/웹툰 주한네덜란드대사관, 주네덜란드한국대사관",
-"host": "주한네덜란드대사관, 주네덜란드한국대사관",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113057",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-28",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113026",
-"title": "2027년 청소년기획단(H.A.N.D) 신규 단원 모집",
-"field": "기타 서울특별시립청소년활동진흥센터",
-"host": "서울특별시립청소년활동진흥센터",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113026",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-21",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112948",
-"title": "제15회 디아스포라영화제 출품작 공모",
-"field": "영상/UCC/사진 인천광역시 영상위원회",
-"host": "인천광역시 영상위원회",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112948",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"링커리어"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상",
-"영화제"
-],
-"new": false,
-"first": "2026-12-19",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112913",
-"title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
-"field": "광고/마케팅 부산앵커센터",
-"host": "부산앵커센터",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112913",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"링커리어",
-"링커리어"
-],
-"target": "대학생",
-"cats": [
-"AI",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-16",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "2027-01-21",
-"ai": "ok"
-},
-{
-"id": "wevity:112853",
-"title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
-"field": "영상/UCC/사진 무신사스튜디오",
-"host": "무신사스튜디오",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112853",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어"
-],
-"target": "대학생",
-"cats": [
-"AI",
-"영상",
-"영화제"
-],
-"new": false,
-"first": "2026-12-12",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "2027-01-29",
-"ai": ""
-},
-{
-"id": "wevity:112840",
-"title": "계란공룡 동화 리메이크 스토리 공모전",
-"field": "문학/글/시나리오 계란공룡",
-"host": "계란공룡",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112840",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-11",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112599",
-"title": "G20 인천 유치 응원 영상 공모전",
-"field": "영상/UCC/사진 인천광역시",
-"host": "인천광역시",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112599",
-"sources": [
-"위비티",
-"씽유",
-"링커리어"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-01-29",
-"ai": ""
-},
-{
-"id": "wevity:110750",
-"title": "상주시 대표축제 대국민 아이디어 공모전",
-"field": "기획/아이디어 상주시",
-"host": "상주시",
-"dday": 17,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=110750",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 3,000만원",
-"prize_val": 3000,
-"ann": "",
-"ai": ""
-},
-{
 "id": "ty:68760",
 "title": "[CCF 7th 창의융합포럼] What Remains — AI 시대, 삶의 본질을 디자인하다 참가자 모집",
 "field": "",
@@ -3243,6 +3371,94 @@
 ],
 "new": false,
 "first": "2026-12-29",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113011",
+"title": "대성 AI영상광고 공모전",
+"field": "",
+"host": "대성쎌틱에너시스",
+"dday": 18,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113011",
+"sources": [
+"위비티",
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-21",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "2027-02-05",
+"ai": "ok"
+},
+{
+"id": "wevity:113102",
+"title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
+"field": "영상/UCC/사진 대구국제개발협력센터",
+"host": "대구국제개발협력센터",
+"dday": 18,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113102",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 60만원",
+"prize_val": 60,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113061",
+"title": "[강원국제개발협력센터] 2026-2027년 SDGs 사진 공모전 (물의 증언)",
+"field": "영상/UCC/사진 강원국제개발협력센터",
+"host": "강원국제개발협력센터",
+"dday": 18,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113061",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
+"사진"
+],
+"new": false,
+"first": "2026-12-28",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112647",
+"title": "2026 LAST 메타툰 여성향 성인 단편 노블코믹스 작화 모집 공모전",
+"field": "디자인/캐릭터/웹툰 주식회사 메타툰",
+"host": "주식회사 메타툰",
+"dday": 18,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112647",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-04",
 "prize": "",
 "prize_val": 0,
 "ann": "",
@@ -3292,6 +3508,27 @@
 "prize_val": 200,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "lk:374501",
+"title": "『문재인의 필사노트』 손글씨 공모전",
+"field": "",
+"host": "평산책방",
+"dday": 18,
+"url": "https://linkareer.com/activity/374501",
+"sources": [
+"링커리어"
+],
+"target": "대상 제한 없음 접수기간 2026.12.12 ~ 2027.01.17 홈페이지 https://www.psboo",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-01-22",
+"ai": ""
 },
 {
 "id": "lk:374112",
@@ -3357,85 +3594,62 @@
 "ai": ""
 },
 {
-"id": "wevity:113011",
-"title": "대성 AI영상광고 공모전",
-"field": "",
-"host": "대성쎌틱에너시스",
+"id": "wevity:112998",
+"title": "탄소공(Zero)감(減) 비법 공모",
+"field": "기획/아이디어 서울특별시 도봉구",
+"host": "서울특별시 도봉구",
 "dday": 19,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113011",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112998",
 "sources": [
 "위비티",
-"씽유",
+"콘테스트코리아",
 "링커리어"
 ],
-"target": "",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
 "cats": [
-"AI",
-"영상"
+"제안서·기획"
 ],
 "new": false,
-"first": "2026-12-21",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "2027-02-05",
-"ai": "ok"
-},
-{
-"id": "wevity:113102",
-"title": "대구국제개발협력센터 2026 개발협력 공모전 (대구에서 만나는 세계: 일상 속 SDGs 챌린지)",
-"field": "영상/UCC/사진 대구국제개발협력센터",
-"host": "대구국제개발협력센터",
-"dday": 19,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113102",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 60만원",
-"prize_val": 60,
+"first": "2026-12-23",
+"prize": "",
+"prize_val": 0,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:113061",
-"title": "[강원국제개발협력센터] 2026-2027년 SDGs 사진 공모전 (물의 증언)",
-"field": "영상/UCC/사진 강원국제개발협력센터",
-"host": "강원국제개발협력센터",
+"id": "wevity:112716",
+"title": "2027년 SBS문화재단 극본공모전",
+"field": "문학/글/시나리오 SBS문화재단",
+"host": "SBS문화재단",
 "dday": 19,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113061",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112716",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"영상",
-"사진"
+"소설·문학"
 ],
 "new": false,
-"first": "2026-12-28",
-"prize": "1등 50만원",
-"prize_val": 50,
+"first": "2026-12-08",
+"prize": "1등 1억원",
+"prize_val": 10000,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:112647",
-"title": "2026 LAST 메타툰 여성향 성인 단편 노블코믹스 작화 모집 공모전",
-"field": "디자인/캐릭터/웹툰 주식회사 메타툰",
-"host": "주식회사 메타툰",
+"id": "wevity:111477",
+"title": "2027 오펜 공모전 (스토리텔러)",
+"field": "문학/글/시나리오 (주)씨제이이엔엠",
+"host": "(주)씨제이이엔엠",
 "dday": 19,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112647",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111477",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"로고·디자인"
+"소설·문학"
 ],
 "new": false,
 "first": "2026-12-04",
@@ -3488,71 +3702,6 @@
 "ai": ""
 },
 {
-"id": "wevity:112998",
-"title": "탄소공(Zero)감(減) 비법 공모",
-"field": "기획/아이디어 서울특별시 도봉구",
-"host": "서울특별시 도봉구",
-"dday": 20,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112998",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"링커리어"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-23",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112716",
-"title": "2027년 SBS문화재단 극본공모전",
-"field": "문학/글/시나리오 SBS문화재단",
-"host": "SBS문화재단",
-"dday": 20,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112716",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-08",
-"prize": "1등 1억원",
-"prize_val": 10000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:111477",
-"title": "2027 오펜 공모전 (스토리텔러)",
-"field": "문학/글/시나리오 (주)씨제이이엔엠",
-"host": "(주)씨제이이엔엠",
-"dday": 20,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111477",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
 "id": "ck:202611190037",
 "title": "월드 주니어 미술대회(World Junior Art Competition)",
 "field": "미술•디자인•웹툰",
@@ -3573,6 +3722,69 @@
 "prize_val": 0,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:112645",
+"title": "숲속동화문학회 제15회 전국어린이독후감 쓰기 대회",
+"field": "문학/글/시나리오 숲속동화문학회",
+"host": "숲속동화문학회",
+"dday": 21,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112645",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111792",
+"title": "2026 구강보건 작품 공모전",
+"field": "영상/UCC/사진 대한구강보건협회",
+"host": "대한구강보건협회",
+"dday": 21,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111792",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "2027-03-06",
+"ai": ""
+},
+{
+"id": "wevity:111292",
+"title": "2027년 시산맥 신춘문예 공모",
+"field": "문학/글/시나리오 시산맥",
+"host": "시산맥",
+"dday": 21,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111292",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
 },
 {
 "id": "ck:202612160050",
@@ -3597,12 +3809,12 @@
 "ai": "ok"
 },
 {
-"id": "wevity:112645",
-"title": "숲속동화문학회 제15회 전국어린이독후감 쓰기 대회",
-"field": "문학/글/시나리오 숲속동화문학회",
-"host": "숲속동화문학회",
+"id": "wevity:113041",
+"title": "세종사이버대 문예창작학과 X 고즈넉이엔티 북적북적(BOOK+積) 스토리 공모전",
+"field": "문학/글/시나리오 세종사이버대 문예창작학과 X 고즈넉이엔티",
+"host": "세종사이버대 문예창작학과 X 고즈넉이엔티",
 "dday": 22,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112645",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113041",
 "sources": [
 "위비티"
 ],
@@ -3611,52 +3823,10 @@
 "소설·문학"
 ],
 "new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:111792",
-"title": "2026 구강보건 작품 공모전",
-"field": "영상/UCC/사진 대한구강보건협회",
-"host": "대한구강보건협회",
-"dday": 22,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111792",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "2027-03-06",
-"ai": ""
-},
-{
-"id": "wevity:111292",
-"title": "2027년 시산맥 신춘문예 공모",
-"field": "문학/글/시나리오 시산맥",
-"host": "시산맥",
-"dday": 22,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111292",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
+"first": "2026-12-24",
+"prize": "1등 100만원",
+"prize_val": 100,
+"ann": "2027-01-30",
 "ai": ""
 },
 {
@@ -3681,24 +3851,70 @@
 "ai": ""
 },
 {
-"id": "wevity:113041",
-"title": "세종사이버대 문예창작학과 X 고즈넉이엔티 북적북적(BOOK+積) 스토리 공모전",
-"field": "문학/글/시나리오 세종사이버대 문예창작학과 X 고즈넉이엔티",
-"host": "세종사이버대 문예창작학과 X 고즈넉이엔티",
+"id": "wevity:112262",
+"title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+"field": "",
+"host": "밝은성모안과의원",
 "dday": 23,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113041",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112262",
+"sources": [
+"위비티",
+"위비티",
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "2027-02-05",
+"ai": ""
+},
+{
+"id": "wevity:113093",
+"title": "2027년 그리고 그림책 4기 작가 공모",
+"field": "예체능/미술/음악 국립어린이청소년도서관",
+"host": "국립어린이청소년도서관",
+"dday": 23,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113093",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"소설·문학"
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112819",
+"title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
+"field": "건축/건설/인테리어 한국토지주택공사(LH)",
+"host": "한국토지주택공사(LH)",
+"dday": 23,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112819",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"제안서·기획"
 ],
 "new": false,
-"first": "2026-12-24",
-"prize": "1등 100만원",
-"prize_val": 100,
-"ann": "2027-01-30",
+"first": "2026-12-13",
+"prize": "총상금 5억 원",
+"prize_val": 50000,
+"ann": "2027-02-03",
 "ai": ""
 },
 {
@@ -3745,71 +3961,95 @@
 "ai": ""
 },
 {
-"id": "wevity:112262",
-"title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
-"field": "미술•디자인•웹툰",
-"host": "밝은성모안과의원",
-"dday": 24,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112262",
+"id": "wevity:113091",
+"title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+"field": "예체능/미술/음악 감성사운드",
+"host": "감성사운드",
+"dday": 25,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113091",
 "sources": [
-"위비티",
 "위비티",
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
-"target": "고등학생 , 대학생 , 대학원생 , 일반인",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
-"로고·디자인"
+"AI"
 ],
 "new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "2027-02-05",
-"ai": ""
+"first": "2026-12-25",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "2027-01-27",
+"ai": "ok"
 },
 {
-"id": "wevity:113093",
-"title": "2027년 그리고 그림책 4기 작가 공모",
-"field": "예체능/미술/음악 국립어린이청소년도서관",
-"host": "국립어린이청소년도서관",
-"dday": 24,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113093",
+"id": "wevity:112714",
+"title": "한국인공지능올림피아드 (KOAI) 2027",
+"field": "웹/모바일/IT 한국정보기술진흥원",
+"host": "한국정보기술진흥원",
+"dday": 25,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112714",
 "sources": [
-"위비티"
+"위비티",
+"콘테스트코리아"
 ],
-"target": "",
+"target": "중학생 , 고등학생",
 "cats": [
-"일러스트·그림"
+"AI"
 ],
-"new": true,
-"first": "2026-12-30",
+"new": false,
+"first": "2026-12-08",
 "prize": "",
 "prize_val": 0,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:112819",
-"title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
-"field": "건축/건설/인테리어 한국토지주택공사(LH)",
-"host": "한국토지주택공사(LH)",
-"dday": 24,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112819",
+"id": "wevity:112548",
+"title": "제6회 하나금융그룹 하나아트버스 발달장애인 미술공모전",
+"field": "예체능/미술/음악 하나금융그룹",
+"host": "하나금융그룹",
+"dday": 25,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112548",
 "sources": [
 "위비티",
 "씽유"
 ],
 "target": "",
 "cats": [
-"제안서·기획"
+"일러스트·그림"
 ],
 "new": false,
-"first": "2026-12-13",
-"prize": "총상금 5억 원",
-"prize_val": 50000,
-"ann": "2027-02-03",
+"first": "2026-12-25",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "2027-02-10",
 "ai": ""
+},
+{
+"id": "ck:202612290035",
+"title": "[토마토들] 자소서 꾸미기 공모전",
+"field": "아이디어•건축•창업",
+"host": "토마토들",
+"dday": 25,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612290035",
+"sources": [
+"콘테스트코리아",
+"씽유",
+"링커리어"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "총상금 20만원",
+"prize_val": 20,
+"ann": "2027-02-05",
+"ai": "ok"
 },
 {
 "id": "ck:202612220009",
@@ -3897,74 +4137,6 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113091",
-"title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
-"field": "예체능/미술/음악 감성사운드",
-"host": "감성사운드",
-"dday": 26,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113091",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-25",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "2027-01-27",
-"ai": "ok"
-},
-{
-"id": "wevity:112714",
-"title": "한국인공지능올림피아드 (KOAI) 2027",
-"field": "웹/모바일/IT 한국정보기술진흥원",
-"host": "한국정보기술진흥원",
-"dday": 26,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112714",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "중학생 , 고등학생",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-08",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112548",
-"title": "제6회 하나금융그룹 하나아트버스 발달장애인 미술공모전",
-"field": "예체능/미술/음악 하나금융그룹",
-"host": "하나금융그룹",
-"dday": 26,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112548",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"일러스트·그림"
-],
-"new": false,
-"first": "2026-12-25",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "2027-02-10",
-"ai": ""
-},
-{
 "id": "ck:202612160016",
 "title": "NRO 2027 여름 음악제 단원 영상 오디션",
 "field": "음악•콩쿠르•댄스",
@@ -4014,7 +4186,7 @@
 "title": "2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027) 신규",
 "field": "예체능/미술/음악 아이테르 (AITHER)",
 "host": "아이테르 (AITHER)",
-"dday": 30,
+"dday": 29,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113143",
 "sources": [
 "위비티"
@@ -4028,6 +4200,75 @@
 "prize": "",
 "prize_val": 0,
 "ann": "",
+"ai": ""
+},
+{
+"id": "ck:202612290038",
+"title": "2027 아이테르 미술전시 공모",
+"field": "미술•디자인•웹툰",
+"host": "아이테르",
+"dday": 29,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612290038",
+"sources": [
+"콘테스트코리아",
+"링커리어"
+],
+"target": "일반인",
+"cats": [
+"로고·디자인",
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "wevity:113109",
+"title": "2027 코스노리 AI 영상 공모전",
+"field": "영상/UCC/사진 ㈜코스노리",
+"host": "㈜코스노리",
+"dday": 30,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113109",
+"sources": [
+"위비티",
+"씽유",
+"링커리어"
+],
+"target": "",
+"cats": [
+"AI",
+"영상"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 500만원",
+"prize_val": 500,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "wevity:112710",
+"title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
+"field": "취업/창업 캠퍼스 불편수집소",
+"host": "캠퍼스 불편수집소",
+"dday": 30,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112710",
+"sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "대학생",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "2027-02-10",
 "ai": ""
 },
 {
@@ -4077,57 +4318,11 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113109",
-"title": "2027 코스노리 AI 영상 공모전",
-"field": "영상/UCC/사진 ㈜코스노리",
-"host": "㈜코스노리",
-"dday": 31,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113109",
-"sources": [
-"위비티",
-"씽유",
-"링커리어"
-],
-"target": "",
-"cats": [
-"AI",
-"영상"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "wevity:112710",
-"title": "캠퍼스 불편수집소 대학생 창업 아이디어 공모전",
-"field": "취업/창업 캠퍼스 불편수집소",
-"host": "캠퍼스 불편수집소",
-"dday": 31,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112710",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "대학생",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "2027-02-10",
-"ai": ""
-},
-{
 "id": "wevity:112300",
 "title": "제5회 진주남강청소년문학상 현상 공모",
 "field": "문학/글/시나리오 진주남강문학회",
 "host": "진주남강문학회",
-"dday": 32,
+"dday": 31,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112300",
 "sources": [
 "위비티"
@@ -4148,7 +4343,7 @@
 "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
 "field": "영상/UCC/사진 TNJ INTERNATIONAL",
 "host": "TNJ INTERNATIONAL",
-"dday": 32,
+"dday": 31,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112066",
 "sources": [
 "위비티",
@@ -4165,6 +4360,214 @@
 "prize_val": 200,
 "ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:109996",
+"title": "제4회 현대문학x미래엔 청소년문학상 공모전",
+"field": "",
+"host": "",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=109996",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 2,000만원",
+"prize_val": 2000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:113099",
+"title": "제1회 AI 문해력 경진대회",
+"field": "기타 국제AI실무자격검정원(IAPQB)",
+"host": "국제AI실무자격검정원(IAPQB)",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113099",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"씽유",
+"링커리어"
+],
+"target": "대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
+"cats": [
+"AI"
+],
+"new": false,
+"first": "2026-12-27",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-02-05",
+"ai": "ok"
+},
+{
+"id": "wevity:112981",
+"title": "[모나리자] 파세오 브랜드 패키지 디자인 공모전",
+"field": "디자인/캐릭터/웹툰 모나리자",
+"host": "모나리자",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112981",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"씽유",
+"링커리어",
+"링커리어"
+],
+"target": "대학생 , 대학원생",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-21",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "2027-02-26",
+"ai": ""
+},
+{
+"id": "wevity:112978",
+"title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
+"field": "광고/마케팅 (주)남이섬",
+"host": "(주)남이섬",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112978",
+"sources": [
+"위비티",
+"위비티",
+"콘테스트코리아",
+"씽유",
+"링커리어"
+],
+"target": "중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"AI",
+"제안서·기획",
+"영상"
+],
+"new": false,
+"first": "2026-12-18",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-02-08",
+"ai": "ok"
+},
+{
+"id": "wevity:112964",
+"title": "대한중환자의학회 2027 중환자실 사랑방 기고문 및 사진공모",
+"field": "영상/UCC/사진, 기타 대한중환자의학회",
+"host": "대한중환자의학회",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112964",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
+"사진"
+],
+"new": false,
+"first": "2026-12-19",
+"prize": "1등 60만원",
+"prize_val": 60,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112597",
+"title": "WCF 부산관광 콘텐츠 공모전",
+"field": "영상/UCC/사진 부산광역시",
+"host": "부산광역시",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112597",
+"sources": [
+"위비티",
+"콘테스트코리아",
+"씽유"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 200만원",
+"prize_val": 200,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112556",
+"title": "2027 핀업컨셉디자인어워드",
+"field": "예체능/미술/음악 한국디자인혁신협회",
+"host": "한국디자인혁신협회",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112556",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:111492",
+"title": "2027 제3회 소원문학상",
+"field": "문학/글/시나리오 (주)소원나무",
+"host": "(주)소원나무",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111492",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "2027-03-19",
+"ai": ""
+},
+{
+"id": "wevity:111333",
+"title": "제17회 천강문학상 작품 공모",
+"field": "문학/글/시나리오 의령군",
+"host": "의령군",
+"dday": 32,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111333",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "",
+"ai": ""
 },
 {
 "id": "ck:202612120001",
@@ -4272,177 +4675,56 @@
 "ai": ""
 },
 {
-"id": "wevity:109996",
-"title": "제4회 현대문학x미래엔 청소년문학상 공모전",
-"field": "",
-"host": "",
+"id": "wevity:113145",
+"title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감) 신규",
+"field": "디자인/캐릭터/웹툰 키위웹툰 (키위툴즈)",
+"host": "키위웹툰 (키위툴즈)",
 "dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=109996",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113145",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"소설·문학"
+"로고·디자인",
+"캐릭터"
 ],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 2,000만원",
-"prize_val": 2000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113099",
-"title": "제1회 AI 문해력 경진대회",
-"field": "기타 국제AI실무자격검정원(IAPQB)",
-"host": "국제AI실무자격검정원(IAPQB)",
-"dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113099",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어"
-],
-"target": "대학생 , 대학원생 , 일반인 , 외국인 , 해당자",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-27",
+"new": true,
+"first": "2026-12-30",
 "prize": "",
 "prize_val": 0,
-"ann": "2027-02-05",
-"ai": "ok"
+"ann": "2027-02-10",
+"ai": "no"
 },
 {
-"id": "wevity:112981",
-"title": "[모나리자] 파세오 브랜드 패키지 디자인 공모전",
-"field": "디자인/캐릭터/웹툰 모나리자",
-"host": "모나리자",
+"id": "wevity:113019",
+"title": "제24회 서울국제환경영화제 출품 공모",
+"field": "영상/UCC/사진 환경재단",
+"host": "환경재단",
 "dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112981",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어",
-"링커리어"
-],
-"target": "대학생 , 대학원생",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-21",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "2027-02-26",
-"ai": ""
-},
-{
-"id": "wevity:112978",
-"title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
-"field": "광고/마케팅 (주)남이섬",
-"host": "(주)남이섬",
-"dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112978",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"씽유",
-"링커리어"
-],
-"target": "중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"AI",
-"제안서·기획",
-"영상"
-],
-"new": false,
-"first": "2026-12-18",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-02-08",
-"ai": "ok"
-},
-{
-"id": "wevity:112964",
-"title": "대한중환자의학회 2027 중환자실 사랑방 기고문 및 사진공모",
-"field": "영상/UCC/사진, 기타 대한중환자의학회",
-"host": "대한중환자의학회",
-"dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112964",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113019",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
 "영상",
-"사진"
+"영화제"
 ],
 "new": false,
-"first": "2026-12-19",
-"prize": "1등 60만원",
-"prize_val": 60,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112597",
-"title": "WCF 부산관광 콘텐츠 공모전",
-"field": "영상/UCC/사진 부산광역시",
-"host": "부산광역시",
-"dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112597",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 200만원",
-"prize_val": 200,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112556",
-"title": "2027 핀업컨셉디자인어워드",
-"field": "예체능/미술/음악 한국디자인혁신협회",
-"host": "한국디자인혁신협회",
-"dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112556",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 1천만원 이하",
+"first": "2026-12-24",
+"prize": "1등 1,000만원",
 "prize_val": 1000,
 "ann": "",
 "ai": ""
 },
 {
-"id": "wevity:111492",
-"title": "2027 제3회 소원문학상",
-"field": "문학/글/시나리오 (주)소원나무",
-"host": "(주)소원나무",
+"id": "wevity:112725",
+"title": "투데이신문 제12회 직장인 신춘문예 작품 공모",
+"field": "문학/글/시나리오 투데이신문",
+"host": "투데이신문",
 "dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111492",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112725",
 "sources": [
 "위비티",
 "씽유"
@@ -4452,31 +4734,32 @@
 "소설·문학"
 ],
 "new": false,
-"first": "2026-12-04",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "2027-03-19",
+"first": "2026-12-09",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
 "ai": ""
 },
 {
-"id": "wevity:111333",
-"title": "제17회 천강문학상 작품 공모",
-"field": "문학/글/시나리오 의령군",
-"host": "의령군",
+"id": "wevity:112499",
+"title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
+"field": "디자인/캐릭터/웹툰 키위툴즈",
+"host": "키위툴즈",
 "dday": 33,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111333",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112499",
 "sources": [
 "위비티"
 ],
 "target": "",
 "cats": [
-"소설·문학"
+"로고·디자인",
+"캐릭터"
 ],
 "new": false,
 "first": "2026-12-04",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-02-10",
 "ai": ""
 },
 {
@@ -4502,99 +4785,11 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113145",
-"title": "키위웹툰 오픈 기념 웹툰 연재 공모전 - 누구나 작가가 될 수 있다 (2월 1일 마감) 신규",
-"field": "디자인/캐릭터/웹툰 키위웹툰 (키위툴즈)",
-"host": "키위웹툰 (키위툴즈)",
-"dday": 34,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113145",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-02-10",
-"ai": "no"
-},
-{
-"id": "wevity:113019",
-"title": "제24회 서울국제환경영화제 출품 공모",
-"field": "영상/UCC/사진 환경재단",
-"host": "환경재단",
-"dday": 34,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113019",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상",
-"영화제"
-],
-"new": false,
-"first": "2026-12-24",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112725",
-"title": "투데이신문 제12회 직장인 신춘문예 작품 공모",
-"field": "문학/글/시나리오 투데이신문",
-"host": "투데이신문",
-"dday": 34,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112725",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-09",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112499",
-"title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
-"field": "디자인/캐릭터/웹툰 키위툴즈",
-"host": "키위툴즈",
-"dday": 34,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112499",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-02-10",
-"ai": ""
-},
-{
 "id": "wevity:112709",
 "title": "LOTTE Design Challenge 2027",
 "field": "디자인/캐릭터/웹툰 롯데지주",
 "host": "롯데지주",
-"dday": 36,
+"dday": 35,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112709",
 "sources": [
 "위비티",
@@ -4618,7 +4813,7 @@
 "title": "제1회 해냄 청소년 인문 사회 도서 공모전",
 "field": "문학/글/시나리오 (주)해냄에듀",
 "host": "(주)해냄에듀",
-"dday": 37,
+"dday": 36,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=108740",
 "sources": [
 "위비티",
@@ -4640,7 +4835,7 @@
 "title": "아이스크림 중·고등학교 선생님 아이디어 공모전",
 "field": "기획/아이디어 아이스크림미디어",
 "host": "아이스크림미디어",
-"dday": 38,
+"dday": 37,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112905",
 "sources": [
 "위비티",
@@ -4679,6 +4874,27 @@
 "ai": ""
 },
 {
+"id": "wevity:112933",
+"title": "숏~폼나는 빙판생활",
+"field": "영상/UCC/사진 서울특별시체육회",
+"host": "서울특별시체육회",
+"dday": 41,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112933",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": false,
+"first": "2026-12-18",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
 "id": "ck:202612150008",
 "title": "'숏~폼나는 빙판생활' 숏폼 공모전",
 "field": "사진•영상•영화제",
@@ -4701,24 +4917,48 @@
 "ai": "ok"
 },
 {
-"id": "wevity:112933",
-"title": "숏~폼나는 빙판생활",
-"field": "영상/UCC/사진 서울특별시체육회",
-"host": "서울특별시체육회",
-"dday": 42,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112933",
+"id": "wevity:113134",
+"title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
+"field": "예체능/미술/음악 세계책나라축제위원회(남이섬)",
+"host": "세계책나라축제위원회(남이섬)",
+"dday": 44,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113134",
 "sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "유치원 , 초등학생",
+"cats": [
+"일러스트·그림"
+],
+"new": false,
+"first": "2026-12-29",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-03-19",
+"ai": ""
+},
+{
+"id": "wevity:113127",
+"title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈",
+"field": "디자인/캐릭터/웹툰 세계책나라축제위원회",
+"host": "세계책나라축제위원회",
+"dday": 44,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113127",
+"sources": [
+"위비티",
 "위비티"
 ],
 "target": "",
 "cats": [
-"영상"
+"로고·디자인",
+"일러스트·그림"
 ],
 "new": false,
-"first": "2026-12-18",
+"first": "2026-12-29",
 "prize": "",
 "prize_val": 0,
-"ann": "",
+"ann": "2027-03-19",
 "ai": ""
 },
 {
@@ -4767,47 +5007,49 @@
 "ai": "no"
 },
 {
-"id": "wevity:113134",
-"title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
-"field": "예체능/미술/음악 세계책나라축제위원회(남이섬)",
-"host": "세계책나라축제위원회(남이섬)",
-"dday": 45,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113134",
+"id": "wevity:113128",
+"title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
+"field": "영상/UCC/사진 (주)SBS A&T TEAM SeeU",
+"host": "(주)SBS A&T TEAM SeeU",
+"dday": 46,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113128",
 "sources": [
-"위비티"
+"위비티",
+"콘테스트코리아",
+"링커리어"
 ],
-"target": "",
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
-"일러스트·그림"
+"영상"
 ],
-"new": false,
-"first": "2026-12-29",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-03-19",
+"new": true,
+"first": "2026-12-30",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "2027-03-09",
 "ai": ""
 },
 {
-"id": "wevity:113127",
-"title": "[2027 남이섬세계책나라축제] 대학생(대학원생) 일러스트레이션 공모전 - 2027 나미 루키즈",
-"field": "디자인/캐릭터/웹툰 세계책나라축제위원회",
-"host": "세계책나라축제위원회",
-"dday": 45,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113127",
+"id": "wevity:113014",
+"title": "후지필름 코리아 - Photo Dummy Book Award 2027",
+"field": "영상/UCC/사진 후지필름 코리아",
+"host": "후지필름 코리아",
+"dday": 46,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113014",
 "sources": [
 "위비티",
-"위비티"
+"링커리어"
 ],
 "target": "",
 "cats": [
-"로고·디자인",
-"일러스트·그림"
+"영상",
+"영화제"
 ],
 "new": false,
-"first": "2026-12-29",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-03-19",
+"first": "2026-12-24",
+"prize": "1등 1,500만원",
+"prize_val": 1500,
+"ann": "",
 "ai": ""
 },
 {
@@ -4832,48 +5074,68 @@
 "ai": ""
 },
 {
-"id": "wevity:113128",
-"title": "크리크루 오픈 기념 SeeU Re:Voice 창작 공모전",
-"field": "영상/UCC/사진 (주)SBS A&T TEAM SeeU",
-"host": "(주)SBS A&T TEAM SeeU",
+"id": "wevity:112681",
+"title": "[좋은생각] 제22회 생활문예대상 공모전",
+"field": "문학/글/시나리오 좋은생각사람들",
+"host": "좋은생각사람들",
 "dday": 47,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113128",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112681",
 "sources": [
 "위비티",
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
-"영상"
+"소설·문학"
 ],
-"new": true,
-"first": "2026-12-30",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "2027-03-09",
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
 "ai": ""
 },
 {
-"id": "wevity:113014",
-"title": "후지필름 코리아 - Photo Dummy Book Award 2027",
-"field": "영상/UCC/사진 후지필름 코리아",
-"host": "후지필름 코리아",
+"id": "wevity:112502",
+"title": "Scientific Figure 학생상 과학 논문 그림 공모",
+"field": "논문/리포트 Scientific Figure",
+"host": "Scientific Figure",
 "dday": 47,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113014",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112502",
 "sources": [
 "위비티",
-"링커리어"
+"콘테스트코리아"
+],
+"target": "대학생 , 대학원생",
+"cats": [
+"일러스트·그림"
+],
+"new": false,
+"first": "2026-12-25",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
+"ann": "2027-03-15",
+"ai": ""
+},
+{
+"id": "wevity:111594",
+"title": "제2회 블루카이트 창작 글쓰기 대회 (참가비 있음)",
+"field": "문학/글/시나리오 블루카이트 출판사",
+"host": "블루카이트 출판사",
+"dday": 47,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111594",
+"sources": [
+"위비티",
+"씽유"
 ],
 "target": "",
 "cats": [
-"영상",
-"영화제"
+"소설·문학"
 ],
 "new": false,
-"first": "2026-12-24",
-"prize": "1등 1,500만원",
-"prize_val": 1500,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
 "ann": "",
 "ai": ""
 },
@@ -4899,68 +5161,23 @@
 "ai": ""
 },
 {
-"id": "wevity:112681",
-"title": "[좋은생각] 제22회 생활문예대상 공모전",
-"field": "문학/글/시나리오 좋은생각사람들",
-"host": "좋은생각사람들",
+"id": "lk:374498",
+"title": "2027 삼각산금암미술관 은평 공예 공모전",
+"field": "",
+"host": "은평역사한옥박물관",
 "dday": 48,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112681",
+"url": "https://linkareer.com/activity/374498",
 "sources": [
-"위비티",
-"콘테스트코리아"
+"링커리어"
 ],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 300만원",
-"prize_val": 300,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112502",
-"title": "Scientific Figure 학생상 과학 논문 그림 공모",
-"field": "논문/리포트 Scientific Figure",
-"host": "Scientific Figure",
-"dday": 48,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112502",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "대학생 , 대학원생",
+"target": "직장인/일반인 시상규모 400만 원 접수기간 2027.02.10 ~ 2027.02.16 홈페이지 https:",
 "cats": [
 "일러스트·그림"
 ],
-"new": false,
-"first": "2026-12-25",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "2027-03-15",
-"ai": ""
-},
-{
-"id": "wevity:111594",
-"title": "제2회 블루카이트 창작 글쓰기 대회 (참가비 있음)",
-"field": "문학/글/시나리오 블루카이트 출판사",
-"host": "블루카이트 출판사",
-"dday": 48,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111594",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
+"new": true,
+"first": "2026-12-30",
+"prize": "총상금 400만원",
+"prize_val": 400,
 "ann": "",
 "ai": ""
 },
@@ -4992,7 +5209,7 @@
 "title": "제4회 신인작가 출판공모전",
 "field": "문학/글/시나리오 구텐베르크",
 "host": "구텐베르크",
-"dday": 51,
+"dday": 50,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112850",
 "sources": [
 "위비티",
@@ -5014,7 +5231,7 @@
 "title": "2027년 제3회 나의 브라보! 순간 수기 공모전",
 "field": "문학/글/시나리오 이투데이피엔씨",
 "host": "이투데이피엔씨",
-"dday": 52,
+"dday": 51,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113067",
 "sources": [
 "위비티"
@@ -5027,6 +5244,29 @@
 "first": "2026-12-29",
 "prize": "1등 300만원",
 "prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112823",
+"title": "(18만원-돈의 설계자 시즌1)을 위한 캐릭터 및 네이밍 공모전 (참가비 있음)",
+"field": "네이밍/슬로건 스페이스피플",
+"host": "스페이스피플",
+"dday": 57,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112823",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인",
+"캐릭터",
+"네이밍·슬로건"
+],
+"new": false,
+"first": "2026-12-10",
+"prize": "1등 1,000만원",
+"prize_val": 1000,
 "ann": "",
 "ai": ""
 },
@@ -5100,27 +5340,53 @@
 "ai": ""
 },
 {
-"id": "wevity:112823",
-"title": "(18만원-돈의 설계자 시즌1)을 위한 캐릭터 및 네이밍 공모전 (참가비 있음)",
-"field": "네이밍/슬로건 스페이스피플",
-"host": "스페이스피플",
+"id": "wevity:113045",
+"title": "제4회 학산문화사 장르불문 웹툰 공모전",
+"field": "디자인/캐릭터/웹툰 학산문화사",
+"host": "학산문화사",
 "dday": 58,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112823",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113045",
 "sources": [
-"위비티"
+"위비티",
+"위비티",
+"콘테스트코리아",
+"씽유",
+"링커리어",
+"링커리어"
 ],
-"target": "",
+"target": "대학생 , 대학원생 , 일반인",
 "cats": [
 "로고·디자인",
-"캐릭터",
-"네이밍·슬로건"
+"캐릭터"
 ],
 "new": false,
-"first": "2026-12-10",
+"first": "2026-12-25",
 "prize": "1등 1,000만원",
 "prize_val": 1000,
 "ann": "",
 "ai": ""
+},
+{
+"id": "wevity:112687",
+"title": "제8회 보리 개똥이네 놀이터 창작동화 공모전 (내용수정)",
+"field": "문학/글/시나리오 개똥이네 놀이터",
+"host": "개똥이네 놀이터",
+"dday": 58,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112687",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 500만원",
+"prize_val": 500,
+"ann": "2027-04-29",
+"ai": "no"
 },
 {
 "id": "ck:202612170021",
@@ -5166,63 +5432,17 @@
 "ai": "no"
 },
 {
-"id": "wevity:113045",
-"title": "제4회 학산문화사 장르불문 웹툰 공모전",
-"field": "디자인/캐릭터/웹툰 학산문화사",
-"host": "학산문화사",
-"dday": 59,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113045",
+"id": "wevity:113138",
+"title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+"field": "영상/UCC/사진 주식회사 맛쎈푸드",
+"host": "주식회사 맛쎈푸드",
+"dday": 60,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113138",
 "sources": [
 "위비티",
 "위비티",
 "콘테스트코리아",
-"씽유",
-"링커리어",
-"링커리어"
-],
-"target": "대학생 , 대학원생 , 일반인",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": false,
-"first": "2026-12-25",
-"prize": "1등 1,000만원",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112687",
-"title": "제8회 보리 개똥이네 놀이터 창작동화 공모전 (내용수정)",
-"field": "문학/글/시나리오 개똥이네 놀이터",
-"host": "개똥이네 놀이터",
-"dday": 59,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112687",
-"sources": [
-"위비티",
 "씽유"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "2027-04-29",
-"ai": "no"
-},
-{
-"id": "ck:202612290033",
-"title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
-"field": "사진•영상•영화제",
-"host": "주식회사 맛쏀푸드",
-"dday": 60,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612290033",
-"sources": [
-"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -5230,10 +5450,77 @@
 ],
 "new": false,
 "first": "2026-12-29",
-"prize": "총상금 490만원",
-"prize_val": 490,
-"ann": "2027-03-31",
+"prize": "1등 300만원",
+"prize_val": 300,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112816",
+"title": "2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+"field": "영상/UCC/사진 진도군",
+"host": "진도군",
+"dday": 60,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112816",
+"sources": [
+"위비티",
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"AI",
+"영상"
+],
+"new": false,
+"first": "2026-12-12",
+"prize": "1등 150만원",
+"prize_val": 150,
+"ann": "",
 "ai": "ok"
+},
+{
+"id": "wevity:112693",
+"title": "키위웹툰 제1회 웹소설 공모전 - 당신의 이야기를 연재하세요",
+"field": "문학/글/시나리오 키위툴즈(키위웹툰)",
+"host": "키위툴즈(키위웹툰)",
+"dday": 60,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112693",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"캐릭터",
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-03-15",
+"ai": ""
+},
+{
+"id": "wevity:112646",
+"title": "2027 제17회 DB보험 금융 공모전 (IFC)",
+"field": "기획/아이디어 B김준기문화재단",
+"host": "B김준기문화재단",
+"dday": 60,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112646",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 500만원",
+"prize_val": 500,
+"ann": "2027-05-14",
+"ai": ""
 },
 {
 "id": "ck:202612040009",
@@ -5243,8 +5530,7 @@
 "dday": 60,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040009",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "고등학생 , 대학생 , 일반인 , 해당자",
 "cats": [
@@ -5321,92 +5607,27 @@
 "ai": ""
 },
 {
-"id": "wevity:113138",
-"title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전 신규",
-"field": "영상/UCC/사진 주식회사 맛쎈푸드",
-"host": "주식회사 맛쎈푸드",
-"dday": 61,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113138",
+"id": "wevity:113078",
+"title": "(참가비 있음) 2027 제2회 KCO 신진 작곡 공모전 (코리안챔버오케스트라) (포스터 변경)",
+"field": "예체능/미술/음악 코리안챔버오케스트라",
+"host": "코리안챔버오케스트라",
+"dday": 62,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113078",
 "sources": [
 "위비티",
-"위비티"
+"위비티",
+"콘테스트코리아",
+"링커리어"
 ],
-"target": "",
+"target": "중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
-"영상"
+"로고·디자인"
 ],
-"new": false,
-"first": "2026-12-29",
-"prize": "1등 300만원",
-"prize_val": 300,
+"new": true,
+"first": "2026-12-30",
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
 "ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112816",
-"title": "2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
-"field": "영상/UCC/사진 진도군",
-"host": "진도군",
-"dday": 61,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112816",
-"sources": [
-"위비티",
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-12",
-"prize": "1등 150만원",
-"prize_val": 150,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "wevity:112693",
-"title": "키위웹툰 제1회 웹소설 공모전 - 당신의 이야기를 연재하세요",
-"field": "문학/글/시나리오 키위툴즈(키위웹툰)",
-"host": "키위툴즈(키위웹툰)",
-"dday": 61,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112693",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"캐릭터",
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "2027-03-15",
-"ai": ""
-},
-{
-"id": "wevity:112646",
-"title": "2027 제17회 DB보험 금융 공모전 (IFC)",
-"field": "기획/아이디어 B김준기문화재단",
-"host": "B김준기문화재단",
-"dday": 61,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112646",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "2027-05-14",
 "ai": ""
 },
 {
@@ -5431,35 +5652,11 @@
 "ai": "ok"
 },
 {
-"id": "wevity:113078",
-"title": "(참가비 있음) 2027 제2회 KCO 신진 작곡 공모전 (코리안챔버오케스트라) (포스터 변경)",
-"field": "예체능/미술/음악 코리안챔버오케스트라",
-"host": "코리안챔버오케스트라",
-"dday": 63,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113078",
-"sources": [
-"위비티",
-"위비티",
-"콘테스트코리아",
-"링커리어"
-],
-"target": "중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"로고·디자인"
-],
-"new": true,
-"first": "2026-12-30",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
 "id": "wevity:113085",
 "title": "우분투하우스 AI 영상 공모전",
 "field": "영상/UCC/사진 주식회사 우분투하우스",
 "host": "주식회사 우분투하우스",
-"dday": 71,
+"dday": 70,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113085",
 "sources": [
 "위비티",
@@ -5480,6 +5677,27 @@
 "prize_val": 100,
 "ann": "2027-03-17",
 "ai": "ok"
+},
+{
+"id": "wevity:112619",
+"title": "2027 5·18문학상 신인상 작품 공모",
+"field": "문학/글/시나리오 5‧18기념재단",
+"host": "5‧18기념재단",
+"dday": 71,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112619",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "1등 500만원",
+"prize_val": 500,
+"ann": "",
+"ai": ""
 },
 {
 "id": "ck:202612040052",
@@ -5504,32 +5722,11 @@
 "ai": "no"
 },
 {
-"id": "wevity:112619",
-"title": "2027 5·18문학상 신인상 작품 공모",
-"field": "문학/글/시나리오 5‧18기념재단",
-"host": "5‧18기념재단",
-"dday": 72,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112619",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "1등 500만원",
-"prize_val": 500,
-"ann": "",
-"ai": ""
-},
-{
 "id": "wevity:113094",
 "title": "제5회 나를 닮은 책 속의 얼굴 그림 공모전",
 "field": "예체능/미술/음악 국립어린이청소년도서관",
 "host": "국립어린이청소년도서관",
-"dday": 80,
+"dday": 79,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113094",
 "sources": [
 "위비티"
@@ -5550,7 +5747,7 @@
 "title": "제 8회 상하사진전",
 "field": "영상/UCC/사진 상하농원(유)",
 "host": "상하농원(유)",
-"dday": 92,
+"dday": 91,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112800",
 "sources": [
 "위비티",
@@ -5573,7 +5770,7 @@
 "title": "제2회 그린스테이지 희곡 공모전",
 "field": "문학/글/시나리오 서강대학교 커뮤니케이션센터",
 "host": "서강대학교 커뮤니케이션센터",
-"dday": 92,
+"dday": 91,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112620",
 "sources": [
 "위비티",
@@ -5595,7 +5792,7 @@
 "title": "2027 창비 청소년 문학상 공모",
 "field": "문학/글/시나리오 창비",
 "host": "창비",
-"dday": 92,
+"dday": 91,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=109881",
 "sources": [
 "위비티"
@@ -5616,7 +5813,7 @@
 "title": "제03회 문예지 시울 원고 공모전",
 "field": "문학/글/시나리오 문화출판 더하다",
 "host": "문화출판 더하다",
-"dday": 122,
+"dday": 121,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112749",
 "sources": [
 "위비티"
@@ -5637,7 +5834,7 @@
 "title": "제11회 디멘시아문학상 공모전",
 "field": "문학/글/시나리오 디멘시아북스",
 "host": "디멘시아북스",
-"dday": 122,
+"dday": 121,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112089",
 "sources": [
 "위비티"
@@ -5650,6 +5847,27 @@
 "first": "2026-12-04",
 "prize": "1등 150만원",
 "prize_val": 150,
+"ann": "",
+"ai": ""
+},
+{
+"id": "wevity:112237",
+"title": "GoodNovel 제2회 대형 웹소설 공모전",
+"field": "문학/글/시나리오 GoodNovel",
+"host": "GoodNovel",
+"dday": 122,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112237",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 5천만원~3천만원",
+"prize_val": 5000,
 "ann": "",
 "ai": ""
 },
@@ -5675,32 +5893,11 @@
 "ai": ""
 },
 {
-"id": "wevity:112237",
-"title": "GoodNovel 제2회 대형 웹소설 공모전",
-"field": "문학/글/시나리오 GoodNovel",
-"host": "GoodNovel",
-"dday": 123,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112237",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 5천만원~3천만원",
-"prize_val": 5000,
-"ann": "",
-"ai": ""
-},
-{
 "id": "wevity:113044",
 "title": "제3회 길벗어린이 민들레그림책상 공모전",
 "field": "문학/글/시나리오 길벗어린이",
 "host": "길벗어린이",
-"dday": 153,
+"dday": 152,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113044",
 "sources": [
 "위비티",
@@ -5724,7 +5921,7 @@
 "title": "제1회 자갈치문학상 공모",
 "field": "문학/글/시나리오 자갈치문학상운영위원회",
 "host": "자갈치문학상운영위원회",
-"dday": 153,
+"dday": 152,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=109195",
 "sources": [
 "위비티"
@@ -5766,7 +5963,7 @@
 "title": "제3회 내포문화숲길 사진 공모전",
 "field": "영상/UCC/사진 내포문화숲길",
 "host": "내포문화숲길",
-"dday": 220,
+"dday": 219,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112453",
 "sources": [
 "위비티",
@@ -5786,33 +5983,11 @@
 "ai": ""
 },
 {
-"id": "ck:202611030032",
-"title": "2027년 제14회 LS ELECTRIC배 전국수중사진공모전",
-"field": "사진•영상•영화제",
-"host": "(사)대한수중·핀수영협회",
-"dday": 244,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611030032",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"영상",
-"사진"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "상품·상장",
-"prize_val": 0,
-"ann": "",
-"ai": "ok"
-},
-{
 "id": "wevity:111773",
 "title": "제1회 우리학교 청소년 문학상 공모",
 "field": "문학/글/시나리오 우리학교",
 "host": "우리학교",
-"dday": 275,
+"dday": 274,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=111773",
 "sources": [
 "위비티"
@@ -5892,6 +6067,28 @@
 "ai": ""
 },
 {
+"id": "wevity:112327",
+"title": "문익환 목사 창작희곡 공모전",
+"field": "문학/글/시나리오 주최 : 문익환 공연작품 기획모임(김형수, 문성근, 이창동, 정도상)",
+"host": "주최 : 문익환 공연작품 기획모임(김형수, 문성근, 이창동, 정도상)",
+"dday": 366,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112327",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"new": false,
+"first": "2026-12-04",
+"prize": "총상금 5천만원 이상",
+"prize_val": 5000,
+"ann": "",
+"ai": "no"
+},
+{
 "id": "ck:202612160004",
 "title": "메타비치 해변 초대전",
 "field": "미술•디자인•웹툰",
@@ -5912,28 +6109,6 @@
 "prize_val": 0,
 "ann": "",
 "ai": "ok"
-},
-{
-"id": "wevity:112327",
-"title": "문익환 목사 창작희곡 공모전",
-"field": "문학/글/시나리오 주최 : 문익환 공연작품 기획모임(김형수, 문성근, 이창동, 정도상)",
-"host": "주최 : 문익환 공연작품 기획모임(김형수, 문성근, 이창동, 정도상)",
-"dday": 367,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112327",
-"sources": [
-"위비티",
-"씽유"
-],
-"target": "",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 5천만원 이상",
-"prize_val": 5000,
-"ann": "",
-"ai": "no"
 },
 {
 "id": "ck:202612160007",
@@ -7095,8 +7270,7 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611270007",
 "sources": [
 "콘테스트코리아",
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "일반인 , 해당자",
 "cats": [
@@ -7181,8 +7355,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611250036",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -7268,8 +7441,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611190007",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -7398,8 +7570,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611200017",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "일반인",
 "cats": [
@@ -7527,8 +7698,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611240006",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "중학생 , 고등학생 , 대학생",
 "cats": [
@@ -7678,8 +7848,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611230003",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생 , 일반인 , 해당자",
 "cats": [
@@ -7851,8 +8020,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611200028",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생",
 "cats": [
@@ -7938,8 +8106,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611190031",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "고등학생",
 "cats": [
@@ -8003,8 +8170,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611180018",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -8303,8 +8469,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611170025",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생",
 "cats": [
@@ -8432,8 +8597,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160021",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -8521,8 +8685,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611160005",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "중학생 , 고등학생 , 대학생 , 대학원생 , 일반인",
 "cats": [
@@ -8564,8 +8727,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611160002",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -8712,8 +8874,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611070016",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -8973,8 +9134,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611120039",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생 , 일반인",
 "cats": [
@@ -8997,8 +9157,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611120043",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "초등학생 , 중학생 , 대학생 , 대학원생 , 일반인",
 "cats": [
@@ -9128,8 +9287,7 @@
 "dday": null,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611110030",
 "sources": [
-"콘테스트코리아",
-"씽유"
+"콘테스트코리아"
 ],
 "target": "일반인 , 외국인",
 "cats": [
@@ -9543,135 +9701,6 @@
 "prize": "총상금 200만원",
 "prize_val": 200,
 "ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611090052",
-"title": "2026년 서울특별시 어린이ㆍ청소년 시민발언대 「청소년이 바꾸는 서울」 인스타툰 공모전",
-"field": "미술•디자인•웹툰",
-"host": "서울특별시립청소년활동진흥센터",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611090052",
-"sources": [
-"콘테스트코리아"
-],
-"target": "초등학생 , 중학생 , 고등학생 , 대학생 , 일반인",
-"cats": [
-"로고·디자인",
-"캐릭터"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "최고 5만원",
-"prize_val": 5,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611030022",
-"title": "2026 PAC 공모전",
-"field": "아이디어•건축•창업",
-"host": "PAC 운영위원회",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611030022",
-"sources": [
-"콘테스트코리아"
-],
-"target": "대학생",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611020048",
-"title": "핵 없는 세상을 위한 전국행동! 마스코트 이름 짓기 대회",
-"field": "네이밍•슬로건",
-"host": "신규핵발전소저지와 핵없는사회를위한전국행동",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611020048",
-"sources": [
-"콘테스트코리아"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"캐릭터",
-"네이밍·슬로건"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "상품·상장",
-"prize_val": 0,
-"ann": "2026-11-23",
-"ai": "ok"
-},
-{
-"id": "ck:202611030034",
-"title": "필전 2026 조선 백일장",
-"field": "문학•문예",
-"host": "조선일보사 · 조선일보미디어연구소 · 한글학회",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611030034",
-"sources": [
-"콘테스트코리아",
-"씽유"
-],
-"target": "대학생",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 3,000만원",
-"prize_val": 3000,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202611030033",
-"title": "G구로수호대 기후행동 실천수기 공모전",
-"field": "문학•문예",
-"host": "구로구",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611030033",
-"sources": [
-"콘테스트코리아"
-],
-"target": "일반인 , 해당자",
-"cats": [
-"소설·문학"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "상품·상장",
-"prize_val": 0,
-"ann": "2026-12-04",
-"ai": "ok"
-},
-{
-"id": "ck:202611020044",
-"title": "제18회 3·15 청소년 영상제 UCC공모전",
-"field": "사진•영상•영화제",
-"host": "(사)3·15의거기념사업회",
-"dday": null,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611020044",
-"sources": [
-"콘테스트코리아"
-],
-"target": "초등학생 , 중학생 , 고등학생",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 440만원",
-"prize_val": 440,
-"ann": "2026-12-19",
 "ai": "ok"
 },
 {
@@ -10396,346 +10425,6 @@
 "prize_val": 150,
 "ann": "",
 "ai": ""
-},
-{
-"id": "ty:68296",
-"title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
-"field": "",
-"host": "국토안전관리원",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68296/",
-"sources": [
-"씽유"
-],
-"target": "대한민국 국민 누구나 접수방법 국토안전 빅데이터 플랫폼( https://bigtori.kalis.or.kr",
-"cats": [
-"AI",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "최고 90만원",
-"prize_val": 90,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ty:68449",
-"title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
-"field": "",
-"host": "사립학교교직원연금공단",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68449/",
-"sources": [
-"씽유"
-],
-"target": "- 사학연금 가입 고객(재직 교직원 및 연금수급자) ※ 개인 단위 참여, 1인 1작품 제출 가능 공모주제 -",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-21",
-"prize": "최고 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": ""
-},
-{
-"id": "ty:68468",
-"title": "2026 서울 한국춤 페스티벌 숏폼 공모전",
-"field": "",
-"host": "서울특별시",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68468/",
-"sources": [
-"씽유"
-],
-"target": "- 서울 한국춤 페스티벌을 알리고 싶은 누구나(개인 또는 팀으로 참가 가능) *1인(팀)당 1개의 작품만 출",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "최고 20만원",
-"prize_val": 20,
-"ann": "2026-12-16",
-"ai": "ok"
-},
-{
-"id": "ty:68429",
-"title": "2026년 전북특별자치도 도민정책 아이디어 공모전",
-"field": "",
-"host": "전북연구원",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68429/",
-"sources": [
-"씽유"
-],
-"target": "- 전북특별자치도 도정에 관심 있는 전북도민 누구나 - 개별 또는 2인 이상 공동 제안 가능 (복수 지원 최",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-22",
-"prize": "",
-"prize_val": 0,
-"ann": "2026-12-15",
-"ai": ""
-},
-{
-"id": "ty:68323",
-"title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
-"field": "",
-"host": "삼색이수상권상인 협동조합",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68323/",
-"sources": [
-"씽유"
-],
-"target": "- 대한민국 거주자 누구나 - 개인 또는 2인 이내 팀 - 만 14세 미만 참가자는 법정대리인 동의 필수 -",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 100만원",
-"prize_val": 100,
-"ann": "2026-12-11",
-"ai": "ok"
-},
-{
-"id": "ty:68322",
-"title": "2026 남원 유튜브 콘텐츠 대전",
-"field": "",
-"host": "남원시",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68322/",
-"sources": [
-"씽유"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "ty:68272",
-"title": "강원 AI 창업아이디어 경진대회",
-"field": "",
-"host": "상지대 앵커단",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68272/",
-"sources": [
-"씽유"
-],
-"target": "· 제출서류 확인 및 1 차 선발 2026 년 12 월 8 일 ( 화 ) 본선 진출팀 결과 발표 2026 년",
-"cats": [
-"AI",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "총상금 300만원",
-"prize_val": 300,
-"ann": "2026-12-08",
-"ai": ""
-},
-{
-"id": "ty:67165",
-"title": "2026 제5회 청소년창작영상제 숏폼공모전",
-"field": "",
-"host": "미래엔",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/67165/",
-"sources": [
-"씽유"
-],
-"target": "■ 지원 자격 - 국내·외 초·중·고등학생 누구나 - 개인, 동아리(팀), 학급 단위 자유 참여 가능 (지도",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 880만원",
-"prize_val": 880,
-"ann": "2027-01-16",
-"ai": "no"
-},
-{
-"id": "ty:68305",
-"title": "제5회 대국민 K-water AI 경진대회",
-"field": "",
-"host": "한국수자원공사",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68305/",
-"sources": [
-"씽유"
-],
-"target": "및 신청 방법 - 대한민국 국민 누구나 무료로 참가할 수 있습니다. 개인으로 지원하거나 최대 5인으로 팀을",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "총상금 500만원",
-"prize_val": 500,
-"ann": "2026-12-18",
-"ai": ""
-},
-{
-"id": "ty:68273",
-"title": "제 4회 서민금융진흥원 숏폼 영상제",
-"field": "",
-"host": "서민금융진흥원",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68273/",
-"sources": [
-"씽유"
-],
-"target": "- 대한민국 국민 누구나 모집 기간 - 2026.11.4.(수) ~ 12.6.(일) 23시59분 지원 방법",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "최고 50만원",
-"prize_val": 50,
-"ann": "",
-"ai": ""
-},
-{
-"id": "ty:67743",
-"title": "제7회 한국섬유패션디자인 콘테스트",
-"field": "",
-"host": "사)한국섬유패션산학협회",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/67743/",
-"sources": [
-"씽유"
-],
-"target": "참여자격: 내국인 및 외국인으로서 패션•텍스타일 액세서리 디자인에 관심 있는 대학생, 일반인 (연령 및 자격",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-05",
-"prize": "최고 150만원",
-"prize_val": 150,
-"ann": "2026-12-14",
-"ai": ""
-},
-{
-"id": "ty:68241",
-"title": "건전한 사이버 세상 만들기 ‘디지털 공감’ 숏폼 공모전",
-"field": "",
-"host": "(사)한국인터넷기업협회",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68241/",
-"sources": [
-"씽유"
-],
-"target": "공모전에 관심 있는 누구나 - 초등부·중등부: 서울 소재 학교 재학생 - 고등부·일반부: 지역 제한 없음 접",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "최고 200만원",
-"prize_val": 200,
-"ann": "2026-12-22",
-"ai": "ok"
-},
-{
-"id": "ty:68333",
-"title": "사운드 오브 어스 - 2026 장애인식개선 AI 음원 공모전",
-"field": "",
-"host": "제주관광대학교 앵커사업단",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68333/",
-"sources": [
-"씽유"
-],
-"target": "제주특별자치도민 누구나(개인, 팀, 사회복지시설 및 단체 등) 1인(팀) 1작품에 한해 접수 가능하며, 중복",
-"cats": [
-"AI"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "최고 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": ""
-},
-{
-"id": "ty:68309",
-"title": "[보건복지부] 복지급여 신청주의 개선 대국민 정책브랜드 공모전",
-"field": "",
-"host": "보건복지부",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68309/",
-"sources": [
-"씽유"
-],
-"target": "대한민국 국민 누구나 - 접수기간: 2026.11. 20.(금) ~ 12. 4.(금) 공모주제 - ① 정책브",
-"cats": [
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-20",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ty:68172",
-"title": "서울 로컬브랜드 AI 숏폼 공모전",
-"field": "",
-"host": "명지전문대학",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/68172/",
-"sources": [
-"씽유"
-],
-"target": "- AI와 콘텐츠 제작·마케팅에 관심 있는 학생 및 일반인 누구나 (개인 또는 팀) 기간 및 일정 - 접수",
-"cats": [
-"AI",
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "최고 100만원",
-"prize_val": 100,
-"ann": "",
-"ai": ""
-},
-{
-"id": "ty:67983",
-"title": "제74회 세계 한센병의 날 한센병 바로 알기 영상 공모",
-"field": "",
-"host": "한국한센복지협회",
-"dday": null,
-"url": "https://thinkyou.co.kr/contest/67983/",
-"sources": [
-"씽유"
-],
-"target": "- 전 국민(개인 또는 팀 참가 가능) 접수방법 - 이메일 접수(rlawlgus1007@khwa.or.kr)",
-"cats": [
-"영상"
-],
-"new": false,
-"first": "2026-12-04",
-"prize": "최고 70만원",
-"prize_val": 70,
-"ann": "",
-"ai": "ok"
 }
 ],
 "closed": [
@@ -10892,6 +10581,491 @@
 ],
 "prize": "",
 "prize_val": 0,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "wevity:107059",
+"title": "소소한설 공모전",
+"field": "문학/글/시나리오 도서출판 득수",
+"host": "도서출판 득수",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=107059",
+"sources": [
+"위비티",
+"씽유"
+],
+"target": "",
+"cats": [
+"소설·문학"
+],
+"prize": "1등 1,000만원",
+"prize_val": 1000,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "wevity:105316",
+"title": "제2회 생활 속 숨어있는 수학 사진 공모전",
+"field": "영상/UCC/사진 노원수학문화관",
+"host": "노원수학문화관",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=105316",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상",
+"사진"
+],
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611030032",
+"title": "2027년 제14회 LS ELECTRIC배 전국수중사진공모전",
+"field": "사진•영상•영화제",
+"host": "(사)대한수중·핀수영협회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611030032",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상",
+"사진"
+],
+"prize": "상품·상장",
+"prize_val": 0,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611090052",
+"title": "2026년 서울특별시 어린이ㆍ청소년 시민발언대 「청소년이 바꾸는 서울」 인스타툰 공모전",
+"field": "미술•디자인•웹툰",
+"host": "서울특별시립청소년활동진흥센터",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611090052",
+"sources": [
+"콘테스트코리아"
+],
+"target": "초등학생 , 중학생 , 고등학생 , 대학생 , 일반인",
+"cats": [
+"로고·디자인",
+"캐릭터"
+],
+"prize": "최고 5만원",
+"prize_val": 5,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611030022",
+"title": "2026 PAC 공모전",
+"field": "아이디어•건축•창업",
+"host": "PAC 운영위원회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611030022",
+"sources": [
+"콘테스트코리아"
+],
+"target": "대학생",
+"cats": [
+"제안서·기획"
+],
+"prize": "총상금 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611020048",
+"title": "핵 없는 세상을 위한 전국행동! 마스코트 이름 짓기 대회",
+"field": "네이밍•슬로건",
+"host": "신규핵발전소저지와 핵없는사회를위한전국행동",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202611020048",
+"sources": [
+"콘테스트코리아"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"캐릭터",
+"네이밍·슬로건"
+],
+"prize": "상품·상장",
+"prize_val": 0,
+"ann": "2026-11-23",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611030034",
+"title": "필전 2026 조선 백일장",
+"field": "문학•문예",
+"host": "조선일보사 · 조선일보미디어연구소 · 한글학회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611030034",
+"sources": [
+"콘테스트코리아",
+"씽유"
+],
+"target": "대학생",
+"cats": [
+"소설·문학"
+],
+"prize": "총상금 3,000만원",
+"prize_val": 3000,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611030033",
+"title": "G구로수호대 기후행동 실천수기 공모전",
+"field": "문학•문예",
+"host": "구로구",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611030033",
+"sources": [
+"콘테스트코리아"
+],
+"target": "일반인 , 해당자",
+"cats": [
+"소설·문학"
+],
+"prize": "상품·상장",
+"prize_val": 0,
+"ann": "2026-12-04",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ck:202611020044",
+"title": "제18회 3·15 청소년 영상제 UCC공모전",
+"field": "사진•영상•영화제",
+"host": "(사)3·15의거기념사업회",
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202611020044",
+"sources": [
+"콘테스트코리아"
+],
+"target": "초등학생 , 중학생 , 고등학생",
+"cats": [
+"영상"
+],
+"prize": "총상금 440만원",
+"prize_val": 440,
+"ann": "2026-12-19",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68296",
+"title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
+"field": "",
+"host": "국토안전관리원",
+"url": "https://thinkyou.co.kr/contest/68296/",
+"sources": [
+"씽유"
+],
+"target": "대한민국 국민 누구나 접수방법 국토안전 빅데이터 플랫폼( https://bigtori.kalis.or.kr",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"prize": "최고 90만원",
+"prize_val": 90,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68449",
+"title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
+"field": "",
+"host": "사립학교교직원연금공단",
+"url": "https://thinkyou.co.kr/contest/68449/",
+"sources": [
+"씽유"
+],
+"target": "- 사학연금 가입 고객(재직 교직원 및 연금수급자) ※ 개인 단위 참여, 1인 1작품 제출 가능 공모주제 -",
+"cats": [
+"AI"
+],
+"prize": "최고 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68468",
+"title": "2026 서울 한국춤 페스티벌 숏폼 공모전",
+"field": "",
+"host": "서울특별시",
+"url": "https://thinkyou.co.kr/contest/68468/",
+"sources": [
+"씽유"
+],
+"target": "- 서울 한국춤 페스티벌을 알리고 싶은 누구나(개인 또는 팀으로 참가 가능) *1인(팀)당 1개의 작품만 출",
+"cats": [
+"영상"
+],
+"prize": "최고 20만원",
+"prize_val": 20,
+"ann": "2026-12-16",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68429",
+"title": "2026년 전북특별자치도 도민정책 아이디어 공모전",
+"field": "",
+"host": "전북연구원",
+"url": "https://thinkyou.co.kr/contest/68429/",
+"sources": [
+"씽유"
+],
+"target": "- 전북특별자치도 도정에 관심 있는 전북도민 누구나 - 개별 또는 2인 이상 공동 제안 가능 (복수 지원 최",
+"cats": [
+"제안서·기획"
+],
+"prize": "",
+"prize_val": 0,
+"ann": "2026-12-15",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68323",
+"title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
+"field": "",
+"host": "삼색이수상권상인 협동조합",
+"url": "https://thinkyou.co.kr/contest/68323/",
+"sources": [
+"씽유"
+],
+"target": "- 대한민국 거주자 누구나 - 개인 또는 2인 이내 팀 - 만 14세 미만 참가자는 법정대리인 동의 필수 -",
+"cats": [
+"AI",
+"영상"
+],
+"prize": "총상금 100만원",
+"prize_val": 100,
+"ann": "2026-12-11",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68322",
+"title": "2026 남원 유튜브 콘텐츠 대전",
+"field": "",
+"host": "남원시",
+"url": "https://thinkyou.co.kr/contest/68322/",
+"sources": [
+"씽유"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68272",
+"title": "강원 AI 창업아이디어 경진대회",
+"field": "",
+"host": "상지대 앵커단",
+"url": "https://thinkyou.co.kr/contest/68272/",
+"sources": [
+"씽유"
+],
+"target": "· 제출서류 확인 및 1 차 선발 2026 년 12 월 8 일 ( 화 ) 본선 진출팀 결과 발표 2026 년",
+"cats": [
+"AI",
+"제안서·기획"
+],
+"prize": "총상금 300만원",
+"prize_val": 300,
+"ann": "2026-12-08",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:67165",
+"title": "2026 제5회 청소년창작영상제 숏폼공모전",
+"field": "",
+"host": "미래엔",
+"url": "https://thinkyou.co.kr/contest/67165/",
+"sources": [
+"씽유"
+],
+"target": "■ 지원 자격 - 국내·외 초·중·고등학생 누구나 - 개인, 동아리(팀), 학급 단위 자유 참여 가능 (지도",
+"cats": [
+"영상"
+],
+"prize": "총상금 880만원",
+"prize_val": 880,
+"ann": "2027-01-16",
+"ai": "no",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68305",
+"title": "제5회 대국민 K-water AI 경진대회",
+"field": "",
+"host": "한국수자원공사",
+"url": "https://thinkyou.co.kr/contest/68305/",
+"sources": [
+"씽유"
+],
+"target": "및 신청 방법 - 대한민국 국민 누구나 무료로 참가할 수 있습니다. 개인으로 지원하거나 최대 5인으로 팀을",
+"cats": [
+"AI"
+],
+"prize": "총상금 500만원",
+"prize_val": 500,
+"ann": "2026-12-18",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68273",
+"title": "제 4회 서민금융진흥원 숏폼 영상제",
+"field": "",
+"host": "서민금융진흥원",
+"url": "https://thinkyou.co.kr/contest/68273/",
+"sources": [
+"씽유"
+],
+"target": "- 대한민국 국민 누구나 모집 기간 - 2026.11.4.(수) ~ 12.6.(일) 23시59분 지원 방법",
+"cats": [
+"영상"
+],
+"prize": "최고 50만원",
+"prize_val": 50,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:67743",
+"title": "제7회 한국섬유패션디자인 콘테스트",
+"field": "",
+"host": "사)한국섬유패션산학협회",
+"url": "https://thinkyou.co.kr/contest/67743/",
+"sources": [
+"씽유"
+],
+"target": "참여자격: 내국인 및 외국인으로서 패션•텍스타일 액세서리 디자인에 관심 있는 대학생, 일반인 (연령 및 자격",
+"cats": [
+"로고·디자인"
+],
+"prize": "최고 150만원",
+"prize_val": 150,
+"ann": "2026-12-14",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68241",
+"title": "건전한 사이버 세상 만들기 ‘디지털 공감’ 숏폼 공모전",
+"field": "",
+"host": "(사)한국인터넷기업협회",
+"url": "https://thinkyou.co.kr/contest/68241/",
+"sources": [
+"씽유"
+],
+"target": "공모전에 관심 있는 누구나 - 초등부·중등부: 서울 소재 학교 재학생 - 고등부·일반부: 지역 제한 없음 접",
+"cats": [
+"영상"
+],
+"prize": "최고 200만원",
+"prize_val": 200,
+"ann": "2026-12-22",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68333",
+"title": "사운드 오브 어스 - 2026 장애인식개선 AI 음원 공모전",
+"field": "",
+"host": "제주관광대학교 앵커사업단",
+"url": "https://thinkyou.co.kr/contest/68333/",
+"sources": [
+"씽유"
+],
+"target": "제주특별자치도민 누구나(개인, 팀, 사회복지시설 및 단체 등) 1인(팀) 1작품에 한해 접수 가능하며, 중복",
+"cats": [
+"AI"
+],
+"prize": "최고 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68309",
+"title": "[보건복지부] 복지급여 신청주의 개선 대국민 정책브랜드 공모전",
+"field": "",
+"host": "보건복지부",
+"url": "https://thinkyou.co.kr/contest/68309/",
+"sources": [
+"씽유"
+],
+"target": "대한민국 국민 누구나 - 접수기간: 2026.11. 20.(금) ~ 12. 4.(금) 공모주제 - ① 정책브",
+"cats": [
+"제안서·기획"
+],
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "ty:68172",
+"title": "서울 로컬브랜드 AI 숏폼 공모전",
+"field": "",
+"host": "명지전문대학",
+"url": "https://thinkyou.co.kr/contest/68172/",
+"sources": [
+"씽유"
+],
+"target": "- AI와 콘텐츠 제작·마케팅에 관심 있는 학생 및 일반인 누구나 (개인 또는 팀) 기간 및 일정 - 접수",
+"cats": [
+"AI",
+"영상"
+],
+"prize": "최고 100만원",
+"prize_val": 100,
+"ann": "",
+"ai": "",
+"end": "2026-12-29"
+},
+{
+"id": "ty:67983",
+"title": "제74회 세계 한센병의 날 한센병 바로 알기 영상 공모",
+"field": "",
+"host": "한국한센복지협회",
+"url": "https://thinkyou.co.kr/contest/67983/",
+"sources": [
+"씽유"
+],
+"target": "- 전 국민(개인 또는 팀 참가 가능) 접수방법 - 이메일 접수(rlawlgus1007@khwa.or.kr)",
+"cats": [
+"영상"
+],
+"prize": "최고 70만원",
+"prize_val": 70,
 "ann": "",
 "ai": "ok",
 "end": "2026-12-29"
