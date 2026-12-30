@@ -1,8 +1,71 @@
 {
 "date": "2026-12-30",
-"updated": "2026-12-30 10:24",
+"updated": "2026-12-30 11:58",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
+{
+"id": "lk:374501",
+"title": "『문재인의 필사노트』 손글씨 공모전",
+"field": "",
+"host": "평산책방",
+"dday": 18,
+"url": "https://linkareer.com/activity/374501",
+"sources": [
+"링커리어"
+],
+"target": "대상 제한 없음 접수기간 2026.12.12 ~ 2027.01.17 홈페이지 https://www.psboo",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "2027-01-22",
+"ai": ""
+},
+{
+"id": "lk:374506",
+"title": "[아이테르] 2027 아이테르 미술전시 공모 (AITHER Artist Open Call 2027)",
+"field": "",
+"host": "아이테르",
+"dday": 29,
+"url": "https://linkareer.com/activity/374506",
+"sources": [
+"링커리어"
+],
+"target": "직장인/일반인 접수기간 2026.12.28 ~ 2027.01.28 홈페이지 https://aither.kr",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
+},
+{
+"id": "lk:374498",
+"title": "2027 삼각산금암미술관 은평 공예 공모전",
+"field": "",
+"host": "은평역사한옥박물관",
+"dday": 48,
+"url": "https://linkareer.com/activity/374498",
+"sources": [
+"링커리어"
+],
+"target": "직장인/일반인 시상규모 400만 원 접수기간 2027.02.10 ~ 2027.02.16 홈페이지 https:",
+"cats": [
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-30",
+"prize": "총상금 400만원",
+"prize_val": 400,
+"ann": "",
+"ai": ""
+},
 {
 "id": "ck:202612210038",
 "title": "2027년 하반기 개관 예정 소사도서관 명칭 공모",
@@ -915,7 +978,6 @@
 "dday": 2,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112785",
 "sources": [
-"위비티",
 "위비티"
 ],
 "target": "",
@@ -2022,8 +2084,7 @@
 "dday": 8,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110027",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -4113,8 +4174,7 @@
 "dday": 32,
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001",
 "sources": [
-"콘테스트코리아",
-"링커리어"
+"콘테스트코리아"
 ],
 "target": "대학생 , 일반인",
 "cats": [
@@ -4708,7 +4768,7 @@
 },
 {
 "id": "wevity:113134",
-"title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전 신규",
+"title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전",
 "field": "예체능/미술/음악 세계책나라축제위원회(남이섬)",
 "host": "세계책나라축제위원회(남이섬)",
 "dday": 45,
@@ -5874,29 +5934,6 @@
 "prize_val": 5000,
 "ann": "",
 "ai": "no"
-},
-{
-"id": "wevity:113064",
-"title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
-"field": "기획/아이디어 또봉이통닭",
-"host": "또봉이통닭",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113064",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"AI",
-"캐릭터",
-"제안서·기획"
-],
-"new": false,
-"first": "2026-12-23",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": "ok"
 },
 {
 "id": "ck:202612160007",
@@ -10834,6 +10871,27 @@
 ],
 "prize": "최고 100만원",
 "prize_val": 100,
+"ann": "",
+"ai": "ok",
+"end": "2026-12-29"
+},
+{
+"id": "wevity:113064",
+"title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
+"field": "기획/아이디어 또봉이통닭",
+"host": "또봉이통닭",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113064",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"캐릭터",
+"제안서·기획"
+],
+"prize": "",
+"prize_val": 0,
 "ann": "",
 "ai": "ok",
 "end": "2026-12-29"
