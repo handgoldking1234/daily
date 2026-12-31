@@ -1,63 +1,20 @@
 {
 "date": "2026-12-31",
-"updated": "2026-12-31 10:10",
+"updated": "2026-12-31 12:00",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
 {
-"id": "wevity:113140",
-"title": "부여군 청년정책 아이디어 공모전",
-"field": "기획/아이디어 부여군",
-"host": "부여군",
-"dday": 9,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113140",
+"id": "ty:68784",
+"title": "2027 제 6회 대한민국 학생미술대전",
+"field": "",
+"host": "한국미술진흥원, 한국영재발굴재단, 후암아트센터",
+"dday": 1,
+"url": "https://thinkyou.co.kr/contest/68784/",
 "sources": [
-"위비티"
+"씽유"
 ],
 "target": "",
 "cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2026-12-31",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": ""
-},
-{
-"id": "ck:202612220041",
-"title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
-"field": "학문•과학•IT",
-"host": "키움증권",
-"dday": 22,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220041",
-"sources": [
-"콘테스트코리아"
-],
-"target": "대학생 , 대학원생",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2026-12-31",
-"prize": "총상금 1,000만원",
-"prize_val": 1000,
-"ann": "",
-"ai": "ok"
-},
-{
-"id": "ck:202612230021",
-"title": "2027 장애미술인 미술전시 공모",
-"field": "미술•디자인•웹툰",
-"host": "맨션나인",
-"dday": 31,
-"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230021",
-"sources": [
-"콘테스트코리아"
-],
-"target": "일반인 , 해당자",
-"cats": [
-"로고·디자인",
 "일러스트·그림"
 ],
 "new": true,
@@ -65,7 +22,7 @@
 "prize": "",
 "prize_val": 0,
 "ann": "",
-"ai": "ok"
+"ai": ""
 },
 {
 "id": "ck:202612220029",
@@ -1771,7 +1728,8 @@
 "sources": [
 "위비티",
 "콘테스트코리아",
-"씽유"
+"씽유",
+"링커리어"
 ],
 "target": "대학생 , 대학원생",
 "cats": [
@@ -1977,6 +1935,27 @@
 "prize": "최고 30만원",
 "prize_val": 30,
 "ann": "2027-02-13",
+"ai": ""
+},
+{
+"id": "wevity:113140",
+"title": "부여군 청년정책 아이디어 공모전",
+"field": "기획/아이디어 부여군",
+"host": "부여군",
+"dday": 9,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113140",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2026-12-31",
+"prize": "1등 30만원",
+"prize_val": 30,
+"ann": "",
 "ai": ""
 },
 {
@@ -2752,8 +2731,7 @@
 "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160035",
 "sources": [
 "콘테스트코리아",
-"씽유",
-"링커리어"
+"씽유"
 ],
 "target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
 "cats": [
@@ -3559,6 +3537,27 @@
 "ai": ""
 },
 {
+"id": "ck:202612220041",
+"title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
+"field": "학문•과학•IT",
+"host": "키움증권",
+"dday": 22,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220041",
+"sources": [
+"콘테스트코리아"
+],
+"target": "대학생 , 대학원생",
+"cats": [
+"AI"
+],
+"new": true,
+"first": "2026-12-31",
+"prize": "총상금 1,000만원",
+"prize_val": 1000,
+"ann": "",
+"ai": "ok"
+},
+{
 "id": "ty:68753",
 "title": "제1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
 "field": "",
@@ -4176,6 +4175,28 @@
 "first": "2026-12-04",
 "prize": "1등 200만원",
 "prize_val": 200,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "ck:202612230021",
+"title": "2027 장애미술인 미술전시 공모",
+"field": "미술•디자인•웹툰",
+"host": "맨션나인",
+"dday": 31,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612230021",
+"sources": [
+"콘테스트코리아"
+],
+"target": "일반인 , 해당자",
+"cats": [
+"로고·디자인",
+"일러스트·그림"
+],
+"new": true,
+"first": "2026-12-31",
+"prize": "",
+"prize_val": 0,
 "ann": "",
 "ai": "ok"
 },
