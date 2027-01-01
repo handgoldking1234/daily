@@ -1,8 +1,32 @@
 {
 "date": "2027-01-01",
-"updated": "2027-01-01 12:08",
+"updated": "2027-01-01 19:20",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
+{
+"id": "wevity:113191",
+"title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모 신규",
+"field": "예체능/미술/음악 AI 아트시티 (개인 운영)",
+"host": "AI 아트시티 (개인 운영)",
+"dday": 58,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113191",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"AI",
+"일러스트·그림",
+"영상"
+],
+"new": true,
+"first": "2027-01-01",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": "ok"
+},
 {
 "id": "lk:373444",
 "title": "FHFP 2027 메인 포스터 디자인 공모전",
@@ -3538,13 +3562,14 @@
 },
 {
 "id": "wevity:113187",
-"title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모 신규",
+"title": "[광주 신세계안과] 제48회 빛창공모전 봄편 공모",
 "field": "문학/글/시나리오 신세계안과",
 "host": "신세계안과",
 "dday": 40,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113187",
 "sources": [
-"위비티"
+"위비티",
+"링커리어"
 ],
 "target": "",
 "cats": [
@@ -4122,7 +4147,7 @@
 },
 {
 "id": "wevity:113183",
-"title": "제1회 PICK 쇼츠 어워즈 신규",
+"title": "제1회 PICK 쇼츠 어워즈",
 "field": "광고/마케팅 픽엔터테인먼트",
 "host": "픽엔터테인먼트",
 "dday": 58,
