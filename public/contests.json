@@ -1,72 +1,8 @@
 {
 "date": "2027-01-02",
-"updated": "2027-01-02 01:52",
+"updated": "2027-01-02 10:19",
 "source": "위비티·콘테스트코리아·씽유·링커리어",
 "items": [
-{
-"id": "wevity:113172",
-"title": "[국무조정실] 청년정책 체감도 평가 협의체 청년위원 공개모집",
-"field": "대외활동/서포터즈 국무조정실",
-"host": "국무조정실",
-"dday": 4,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113172",
-"sources": [
-"위비티",
-"위비티"
-],
-"target": "",
-"cats": [
-"제안서·기획"
-],
-"new": true,
-"first": "2027-01-02",
-"prize": "",
-"prize_val": 0,
-"ann": "",
-"ai": ""
-},
-{
-"id": "lk:374975",
-"title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
-"field": "",
-"host": "(주)스위그",
-"dday": 8,
-"url": "https://linkareer.com/activity/374975",
-"sources": [
-"링커리어"
-],
-"target": "대학생, 직장인/일반인 시상규모 65만 원 접수기간 2027.01.02 ~ 2027.01.10 홈페이지 ht",
-"cats": [
-"AI"
-],
-"new": true,
-"first": "2027-01-02",
-"prize": "총상금 65만원",
-"prize_val": 65,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:113155",
-"title": "PKNU 미디어월 영상 공모전",
-"field": "영상/UCC/사진 국립부경대학교",
-"host": "국립부경대학교",
-"dday": 16,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113155",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"영상"
-],
-"new": true,
-"first": "2027-01-02",
-"prize": "1등 50만원",
-"prize_val": 50,
-"ann": "2027-01-29",
-"ai": ""
-},
 {
 "id": "wevity:112805",
 "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
@@ -468,6 +404,28 @@
 "prize_val": 1000,
 "ann": "2027-01-22",
 "ai": "ok"
+},
+{
+"id": "wevity:113172",
+"title": "[국무조정실] 청년정책 체감도 평가 협의체 청년위원 공개모집",
+"field": "대외활동/서포터즈 국무조정실",
+"host": "국무조정실",
+"dday": 4,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113172",
+"sources": [
+"위비티",
+"위비티"
+],
+"target": "",
+"cats": [
+"제안서·기획"
+],
+"new": true,
+"first": "2027-01-02",
+"prize": "",
+"prize_val": 0,
+"ann": "",
+"ai": ""
 },
 {
 "id": "wevity:112871",
@@ -887,6 +845,27 @@
 "ai": "ok"
 },
 {
+"id": "lk:374975",
+"title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+"field": "",
+"host": "(주)스위그",
+"dday": 8,
+"url": "https://linkareer.com/activity/374975",
+"sources": [
+"링커리어"
+],
+"target": "대학생, 직장인/일반인 시상규모 65만 원 접수기간 2027.01.02 ~ 2027.01.10 홈페이지 ht",
+"cats": [
+"AI"
+],
+"new": true,
+"first": "2027-01-02",
+"prize": "총상금 65만원",
+"prize_val": 65,
+"ann": "",
+"ai": ""
+},
+{
 "id": "lk:373954",
 "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
 "field": "",
@@ -1026,7 +1005,6 @@
 "dday": 9,
 "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112881",
 "sources": [
-"위비티",
 "위비티",
 "콘테스트코리아",
 "링커리어"
@@ -1988,6 +1966,27 @@
 "prize_val": 1000,
 "ann": "2027-02-05",
 "ai": "ok"
+},
+{
+"id": "wevity:113155",
+"title": "PKNU 미디어월 영상 공모전",
+"field": "영상/UCC/사진 국립부경대학교",
+"host": "국립부경대학교",
+"dday": 16,
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=113155",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2027-01-02",
+"prize": "1등 50만원",
+"prize_val": 50,
+"ann": "2027-01-29",
+"ai": ""
 },
 {
 "id": "wevity:113102",
@@ -4248,7 +4247,7 @@
 },
 {
 "id": "wevity:113191",
-"title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모 신규",
+"title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모",
 "field": "예체능/미술/음악 AI 아트시티 (개인 운영)",
 "host": "AI 아트시티 (개인 운영)",
 "dday": 58,
@@ -5347,51 +5346,6 @@
 "ai": ""
 },
 {
-"id": "wevity:112870",
-"title": "한-스리랑카 수교 50주년 기념 로고 공모전",
-"field": "디자인/캐릭터/웹툰 주스리랑카 대한민국 대사관, 주한스리랑카대사관",
-"host": "주스리랑카 대한민국 대사관, 주한스리랑카대사관",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112870",
-"sources": [
-"위비티"
-],
-"target": "",
-"cats": [
-"로고·디자인"
-],
-"new": false,
-"first": "2026-12-16",
-"prize": "총상금 1천만원 이하",
-"prize_val": 1000,
-"ann": "",
-"ai": ""
-},
-{
-"id": "wevity:112867",
-"title": "워홀메이트 홍보영상 공모전 (총상금 50만 원)",
-"field": "광고/마케팅 워홀메이트",
-"host": "워홀메이트",
-"dday": null,
-"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112867",
-"sources": [
-"위비티",
-"콘테스트코리아",
-"씽유"
-],
-"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-"cats": [
-"제안서·기획",
-"영상"
-],
-"new": false,
-"first": "2026-12-14",
-"prize": "1등 30만원",
-"prize_val": 30,
-"ann": "",
-"ai": "ok"
-},
-{
 "id": "ck:202612220029",
 "title": "함께 쓰는 기후 웹소설 「소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다」",
 "field": "문학•문예",
@@ -5409,6 +5363,28 @@
 "first": "2026-12-23",
 "prize": "총상금 20만원",
 "prize_val": 20,
+"ann": "",
+"ai": "ok"
+},
+{
+"id": "ck:202612210048",
+"title": "워홀메이트 홍보영상 공모전",
+"field": "사진•영상•영화제",
+"host": "워홀메이트",
+"dday": null,
+"url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612210048",
+"sources": [
+"콘테스트코리아",
+"씽유"
+],
+"target": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+"cats": [
+"영상"
+],
+"new": true,
+"first": "2027-01-02",
+"prize": "총상금 50만원",
+"prize_val": 50,
 "ann": "",
 "ai": "ok"
 },
@@ -10422,6 +10398,25 @@
 ],
 "prize": "1등 500만원",
 "prize_val": 500,
+"ann": "",
+"ai": "",
+"end": "2027-01-01"
+},
+{
+"id": "wevity:112870",
+"title": "한-스리랑카 수교 50주년 기념 로고 공모전",
+"field": "디자인/캐릭터/웹툰 주스리랑카 대한민국 대사관, 주한스리랑카대사관",
+"host": "주스리랑카 대한민국 대사관, 주한스리랑카대사관",
+"url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=viewok&ix=112870",
+"sources": [
+"위비티"
+],
+"target": "",
+"cats": [
+"로고·디자인"
+],
+"prize": "총상금 1천만원 이하",
+"prize_val": 1000,
 "ann": "",
 "ai": "",
 "end": "2027-01-01"
